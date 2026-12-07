@@ -1,0 +1,1953 @@
+equipment_id,equipment_type,age_years,date,maintenance_type,component,operating_hours,fuel_liters,downtime_days,cost_php,site,days_since_last_service
+EQ-001,Excavator,14,2022-03-21,Corrective,Engine,115.5,1331.2,4,44983.09,Lateral A,109
+EQ-001,Excavator,14,2022-04-09,Corrective,Engine,100.3,1092.2,6,25086.25,Lateral B,19
+EQ-001,Excavator,14,2022-06-08,Preventive,Hydraulics,182.8,1826.5,1,15170.77,Lateral B,60
+EQ-001,Excavator,14,2022-07-23,Preventive,Engine,106.5,921.2,1,10261.11,Diversion Dam,45
+EQ-001,Excavator,14,2022-09-07,Preventive,Electrical,154.2,1268.2,1,9811.69,Main Canal,46
+EQ-001,Excavator,14,2022-11-09,Emergency,Hydraulics,131.0,1248.8,8,46750.69,Diversion Dam,63
+EQ-001,Excavator,14,2023-01-15,Preventive,Tires/Tracks,79.4,1060.3,1,14688.35,Diversion Dam,67
+EQ-001,Excavator,14,2023-02-13,Preventive,Engine,115.5,1105.7,1,22193.16,Lateral A,29
+EQ-001,Excavator,14,2023-04-01,Emergency,Transmission,153.1,1509.8,16,63849.11,Main Canal,47
+EQ-001,Excavator,14,2023-07-12,Emergency,Tires/Tracks,118.4,1307.3,9,29193.1,Main Canal,102
+EQ-001,Excavator,14,2023-10-24,Preventive,Engine,132.9,1380.2,1,16209.73,Main Canal,104
+EQ-001,Excavator,14,2023-11-04,Preventive,Electrical,123.5,1398.9,1,13090.67,Lateral A,11
+EQ-001,Excavator,14,2024-01-20,Preventive,Cooling,115.7,1250.1,1,12843.56,Lateral B,77
+EQ-001,Excavator,14,2024-03-18,Preventive,Hydraulics,91.8,1212.0,1,10179.06,Lateral A,58
+EQ-001,Excavator,14,2024-05-04,Preventive,Hydraulics,138.1,1300.9,1,26518.2,Diversion Dam,47
+EQ-001,Excavator,14,2024-08-24,Emergency,Hydraulics,100.8,1363.3,8,45523.88,Diversion Dam,112
+EQ-001,Excavator,14,2024-09-05,Emergency,Engine,106.7,887.4,13,79337.91,Main Canal,12
+EQ-001,Excavator,14,2024-12-23,Preventive,Engine,111.3,1057.2,1,13597.3,Diversion Dam,109
+EQ-001,Excavator,14,2025-02-08,Preventive,Electrical,82.2,1073.5,1,8295.24,Main Canal,47
+EQ-001,Excavator,14,2025-09-23,Preventive,Hydraulics,113.8,1092.5,1,14761.33,Lateral B,227
+EQ-001,Excavator,14,2025-10-12,Emergency,Hydraulics,118.2,1214.7,10,53462.47,Lateral A,19
+EQ-001,Excavator,14,2025-12-22,Corrective,Hydraulics,124.6,1484.3,6,65808.04,Lateral A,71
+EQ-001,Excavator,14,2026-02-21,Preventive,Tires/Tracks,92.6,1081.7,1,13221.73,Lateral A,61
+EQ-001,Excavator,14,2026-03-17,Preventive,Cooling,128.3,1483.1,1,11984.01,Main Canal,24
+EQ-001,Excavator,14,2026-07-20,Preventive,Transmission,93.2,1006.4,1,16805.16,Main Canal,125
+EQ-001,Excavator,14,2026-08-20,Corrective,Cooling,120.3,1047.3,5,40594.49,Lateral B,31
+EQ-001,Excavator,14,2026-09-14,Preventive,Hydraulics,131.2,1649.4,1,15013.06,Pump Station,25
+EQ-001,Excavator,14,2026-10-22,Emergency,Cooling,106.3,1095.0,19,75703.93,Main Canal,38
+EQ-002,Water Pump,12,2022-03-04,Preventive,Engine,143.2,1693.3,1,11257.81,Diversion Dam,92
+EQ-002,Water Pump,12,2022-04-13,Emergency,Cooling,98.6,1059.6,7,12090.32,Lateral B,40
+EQ-002,Water Pump,12,2022-05-01,Preventive,Cooling,123.1,1194.5,1,5692.06,Main Canal,18
+EQ-002,Water Pump,12,2022-07-18,Preventive,Cooling,93.4,882.5,1,6565.22,Main Canal,78
+EQ-002,Water Pump,12,2022-08-24,Preventive,Engine,130.5,1084.6,1,5405.97,Pump Station,37
+EQ-002,Water Pump,12,2022-11-08,Preventive,Cooling,93.0,1212.2,1,7764.27,Diversion Dam,76
+EQ-002,Water Pump,12,2022-12-13,Preventive,Engine,143.8,1317.3,1,3591.63,Diversion Dam,35
+EQ-002,Water Pump,12,2023-01-03,Preventive,Electrical,153.0,2035.9,1,6457.07,Main Canal,21
+EQ-002,Water Pump,12,2023-03-11,Preventive,Cooling,96.7,1105.2,1,5290.93,Lateral B,67
+EQ-002,Water Pump,12,2023-04-07,Preventive,Electrical,101.4,901.8,1,7823.6,Pump Station,27
+EQ-002,Water Pump,12,2023-05-19,Emergency,Electrical,158.8,1677.8,19,57453.29,Main Canal,42
+EQ-002,Water Pump,12,2023-08-05,Preventive,Engine,70.3,762.0,1,5128.48,Lateral A,78
+EQ-002,Water Pump,12,2023-09-03,Preventive,Cooling,118.7,1510.3,1,6743.09,Pump Station,29
+EQ-002,Water Pump,12,2023-10-06,Corrective,Cooling,110.2,1490.0,4,11922.9,Lateral B,33
+EQ-002,Water Pump,12,2023-11-20,Corrective,Electrical,90.5,763.2,4,13939.84,Diversion Dam,45
+EQ-002,Water Pump,12,2024-01-03,Emergency,Cooling,121.3,1573.1,16,32190.24,Lateral A,44
+EQ-002,Water Pump,12,2024-03-20,Emergency,Cooling,92.0,1162.4,13,61184.8,Lateral A,77
+EQ-002,Water Pump,12,2024-04-21,Corrective,Engine,71.0,791.4,5,17241.37,Pump Station,32
+EQ-002,Water Pump,12,2024-05-20,Preventive,Cooling,132.4,1172.1,1,8360.36,Lateral B,29
+EQ-002,Water Pump,12,2024-06-23,Preventive,Electrical,146.4,1329.9,1,5024.05,Lateral B,34
+EQ-002,Water Pump,12,2024-08-18,Corrective,Electrical,125.9,1191.6,3,7582.12,Lateral B,56
+EQ-002,Water Pump,12,2025-02-20,Emergency,Electrical,127.7,1674.0,19,45468.76,Diversion Dam,186
+EQ-002,Water Pump,12,2025-03-12,Preventive,Electrical,91.2,786.7,1,4800.09,Lateral A,20
+EQ-002,Water Pump,12,2025-04-27,Emergency,Engine,111.3,1509.5,6,14870.46,Lateral A,46
+EQ-002,Water Pump,12,2025-05-12,Emergency,Cooling,73.8,1025.1,11,27100.32,Lateral A,15
+EQ-002,Water Pump,12,2025-07-27,Preventive,Cooling,119.1,1034.2,1,4059.77,Diversion Dam,76
+EQ-002,Water Pump,12,2025-09-18,Preventive,Electrical,115.9,1448.6,1,9671.24,Diversion Dam,53
+EQ-002,Water Pump,12,2025-10-01,Preventive,Cooling,78.0,1081.3,1,6021.07,Lateral B,13
+EQ-002,Water Pump,12,2025-11-02,Preventive,Cooling,141.9,1166.4,1,7040.26,Diversion Dam,32
+EQ-002,Water Pump,12,2025-12-26,Preventive,Cooling,84.1,1046.4,1,4396.4,Pump Station,54
+EQ-002,Water Pump,12,2026-02-25,Preventive,Electrical,146.3,1196.2,1,4650.0,Main Canal,61
+EQ-002,Water Pump,12,2026-03-19,Emergency,Electrical,144.1,1410.9,11,55003.17,Diversion Dam,22
+EQ-002,Water Pump,12,2026-05-04,Emergency,Electrical,105.3,1351.9,15,21460.29,Main Canal,46
+EQ-002,Water Pump,12,2026-07-21,Preventive,Cooling,106.4,1102.2,1,3331.97,Diversion Dam,78
+EQ-002,Water Pump,12,2026-09-10,Emergency,Engine,151.7,1791.1,10,18183.83,Lateral A,51
+EQ-002,Water Pump,12,2026-10-13,Preventive,Electrical,67.7,637.1,1,5464.6,Lateral B,33
+EQ-002,Water Pump,12,2026-11-25,Preventive,Cooling,96.9,915.8,1,4520.42,Lateral B,43
+EQ-002,Water Pump,12,2026-12-05,Preventive,Cooling,169.6,1841.1,1,7154.91,Pump Station,10
+EQ-003,Grader,6,2022-06-05,Preventive,Tires/Tracks,147.5,1211.4,1,8669.96,Diversion Dam,185
+EQ-003,Grader,6,2022-08-08,Emergency,Tires/Tracks,52.0,431.8,19,96816.32,Lateral B,64
+EQ-003,Grader,6,2022-09-18,Preventive,Hydraulics,136.2,1430.4,1,8733.2,Lateral A,41
+EQ-003,Grader,6,2022-10-08,Emergency,Transmission,84.1,890.7,7,18350.95,Lateral B,20
+EQ-003,Grader,6,2023-01-07,Preventive,Engine,53.0,719.6,1,10159.08,Pump Station,91
+EQ-003,Grader,6,2023-02-14,Emergency,Engine,121.2,976.3,14,57249.9,Main Canal,38
+EQ-003,Grader,6,2023-03-23,Preventive,Tires/Tracks,69.5,910.3,1,6871.66,Lateral A,37
+EQ-003,Grader,6,2023-04-08,Emergency,Electrical,154.9,2093.7,18,66227.13,Pump Station,16
+EQ-003,Grader,6,2023-05-27,Corrective,Hydraulics,154.6,1794.4,5,27461.45,Diversion Dam,49
+EQ-003,Grader,6,2023-06-14,Emergency,Hydraulics,128.5,1155.6,18,67676.64,Main Canal,18
+EQ-003,Grader,6,2023-10-04,Emergency,Tires/Tracks,143.8,1587.7,16,66837.79,Main Canal,112
+EQ-003,Grader,6,2023-12-25,Preventive,Electrical,154.9,1738.0,1,9457.95,Main Canal,82
+EQ-003,Grader,6,2024-02-20,Corrective,Tires/Tracks,78.7,911.4,2,12208.94,Pump Station,57
+EQ-003,Grader,6,2024-03-23,Preventive,Transmission,111.0,1371.0,1,10458.09,Lateral B,32
+EQ-003,Grader,6,2024-07-25,Preventive,Transmission,104.9,1399.8,1,7730.49,Lateral B,124
+EQ-003,Grader,6,2024-08-05,Preventive,Engine,116.8,1264.0,1,6586.15,Main Canal,11
+EQ-003,Grader,6,2024-11-12,Preventive,Tires/Tracks,140.4,1884.1,1,6654.26,Pump Station,99
+EQ-003,Grader,6,2025-02-01,Emergency,Transmission,155.9,2077.9,8,55282.84,Diversion Dam,81
+EQ-003,Grader,6,2025-03-17,Preventive,Tires/Tracks,189.5,2047.4,1,8373.25,Lateral B,44
+EQ-003,Grader,6,2025-04-10,Emergency,Tires/Tracks,117.0,1605.8,10,21998.68,Main Canal,24
+EQ-003,Grader,6,2025-05-06,Preventive,Engine,108.5,1208.3,1,6239.75,Lateral A,26
+EQ-003,Grader,6,2025-06-13,Preventive,Tires/Tracks,117.0,1013.5,1,5291.01,Diversion Dam,38
+EQ-003,Grader,6,2025-07-04,Preventive,Cooling,107.4,1473.5,1,6687.64,Diversion Dam,21
+EQ-003,Grader,6,2025-08-12,Preventive,Tires/Tracks,141.1,1588.2,1,7269.45,Main Canal,39
+EQ-003,Grader,6,2025-09-03,Preventive,Tires/Tracks,102.2,1045.3,1,10775.28,Lateral B,22
+EQ-003,Grader,6,2025-10-03,Corrective,Engine,106.3,914.6,5,21184.42,Diversion Dam,30
+EQ-003,Grader,6,2025-11-05,Corrective,Engine,91.2,1195.5,6,34963.97,Lateral B,33
+EQ-003,Grader,6,2026-01-15,Corrective,Cooling,144.1,1824.7,4,20037.36,Main Canal,71
+EQ-003,Grader,6,2026-02-08,Preventive,Engine,105.8,1450.3,1,9350.2,Lateral B,24
+EQ-003,Grader,6,2026-03-23,Preventive,Hydraulics,117.7,1026.0,1,12375.01,Lateral A,43
+EQ-003,Grader,6,2026-05-25,Corrective,Engine,140.0,1807.5,5,9409.47,Lateral B,63
+EQ-003,Grader,6,2026-07-23,Corrective,Hydraulics,121.9,1431.1,2,10954.66,Main Canal,59
+EQ-003,Grader,6,2026-10-06,Preventive,Cooling,84.9,711.2,1,8643.8,Main Canal,75
+EQ-003,Grader,6,2026-11-22,Preventive,Cooling,102.9,1271.9,1,6914.9,Lateral A,47
+EQ-003,Grader,6,2026-12-07,Preventive,Hydraulics,74.6,900.1,1,9998.52,Diversion Dam,15
+EQ-004,Dump Truck,15,2022-02-27,Preventive,Transmission,184.3,1808.6,1,7267.37,Diversion Dam,87
+EQ-004,Dump Truck,15,2022-04-20,Corrective,Transmission,173.3,1821.9,5,21216.18,Pump Station,52
+EQ-004,Dump Truck,15,2022-06-19,Emergency,Tires/Tracks,191.8,2297.8,17,50401.29,Main Canal,60
+EQ-004,Dump Truck,15,2022-07-24,Preventive,Engine,212.1,1861.1,1,6183.71,Diversion Dam,35
+EQ-004,Dump Truck,15,2022-08-21,Preventive,Engine,191.5,2337.8,1,10105.42,Diversion Dam,28
+EQ-004,Dump Truck,15,2022-11-09,Preventive,Tires/Tracks,202.1,2102.3,1,9716.06,Lateral A,80
+EQ-004,Dump Truck,15,2023-02-05,Emergency,Transmission,192.9,1930.3,17,58151.22,Lateral B,88
+EQ-004,Dump Truck,15,2023-03-11,Preventive,Tires/Tracks,189.6,2383.9,1,7901.17,Diversion Dam,34
+EQ-004,Dump Truck,15,2023-04-17,Preventive,Engine,212.8,2225.9,1,9598.91,Lateral A,37
+EQ-004,Dump Truck,15,2023-05-18,Emergency,Hydraulics,204.3,2663.1,11,44016.5,Main Canal,31
+EQ-004,Dump Truck,15,2023-06-19,Corrective,Engine,148.1,1560.9,5,21836.23,Diversion Dam,32
+EQ-004,Dump Truck,15,2023-10-26,Emergency,Tires/Tracks,186.8,2427.7,12,27217.17,Diversion Dam,129
+EQ-004,Dump Truck,15,2023-11-05,Corrective,Tires/Tracks,161.1,2254.8,4,14291.34,Pump Station,10
+EQ-004,Dump Truck,15,2023-12-03,Preventive,Transmission,188.4,1565.0,1,10099.25,Lateral A,28
+EQ-004,Dump Truck,15,2024-02-09,Preventive,Hydraulics,142.1,1820.1,1,13124.11,Lateral B,68
+EQ-004,Dump Truck,15,2024-03-06,Preventive,Engine,178.6,1500.7,1,9335.67,Main Canal,26
+EQ-004,Dump Truck,15,2024-04-07,Preventive,Tires/Tracks,157.3,1416.6,1,14291.06,Main Canal,32
+EQ-004,Dump Truck,15,2024-05-02,Corrective,Engine,153.6,1909.3,6,22270.32,Diversion Dam,25
+EQ-004,Dump Truck,15,2024-06-09,Preventive,Transmission,173.8,1607.5,1,4607.88,Lateral B,38
+EQ-004,Dump Truck,15,2024-08-21,Emergency,Transmission,166.4,1468.1,6,31234.81,Diversion Dam,73
+EQ-004,Dump Truck,15,2024-10-25,Preventive,Engine,176.0,2101.2,1,5883.26,Diversion Dam,65
+EQ-004,Dump Truck,15,2024-11-07,Corrective,Tires/Tracks,151.4,1255.9,5,18029.51,Diversion Dam,13
+EQ-004,Dump Truck,15,2025-01-17,Preventive,Tires/Tracks,151.1,1453.8,1,8783.02,Diversion Dam,71
+EQ-004,Dump Truck,15,2025-02-05,Preventive,Engine,197.4,2638.2,1,5558.43,Main Canal,19
+EQ-004,Dump Truck,15,2025-04-23,Corrective,Engine,214.3,2467.5,6,41799.07,Diversion Dam,77
+EQ-004,Dump Truck,15,2025-05-09,Emergency,Transmission,213.1,1877.2,11,43559.4,Lateral A,16
+EQ-004,Dump Truck,15,2025-07-10,Corrective,Tires/Tracks,154.0,2053.0,3,12434.87,Lateral A,62
+EQ-004,Dump Truck,15,2025-09-21,Preventive,Electrical,130.7,1688.9,1,8288.76,Main Canal,73
+EQ-004,Dump Truck,15,2025-10-04,Corrective,Cooling,153.5,1970.2,6,27676.9,Lateral A,13
+EQ-004,Dump Truck,15,2025-11-22,Corrective,Transmission,146.4,1684.8,6,25811.99,Diversion Dam,49
+EQ-004,Dump Truck,15,2025-12-18,Emergency,Tires/Tracks,191.5,2001.1,17,93461.07,Diversion Dam,26
+EQ-004,Dump Truck,15,2026-01-22,Preventive,Hydraulics,165.7,1890.2,1,11228.12,Lateral A,35
+EQ-004,Dump Truck,15,2026-02-08,Corrective,Transmission,157.9,1420.2,5,34378.43,Lateral A,17
+EQ-004,Dump Truck,15,2026-04-24,Preventive,Tires/Tracks,164.8,1909.3,1,10245.68,Lateral A,75
+EQ-004,Dump Truck,15,2026-06-18,Preventive,Engine,166.6,2013.3,1,7016.8,Lateral B,55
+EQ-004,Dump Truck,15,2026-08-10,Corrective,Engine,121.7,1215.4,5,21991.78,Lateral B,53
+EQ-004,Dump Truck,15,2026-10-23,Emergency,Transmission,180.2,2486.0,12,44726.81,Pump Station,74
+EQ-005,Dump Truck,7,2022-01-26,Corrective,Tires/Tracks,111.3,1267.7,4,21815.63,Main Canal,55
+EQ-005,Dump Truck,7,2022-04-26,Emergency,Tires/Tracks,101.3,995.2,18,67052.8,Pump Station,90
+EQ-005,Dump Truck,7,2022-06-26,Preventive,Tires/Tracks,72.9,853.5,1,8344.12,Main Canal,61
+EQ-005,Dump Truck,7,2022-07-16,Corrective,Engine,117.3,1006.7,4,9905.34,Main Canal,20
+EQ-005,Dump Truck,7,2022-09-07,Emergency,Electrical,156.5,1654.7,14,44455.15,Pump Station,53
+EQ-005,Dump Truck,7,2022-10-10,Preventive,Engine,96.8,950.0,1,6743.28,Diversion Dam,33
+EQ-005,Dump Truck,7,2022-12-09,Emergency,Tires/Tracks,77.7,871.0,9,37263.4,Main Canal,60
+EQ-005,Dump Truck,7,2023-03-22,Preventive,Engine,132.9,1832.3,1,9405.7,Lateral A,103
+EQ-005,Dump Truck,7,2023-04-19,Preventive,Tires/Tracks,134.0,1174.0,1,5189.57,Diversion Dam,28
+EQ-005,Dump Truck,7,2023-06-11,Preventive,Transmission,117.3,1210.1,1,7636.96,Pump Station,53
+EQ-005,Dump Truck,7,2023-07-06,Emergency,Transmission,141.2,1648.5,13,36294.49,Pump Station,25
+EQ-005,Dump Truck,7,2023-08-09,Preventive,Transmission,63.2,876.4,1,9983.12,Lateral A,34
+EQ-005,Dump Truck,7,2023-09-16,Emergency,Tires/Tracks,104.9,1177.3,8,31746.0,Main Canal,38
+EQ-005,Dump Truck,7,2023-11-14,Preventive,Hydraulics,165.7,1550.6,1,6505.08,Diversion Dam,59
+EQ-005,Dump Truck,7,2023-12-17,Preventive,Engine,110.7,1319.5,1,12789.03,Lateral B,33
+EQ-005,Dump Truck,7,2024-02-22,Emergency,Engine,126.4,1388.2,16,41155.3,Diversion Dam,67
+EQ-005,Dump Truck,7,2024-03-01,Preventive,Transmission,99.0,831.7,1,6881.55,Lateral B,8
+EQ-005,Dump Truck,7,2024-05-20,Preventive,Electrical,117.3,980.5,1,7030.56,Lateral B,80
+EQ-005,Dump Truck,7,2024-09-13,Preventive,Tires/Tracks,167.5,2305.2,1,11213.52,Lateral A,116
+EQ-005,Dump Truck,7,2024-10-17,Preventive,Transmission,134.7,1680.0,1,5474.44,Pump Station,34
+EQ-005,Dump Truck,7,2024-11-11,Preventive,Engine,109.7,1506.4,1,15753.01,Diversion Dam,25
+EQ-005,Dump Truck,7,2024-12-08,Preventive,Tires/Tracks,121.2,1097.4,1,10607.0,Diversion Dam,27
+EQ-005,Dump Truck,7,2025-01-22,Corrective,Engine,118.2,1445.7,4,14435.76,Lateral A,45
+EQ-005,Dump Truck,7,2025-02-12,Preventive,Transmission,118.1,1115.1,1,7087.57,Diversion Dam,21
+EQ-005,Dump Truck,7,2025-03-05,Corrective,Tires/Tracks,104.7,1009.0,2,20756.67,Lateral A,21
+EQ-005,Dump Truck,7,2025-04-01,Corrective,Tires/Tracks,132.4,1454.6,4,14041.36,Lateral A,27
+EQ-005,Dump Truck,7,2025-12-21,Corrective,Transmission,105.7,1196.2,2,12508.78,Lateral B,264
+EQ-005,Dump Truck,7,2026-02-20,Preventive,Electrical,128.7,1272.6,1,7767.6,Diversion Dam,61
+EQ-005,Dump Truck,7,2026-03-21,Preventive,Tires/Tracks,144.1,1299.6,1,9910.44,Lateral A,29
+EQ-005,Dump Truck,7,2026-04-21,Corrective,Tires/Tracks,95.5,864.2,2,9161.69,Diversion Dam,31
+EQ-005,Dump Truck,7,2026-06-25,Preventive,Engine,113.5,1564.8,1,6943.37,Diversion Dam,65
+EQ-005,Dump Truck,7,2026-07-01,Corrective,Tires/Tracks,70.3,914.9,4,17332.59,Pump Station,6
+EQ-005,Dump Truck,7,2026-08-19,Preventive,Engine,135.7,1745.3,1,8023.09,Main Canal,49
+EQ-005,Dump Truck,7,2026-09-04,Corrective,Engine,69.5,755.7,3,12560.66,Main Canal,16
+EQ-006,Bulldozer,5,2022-02-18,Corrective,Tires/Tracks,116.0,1253.5,4,47524.88,Pump Station,78
+EQ-006,Bulldozer,5,2022-03-05,Corrective,Electrical,144.0,1381.4,2,19755.84,Pump Station,15
+EQ-006,Bulldozer,5,2022-04-04,Preventive,Hydraulics,112.0,1163.9,1,9584.16,Lateral B,30
+EQ-006,Bulldozer,5,2022-05-03,Preventive,Electrical,111.2,1455.2,1,22938.66,Lateral A,29
+EQ-006,Bulldozer,5,2022-06-15,Corrective,Tires/Tracks,136.9,1737.2,2,22053.65,Pump Station,43
+EQ-006,Bulldozer,5,2022-09-02,Preventive,Tires/Tracks,104.9,913.4,1,14224.27,Diversion Dam,79
+EQ-006,Bulldozer,5,2022-10-09,Preventive,Tires/Tracks,107.0,1014.6,1,14030.41,Lateral A,37
+EQ-006,Bulldozer,5,2023-01-22,Preventive,Electrical,119.7,1210.6,1,33424.65,Pump Station,105
+EQ-006,Bulldozer,5,2023-03-02,Preventive,Hydraulics,92.6,953.4,1,13244.78,Diversion Dam,39
+EQ-006,Bulldozer,5,2023-06-07,Preventive,Tires/Tracks,69.6,649.0,1,15014.67,Pump Station,97
+EQ-006,Bulldozer,5,2023-09-13,Preventive,Hydraulics,126.0,1046.5,1,21223.84,Main Canal,98
+EQ-006,Bulldozer,5,2023-11-15,Corrective,Tires/Tracks,96.7,907.5,6,92767.31,Lateral B,63
+EQ-006,Bulldozer,5,2023-12-10,Preventive,Transmission,97.7,1044.7,1,28906.9,Pump Station,25
+EQ-006,Bulldozer,5,2024-02-01,Corrective,Engine,95.5,1281.0,6,33579.21,Lateral B,53
+EQ-006,Bulldozer,5,2024-04-23,Emergency,Engine,76.5,646.3,8,101784.19,Main Canal,82
+EQ-006,Bulldozer,5,2024-05-15,Preventive,Tires/Tracks,96.8,1077.3,1,16182.95,Pump Station,22
+EQ-006,Bulldozer,5,2024-07-20,Emergency,Hydraulics,75.8,718.4,11,66449.6,Pump Station,66
+EQ-006,Bulldozer,5,2024-09-26,Emergency,Hydraulics,90.6,1099.7,18,150976.96,Pump Station,68
+EQ-006,Bulldozer,5,2024-11-27,Preventive,Transmission,137.5,1211.3,1,11989.04,Pump Station,62
+EQ-006,Bulldozer,5,2025-03-21,Emergency,Hydraulics,106.4,1002.5,19,281860.5,Lateral A,114
+EQ-006,Bulldozer,5,2025-05-02,Preventive,Electrical,77.6,867.1,1,10904.41,Pump Station,42
+EQ-006,Bulldozer,5,2025-08-12,Preventive,Hydraulics,49.1,525.4,1,22781.73,Lateral B,102
+EQ-006,Bulldozer,5,2025-09-12,Emergency,Tires/Tracks,68.5,561.6,15,56222.61,Lateral B,31
+EQ-006,Bulldozer,5,2025-11-03,Preventive,Transmission,98.9,1242.3,1,14444.49,Lateral A,52
+EQ-006,Bulldozer,5,2025-12-07,Preventive,Cooling,110.0,1069.2,1,9034.57,Diversion Dam,34
+EQ-006,Bulldozer,5,2026-01-19,Preventive,Transmission,98.4,1295.5,1,15104.0,Diversion Dam,43
+EQ-006,Bulldozer,5,2026-03-11,Corrective,Cooling,88.0,1182.5,4,26013.45,Lateral B,51
+EQ-006,Bulldozer,5,2026-05-02,Preventive,Transmission,120.4,1504.0,1,15113.62,Lateral B,52
+EQ-006,Bulldozer,5,2026-06-12,Corrective,Hydraulics,110.3,1384.6,3,15193.78,Diversion Dam,41
+EQ-006,Bulldozer,5,2026-08-27,Preventive,Engine,94.0,1079.7,1,18835.56,Lateral A,76
+EQ-006,Bulldozer,5,2026-09-01,Preventive,Hydraulics,119.8,1535.9,1,24952.2,Lateral B,5
+EQ-006,Bulldozer,5,2026-11-15,Preventive,Hydraulics,127.0,1567.9,1,13799.96,Main Canal,75
+EQ-007,Excavator,14,2022-02-16,Corrective,Engine,155.2,1904.3,3,36770.13,Lateral A,76
+EQ-007,Excavator,14,2022-03-09,Preventive,Tires/Tracks,116.7,1005.3,1,16476.17,Pump Station,21
+EQ-007,Excavator,14,2022-04-17,Emergency,Hydraulics,56.1,508.3,18,113411.8,Lateral A,39
+EQ-007,Excavator,14,2022-07-17,Preventive,Engine,106.7,1475.4,1,14632.63,Diversion Dam,91
+EQ-007,Excavator,14,2022-11-02,Corrective,Transmission,139.8,1738.4,6,35458.95,Lateral B,108
+EQ-007,Excavator,14,2022-12-19,Corrective,Hydraulics,62.0,768.3,5,28543.41,Lateral B,47
+EQ-007,Excavator,14,2023-01-27,Corrective,Tires/Tracks,67.0,881.8,2,12672.18,Diversion Dam,39
+EQ-007,Excavator,14,2023-02-06,Preventive,Hydraulics,93.1,1295.9,1,9686.01,Diversion Dam,10
+EQ-007,Excavator,14,2023-03-13,Corrective,Hydraulics,91.2,885.6,2,19324.28,Main Canal,35
+EQ-007,Excavator,14,2023-04-01,Preventive,Cooling,115.4,1003.3,1,12847.48,Lateral B,19
+EQ-007,Excavator,14,2023-06-08,Preventive,Hydraulics,104.1,1108.3,1,13632.72,Main Canal,68
+EQ-007,Excavator,14,2023-07-15,Emergency,Hydraulics,102.3,885.4,15,105823.63,Pump Station,37
+EQ-007,Excavator,14,2023-08-13,Corrective,Hydraulics,122.2,1413.0,3,22252.07,Diversion Dam,29
+EQ-007,Excavator,14,2023-09-18,Corrective,Tires/Tracks,90.8,738.7,4,34154.45,Main Canal,36
+EQ-007,Excavator,14,2023-12-21,Preventive,Engine,107.7,1215.2,1,11464.94,Diversion Dam,94
+EQ-007,Excavator,14,2024-01-22,Emergency,Tires/Tracks,138.1,1502.0,7,53084.89,Lateral B,32
+EQ-007,Excavator,14,2024-03-01,Corrective,Hydraulics,114.0,1255.5,2,21920.45,Main Canal,39
+EQ-007,Excavator,14,2024-05-24,Corrective,Electrical,76.7,857.4,4,30843.28,Lateral A,84
+EQ-007,Excavator,14,2024-07-20,Corrective,Tires/Tracks,100.1,1205.8,3,32363.15,Lateral A,57
+EQ-007,Excavator,14,2024-08-14,Preventive,Hydraulics,126.5,1446.1,1,10389.1,Lateral B,25
+EQ-007,Excavator,14,2024-09-02,Emergency,Engine,81.9,1022.7,13,174390.43,Lateral B,19
+EQ-007,Excavator,14,2024-10-09,Preventive,Tires/Tracks,97.7,981.6,1,9069.85,Pump Station,37
+EQ-007,Excavator,14,2024-11-04,Emergency,Engine,102.3,980.6,12,80908.16,Pump Station,26
+EQ-007,Excavator,14,2024-12-26,Emergency,Hydraulics,60.6,622.0,17,63908.72,Main Canal,52
+EQ-007,Excavator,14,2025-01-27,Emergency,Hydraulics,87.1,1214.9,14,82845.9,Main Canal,32
+EQ-007,Excavator,14,2025-03-22,Preventive,Tires/Tracks,94.3,999.8,1,14564.97,Pump Station,54
+EQ-007,Excavator,14,2025-06-02,Preventive,Engine,64.8,531.7,1,11301.23,Pump Station,72
+EQ-007,Excavator,14,2025-11-21,Emergency,Hydraulics,119.8,1263.6,15,97283.75,Lateral B,172
+EQ-007,Excavator,14,2026-01-24,Emergency,Hydraulics,129.3,1424.5,16,90825.29,Lateral B,64
+EQ-007,Excavator,14,2026-02-21,Corrective,Hydraulics,96.9,1231.5,3,48395.53,Diversion Dam,28
+EQ-007,Excavator,14,2026-05-26,Preventive,Hydraulics,131.2,1139.9,1,12672.15,Lateral B,94
+EQ-007,Excavator,14,2026-08-10,Emergency,Hydraulics,133.4,1162.3,13,92158.77,Lateral B,76
+EQ-007,Excavator,14,2026-11-08,Preventive,Hydraulics,89.8,1256.6,1,10547.31,Lateral B,90
+EQ-007,Excavator,14,2026-12-07,Preventive,Engine,125.8,1722.1,1,8383.7,Main Canal,29
+EQ-008,Water Pump,6,2022-01-09,Corrective,Cooling,83.1,1016.0,3,9750.05,Main Canal,38
+EQ-008,Water Pump,6,2022-02-16,Corrective,Engine,100.7,1257.4,2,5626.21,Pump Station,38
+EQ-008,Water Pump,6,2022-04-23,Preventive,Engine,160.3,1527.0,1,4149.65,Lateral A,66
+EQ-008,Water Pump,6,2022-05-06,Preventive,Electrical,105.5,1332.5,1,4763.13,Lateral A,13
+EQ-008,Water Pump,6,2022-06-08,Preventive,Cooling,137.0,1448.9,1,6726.27,Diversion Dam,33
+EQ-008,Water Pump,6,2022-09-01,Emergency,Electrical,88.3,1167.5,15,27653.36,Pump Station,85
+EQ-008,Water Pump,6,2023-03-03,Preventive,Electrical,124.5,1249.1,1,4053.17,Pump Station,183
+EQ-008,Water Pump,6,2023-05-19,Preventive,Electrical,109.0,1335.4,1,8097.69,Main Canal,77
+EQ-008,Water Pump,6,2023-07-17,Preventive,Engine,94.5,1293.8,1,7944.41,Main Canal,59
+EQ-008,Water Pump,6,2023-09-07,Corrective,Electrical,135.8,1818.8,4,16060.79,Lateral B,52
+EQ-008,Water Pump,6,2023-11-11,Corrective,Engine,105.1,1154.0,3,9002.3,Lateral A,65
+EQ-008,Water Pump,6,2024-01-26,Emergency,Cooling,125.8,1155.8,10,16083.92,Lateral A,76
+EQ-008,Water Pump,6,2024-03-23,Preventive,Electrical,110.3,1457.4,1,6244.3,Main Canal,57
+EQ-008,Water Pump,6,2024-04-16,Corrective,Cooling,70.5,870.0,4,10206.49,Main Canal,24
+EQ-008,Water Pump,6,2024-05-27,Emergency,Engine,91.2,858.5,10,18069.77,Main Canal,41
+EQ-008,Water Pump,6,2024-06-21,Preventive,Cooling,97.7,1268.2,1,6056.87,Lateral B,25
+EQ-008,Water Pump,6,2024-07-08,Preventive,Electrical,111.4,1136.2,1,6323.43,Pump Station,17
+EQ-008,Water Pump,6,2024-08-08,Corrective,Electrical,141.4,1871.7,4,13544.98,Lateral A,31
+EQ-008,Water Pump,6,2024-10-13,Corrective,Engine,87.4,1099.5,5,11735.37,Main Canal,66
+EQ-008,Water Pump,6,2024-12-10,Preventive,Electrical,131.1,1517.0,1,5291.97,Pump Station,58
+EQ-008,Water Pump,6,2025-02-11,Preventive,Cooling,147.6,1970.6,1,5537.77,Lateral B,63
+EQ-008,Water Pump,6,2025-04-15,Corrective,Cooling,118.1,1240.2,4,8598.59,Diversion Dam,63
+EQ-008,Water Pump,6,2025-05-25,Corrective,Engine,147.0,1285.3,4,14697.5,Lateral B,40
+EQ-008,Water Pump,6,2025-06-21,Preventive,Engine,149.8,1766.4,1,4540.6,Pump Station,27
+EQ-008,Water Pump,6,2025-11-25,Preventive,Electrical,94.6,1323.7,1,5524.92,Pump Station,157
+EQ-008,Water Pump,6,2025-12-01,Preventive,Engine,117.7,1353.5,1,5300.37,Lateral B,6
+EQ-008,Water Pump,6,2026-07-01,Emergency,Cooling,68.8,587.8,17,32017.72,Lateral B,212
+EQ-008,Water Pump,6,2026-09-01,Preventive,Electrical,137.7,1816.2,1,6737.15,Lateral B,62
+EQ-008,Water Pump,6,2026-11-08,Emergency,Electrical,99.1,1093.2,11,21531.95,Main Canal,68
+EQ-008,Water Pump,6,2026-12-07,Preventive,Cooling,135.7,1175.7,1,4201.17,Lateral A,29
+EQ-009,Backhoe,2,2022-03-06,Preventive,Transmission,40.8,526.4,1,12817.48,Lateral B,94
+EQ-009,Backhoe,2,2022-04-06,Preventive,Hydraulics,32.5,444.0,1,9097.08,Diversion Dam,31
+EQ-009,Backhoe,2,2022-06-22,Preventive,Engine,68.9,897.0,1,7036.27,Main Canal,77
+EQ-009,Backhoe,2,2022-07-01,Corrective,Transmission,26.4,310.7,3,21466.28,Main Canal,9
+EQ-009,Backhoe,2,2022-09-26,Preventive,Transmission,58.6,711.6,1,10939.9,Pump Station,87
+EQ-009,Backhoe,2,2022-10-01,Preventive,Engine,22.0,242.6,1,9920.52,Lateral A,5
+EQ-009,Backhoe,2,2022-11-15,Preventive,Hydraulics,43.9,494.8,1,8168.66,Main Canal,45
+EQ-009,Backhoe,2,2022-12-03,Corrective,Engine,10.0,107.8,5,26866.49,Pump Station,18
+EQ-009,Backhoe,2,2023-01-23,Preventive,Transmission,67.0,552.5,1,9362.99,Lateral B,51
+EQ-009,Backhoe,2,2023-02-13,Emergency,Tires/Tracks,64.1,722.7,15,94770.68,Lateral B,21
+EQ-009,Backhoe,2,2023-06-04,Preventive,Hydraulics,38.7,412.5,1,10053.28,Main Canal,111
+EQ-009,Backhoe,2,2023-07-06,Preventive,Electrical,72.7,635.9,1,9741.66,Pump Station,32
+EQ-009,Backhoe,2,2023-08-20,Preventive,Cooling,10.0,120.0,1,11602.5,Diversion Dam,45
+EQ-009,Backhoe,2,2023-09-20,Corrective,Hydraulics,31.8,321.6,5,28966.56,Pump Station,31
+EQ-009,Backhoe,2,2023-12-09,Preventive,Electrical,34.5,462.7,1,16053.71,Main Canal,80
+EQ-009,Backhoe,2,2024-03-16,Preventive,Hydraulics,20.5,193.3,1,11819.03,Lateral B,98
+EQ-009,Backhoe,2,2024-04-16,Preventive,Hydraulics,48.6,449.6,1,7688.84,Lateral B,31
+EQ-009,Backhoe,2,2024-06-20,Preventive,Hydraulics,41.8,517.7,1,10524.63,Diversion Dam,65
+EQ-009,Backhoe,2,2024-11-07,Preventive,Hydraulics,10.0,86.4,1,5782.11,Diversion Dam,140
+EQ-009,Backhoe,2,2024-12-09,Preventive,Hydraulics,41.8,559.0,1,7622.07,Lateral A,32
+EQ-009,Backhoe,2,2025-01-20,Preventive,Hydraulics,10.0,114.9,1,5881.78,Lateral B,42
+EQ-009,Backhoe,2,2025-02-04,Preventive,Tires/Tracks,24.7,220.5,1,16282.81,Lateral A,15
+EQ-009,Backhoe,2,2025-04-22,Preventive,Hydraulics,80.7,829.8,1,7637.19,Lateral A,77
+EQ-009,Backhoe,2,2025-08-22,Corrective,Tires/Tracks,35.8,369.4,6,34123.93,Diversion Dam,122
+EQ-009,Backhoe,2,2025-11-14,Corrective,Cooling,85.0,807.4,6,20825.76,Pump Station,84
+EQ-009,Backhoe,2,2025-12-01,Preventive,Engine,23.3,258.3,1,7719.44,Diversion Dam,17
+EQ-009,Backhoe,2,2026-02-19,Preventive,Engine,35.3,471.7,1,9106.95,Pump Station,80
+EQ-009,Backhoe,2,2026-03-20,Corrective,Hydraulics,61.3,684.9,3,16379.22,Lateral A,29
+EQ-009,Backhoe,2,2026-06-09,Preventive,Tires/Tracks,74.8,682.4,1,6574.78,Lateral A,81
+EQ-009,Backhoe,2,2026-07-27,Preventive,Engine,76.2,973.9,1,10073.48,Diversion Dam,48
+EQ-009,Backhoe,2,2026-11-12,Emergency,Engine,22.5,239.6,14,82693.06,Lateral A,108
+EQ-010,Excavator,8,2022-03-09,Emergency,Hydraulics,108.7,1205.2,9,51757.18,Pump Station,97
+EQ-010,Excavator,8,2022-04-15,Emergency,Hydraulics,136.0,1652.4,7,26148.88,Pump Station,37
+EQ-010,Excavator,8,2022-06-16,Preventive,Tires/Tracks,105.8,1383.3,1,9473.3,Main Canal,62
+EQ-010,Excavator,8,2022-09-15,Preventive,Engine,104.1,907.3,1,17001.98,Lateral B,91
+EQ-010,Excavator,8,2022-10-18,Emergency,Engine,139.0,1145.3,18,123971.23,Main Canal,33
+EQ-010,Excavator,8,2022-11-13,Preventive,Electrical,112.8,1362.6,1,15464.08,Lateral B,26
+EQ-010,Excavator,8,2022-12-24,Preventive,Hydraulics,69.6,864.0,1,11368.48,Lateral B,41
+EQ-010,Excavator,8,2023-01-24,Preventive,Transmission,129.2,1243.7,1,13328.81,Pump Station,31
+EQ-010,Excavator,8,2023-02-17,Corrective,Hydraulics,98.4,1134.3,2,15582.03,Lateral B,24
+EQ-010,Excavator,8,2023-03-16,Corrective,Hydraulics,112.4,1115.2,2,16603.18,Lateral A,27
+EQ-010,Excavator,8,2023-07-06,Corrective,Hydraulics,95.7,1003.6,5,28030.47,Lateral B,112
+EQ-010,Excavator,8,2023-08-23,Preventive,Transmission,85.5,694.0,1,7880.47,Main Canal,48
+EQ-010,Excavator,8,2023-09-25,Corrective,Hydraulics,94.1,844.6,2,19041.12,Lateral B,33
+EQ-010,Excavator,8,2023-10-09,Preventive,Engine,128.8,1114.3,1,17147.48,Lateral A,14
+EQ-010,Excavator,8,2023-11-06,Preventive,Cooling,156.1,2160.9,1,10638.61,Pump Station,28
+EQ-010,Excavator,8,2023-12-24,Corrective,Engine,122.3,1256.9,5,48679.71,Diversion Dam,48
+EQ-010,Excavator,8,2024-03-12,Preventive,Hydraulics,93.4,1002.7,1,17723.95,Main Canal,79
+EQ-010,Excavator,8,2024-04-23,Emergency,Cooling,144.2,1293.0,9,53020.51,Pump Station,42
+EQ-010,Excavator,8,2024-06-05,Preventive,Tires/Tracks,125.8,1163.3,1,9600.76,Lateral A,43
+EQ-010,Excavator,8,2024-10-20,Emergency,Cooling,83.2,1071.9,15,56495.33,Main Canal,137
+EQ-010,Excavator,8,2024-11-18,Corrective,Cooling,117.6,1049.5,3,23986.19,Pump Station,29
+EQ-010,Excavator,8,2025-01-13,Corrective,Engine,101.7,1405.2,6,31963.98,Main Canal,56
+EQ-010,Excavator,8,2025-02-21,Preventive,Hydraulics,112.0,1018.9,1,9180.73,Lateral A,39
+EQ-010,Excavator,8,2025-03-06,Preventive,Tires/Tracks,111.0,1361.2,1,16481.2,Lateral B,13
+EQ-010,Excavator,8,2025-07-21,Emergency,Engine,149.4,1338.9,16,71667.55,Lateral A,137
+EQ-010,Excavator,8,2025-11-25,Corrective,Hydraulics,116.9,1004.2,4,37644.94,Pump Station,127
+EQ-010,Excavator,8,2026-02-08,Preventive,Engine,145.5,1820.0,1,20462.73,Lateral B,75
+EQ-010,Excavator,8,2026-03-09,Preventive,Tires/Tracks,115.7,989.0,1,19882.47,Lateral A,29
+EQ-010,Excavator,8,2026-04-12,Preventive,Transmission,101.8,900.7,1,16418.76,Lateral B,34
+EQ-010,Excavator,8,2026-05-23,Corrective,Engine,78.3,734.2,6,39332.84,Pump Station,41
+EQ-010,Excavator,8,2026-09-09,Corrective,Tires/Tracks,108.7,1358.0,2,20901.87,Diversion Dam,109
+EQ-010,Excavator,8,2026-11-09,Corrective,Engine,94.7,1203.0,5,32062.07,Diversion Dam,61
+EQ-011,Grader,12,2022-01-13,Emergency,Tires/Tracks,49.3,466.4,13,59788.82,Lateral A,42
+EQ-011,Grader,12,2022-03-02,Emergency,Transmission,24.8,342.4,8,29551.04,Pump Station,48
+EQ-011,Grader,12,2022-08-01,Emergency,Engine,70.5,894.4,9,32380.16,Lateral A,152
+EQ-011,Grader,12,2022-10-26,Preventive,Electrical,28.2,369.8,1,7958.08,Diversion Dam,86
+EQ-011,Grader,12,2022-12-25,Corrective,Engine,24.9,228.8,2,15795.01,Lateral A,60
+EQ-011,Grader,12,2023-05-20,Preventive,Hydraulics,71.3,851.1,1,7265.5,Lateral A,146
+EQ-011,Grader,12,2023-06-13,Preventive,Hydraulics,21.8,217.4,1,10796.08,Lateral A,24
+EQ-011,Grader,12,2023-07-22,Emergency,Engine,68.9,941.4,9,31442.68,Lateral B,39
+EQ-011,Grader,12,2023-08-07,Emergency,Tires/Tracks,27.2,226.9,9,75570.17,Pump Station,16
+EQ-011,Grader,12,2023-10-01,Preventive,Tires/Tracks,54.9,681.1,1,9933.54,Main Canal,55
+EQ-011,Grader,12,2024-01-10,Corrective,Engine,10.0,84.2,2,9082.35,Main Canal,101
+EQ-011,Grader,12,2024-02-22,Preventive,Engine,62.5,725.1,1,12483.59,Diversion Dam,43
+EQ-011,Grader,12,2024-04-02,Preventive,Tires/Tracks,89.7,1246.9,1,17074.16,Diversion Dam,40
+EQ-011,Grader,12,2024-06-04,Emergency,Cooling,70.3,769.9,6,27048.62,Lateral B,63
+EQ-011,Grader,12,2024-07-01,Preventive,Engine,74.4,682.1,1,11684.19,Diversion Dam,27
+EQ-011,Grader,12,2024-08-07,Preventive,Tires/Tracks,12.8,114.1,1,10994.84,Lateral A,37
+EQ-011,Grader,12,2025-03-03,Emergency,Transmission,28.4,362.1,19,95452.75,Main Canal,208
+EQ-011,Grader,12,2025-05-24,Emergency,Hydraulics,24.2,311.4,17,70072.28,Lateral A,82
+EQ-011,Grader,12,2025-08-22,Emergency,Transmission,21.3,184.5,10,31159.84,Pump Station,90
+EQ-011,Grader,12,2025-09-10,Emergency,Hydraulics,26.5,263.7,12,56352.45,Diversion Dam,19
+EQ-011,Grader,12,2026-01-04,Corrective,Electrical,70.6,976.3,2,15990.84,Diversion Dam,116
+EQ-011,Grader,12,2026-03-26,Preventive,Hydraulics,53.5,441.8,1,11057.04,Main Canal,81
+EQ-011,Grader,12,2026-04-05,Preventive,Engine,25.9,326.1,1,7293.92,Lateral A,10
+EQ-011,Grader,12,2026-06-26,Preventive,Tires/Tracks,11.5,124.9,1,7857.68,Pump Station,82
+EQ-011,Grader,12,2026-07-04,Preventive,Hydraulics,54.7,500.4,1,12677.86,Main Canal,8
+EQ-011,Grader,12,2026-10-02,Corrective,Tires/Tracks,69.4,758.2,2,24759.32,Pump Station,90
+EQ-012,Bulldozer,3,2022-01-24,Preventive,Hydraulics,116.4,974.2,1,19646.19,Lateral A,53
+EQ-012,Bulldozer,3,2022-02-13,Preventive,Transmission,83.1,810.5,1,22700.94,Diversion Dam,20
+EQ-012,Bulldozer,3,2022-03-06,Emergency,Engine,137.8,1688.0,17,126847.08,Lateral A,21
+EQ-012,Bulldozer,3,2022-07-03,Corrective,Hydraulics,108.9,1029.6,6,50416.24,Diversion Dam,119
+EQ-012,Bulldozer,3,2022-08-06,Preventive,Transmission,101.6,1313.3,1,26490.37,Lateral A,34
+EQ-012,Bulldozer,3,2022-09-06,Preventive,Transmission,109.0,1129.1,1,14810.48,Pump Station,31
+EQ-012,Bulldozer,3,2022-10-15,Corrective,Hydraulics,81.7,889.2,2,19661.72,Lateral B,39
+EQ-012,Bulldozer,3,2023-01-05,Preventive,Hydraulics,135.2,1607.1,1,11997.0,Lateral A,82
+EQ-012,Bulldozer,3,2023-02-11,Emergency,Engine,123.8,1306.1,18,113408.19,Diversion Dam,37
+EQ-012,Bulldozer,3,2023-03-18,Preventive,Tires/Tracks,161.5,1832.1,1,19067.7,Lateral A,35
+EQ-012,Bulldozer,3,2023-04-16,Preventive,Hydraulics,98.9,1205.8,1,17024.87,Lateral B,29
+EQ-012,Bulldozer,3,2023-06-07,Emergency,Tires/Tracks,138.4,1164.2,16,109119.29,Main Canal,52
+EQ-012,Bulldozer,3,2023-08-14,Preventive,Hydraulics,111.6,960.3,1,16164.29,Lateral B,68
+EQ-012,Bulldozer,3,2023-10-15,Corrective,Transmission,103.8,866.3,4,30477.71,Lateral A,62
+EQ-012,Bulldozer,3,2024-01-08,Emergency,Engine,116.4,1576.9,10,70187.56,Lateral B,85
+EQ-012,Bulldozer,3,2024-06-21,Corrective,Engine,96.9,928.6,2,11255.15,Lateral A,165
+EQ-012,Bulldozer,3,2024-07-02,Preventive,Tires/Tracks,78.0,777.1,1,16955.92,Lateral A,11
+EQ-012,Bulldozer,3,2024-11-01,Preventive,Electrical,125.6,1601.9,1,17478.4,Diversion Dam,122
+EQ-012,Bulldozer,3,2024-12-13,Corrective,Tires/Tracks,108.2,1060.8,5,24921.58,Pump Station,42
+EQ-012,Bulldozer,3,2025-01-22,Preventive,Hydraulics,90.1,954.6,1,12454.03,Lateral B,40
+EQ-012,Bulldozer,3,2025-06-10,Preventive,Tires/Tracks,72.1,899.7,1,14631.87,Pump Station,139
+EQ-012,Bulldozer,3,2025-07-17,Emergency,Transmission,71.4,920.4,19,126136.47,Diversion Dam,37
+EQ-012,Bulldozer,3,2025-10-12,Preventive,Transmission,113.4,1293.2,1,22477.2,Main Canal,87
+EQ-012,Bulldozer,3,2025-11-12,Corrective,Tires/Tracks,119.5,1652.7,6,28111.97,Diversion Dam,31
+EQ-012,Bulldozer,3,2026-03-02,Preventive,Engine,112.5,1241.6,1,16562.85,Diversion Dam,110
+EQ-012,Bulldozer,3,2026-04-19,Preventive,Engine,101.8,1103.3,1,16149.38,Lateral B,48
+EQ-012,Bulldozer,3,2026-05-17,Corrective,Engine,128.0,1707.0,5,29891.17,Lateral B,28
+EQ-012,Bulldozer,3,2026-06-15,Corrective,Hydraulics,74.7,648.8,6,84510.91,Lateral B,29
+EQ-012,Bulldozer,3,2026-10-04,Preventive,Electrical,137.4,1523.1,1,8601.68,Lateral B,111
+EQ-012,Bulldozer,3,2026-12-03,Preventive,Tires/Tracks,132.2,1722.1,1,22592.56,Diversion Dam,60
+EQ-013,Water Pump,7,2022-01-05,Corrective,Electrical,170.1,2197.4,5,14621.68,Lateral B,34
+EQ-013,Water Pump,7,2022-02-20,Preventive,Electrical,203.0,2738.4,1,8326.2,Pump Station,46
+EQ-013,Water Pump,7,2022-04-04,Corrective,Electrical,171.5,1461.1,4,13520.64,Diversion Dam,43
+EQ-013,Water Pump,7,2022-05-13,Corrective,Engine,184.9,1723.5,6,15658.98,Lateral A,39
+EQ-013,Water Pump,7,2022-07-14,Emergency,Cooling,136.4,1594.1,9,14521.3,Lateral A,62
+EQ-013,Water Pump,7,2022-11-10,Preventive,Electrical,187.8,2443.6,1,7255.03,Pump Station,119
+EQ-013,Water Pump,7,2023-05-06,Corrective,Electrical,202.2,2615.3,2,5326.76,Lateral B,177
+EQ-013,Water Pump,7,2023-06-08,Corrective,Cooling,169.7,1410.2,6,12174.8,Main Canal,33
+EQ-013,Water Pump,7,2023-08-07,Preventive,Transmission,210.5,1940.9,1,6487.96,Lateral A,60
+EQ-013,Water Pump,7,2023-09-24,Corrective,Engine,185.1,2489.4,2,4300.66,Diversion Dam,48
+EQ-013,Water Pump,7,2023-12-07,Emergency,Electrical,227.4,2652.2,19,76539.07,Lateral A,74
+EQ-013,Water Pump,7,2024-01-01,Preventive,Electrical,162.3,1350.5,1,6405.83,Lateral A,25
+EQ-013,Water Pump,7,2024-03-27,Emergency,Electrical,131.6,1538.8,16,23464.5,Main Canal,86
+EQ-013,Water Pump,7,2024-04-19,Emergency,Cooling,134.8,1320.6,17,45628.74,Lateral B,23
+EQ-013,Water Pump,7,2024-05-14,Preventive,Engine,129.7,1295.2,1,6216.63,Pump Station,25
+EQ-013,Water Pump,7,2024-07-24,Preventive,Cooling,202.3,2628.8,1,4241.61,Diversion Dam,71
+EQ-013,Water Pump,7,2024-11-05,Preventive,Cooling,171.7,2364.7,1,6013.27,Lateral B,104
+EQ-013,Water Pump,7,2024-12-16,Preventive,Electrical,173.7,1564.3,1,8582.24,Diversion Dam,41
+EQ-013,Water Pump,7,2025-02-13,Corrective,Engine,182.4,2018.4,5,15096.31,Lateral A,59
+EQ-013,Water Pump,7,2025-03-04,Preventive,Transmission,176.1,1949.4,1,6154.54,Lateral A,19
+EQ-013,Water Pump,7,2025-04-05,Corrective,Electrical,148.5,1335.0,5,15928.01,Lateral A,32
+EQ-013,Water Pump,7,2025-06-11,Emergency,Electrical,149.8,1793.7,11,21170.66,Pump Station,67
+EQ-013,Water Pump,7,2026-01-14,Preventive,Engine,194.0,2637.4,1,8228.51,Diversion Dam,217
+EQ-013,Water Pump,7,2026-02-10,Preventive,Electrical,149.4,1394.3,1,4483.76,Main Canal,27
+EQ-013,Water Pump,7,2026-03-01,Preventive,Electrical,171.5,1799.7,1,6448.85,Pump Station,19
+EQ-013,Water Pump,7,2026-04-04,Corrective,Engine,156.5,1876.9,2,8712.32,Main Canal,34
+EQ-013,Water Pump,7,2026-09-24,Corrective,Electrical,181.7,2201.4,4,9302.47,Lateral A,173
+EQ-014,Water Pump,2,2022-01-16,Preventive,Electrical,82.6,970.4,1,4461.49,Lateral A,45
+EQ-014,Water Pump,2,2022-02-12,Preventive,Electrical,34.8,287.0,1,8269.47,Lateral A,27
+EQ-014,Water Pump,2,2022-04-10,Preventive,Cooling,38.3,474.9,1,5275.73,Pump Station,57
+EQ-014,Water Pump,2,2022-06-02,Corrective,Electrical,63.0,587.0,3,13635.64,Lateral A,53
+EQ-014,Water Pump,2,2022-08-19,Preventive,Cooling,33.0,452.1,1,7767.19,Main Canal,78
+EQ-014,Water Pump,2,2022-09-08,Preventive,Electrical,42.2,366.0,1,4217.28,Lateral B,20
+EQ-014,Water Pump,2,2022-10-16,Emergency,Engine,35.8,440.1,8,16987.27,Diversion Dam,38
+EQ-014,Water Pump,2,2023-01-08,Preventive,Cooling,59.5,526.9,1,5516.78,Diversion Dam,84
+EQ-014,Water Pump,2,2023-03-20,Preventive,Electrical,68.6,627.7,1,5436.35,Lateral A,71
+EQ-014,Water Pump,2,2023-04-20,Preventive,Cooling,30.8,409.6,1,4495.89,Lateral A,31
+EQ-014,Water Pump,2,2023-05-19,Preventive,Electrical,36.5,358.7,1,5256.95,Diversion Dam,29
+EQ-014,Water Pump,2,2023-06-25,Preventive,Cooling,49.8,673.8,1,10652.56,Lateral A,37
+EQ-014,Water Pump,2,2023-07-09,Preventive,Cooling,51.0,587.9,1,5322.22,Main Canal,14
+EQ-014,Water Pump,2,2023-08-19,Corrective,Electrical,90.3,772.6,2,17287.77,Lateral A,41
+EQ-014,Water Pump,2,2023-09-26,Preventive,Cooling,25.4,217.5,1,3193.51,Main Canal,38
+EQ-014,Water Pump,2,2023-11-04,Preventive,Engine,13.6,190.0,1,3346.92,Pump Station,39
+EQ-014,Water Pump,2,2024-01-02,Corrective,Electrical,58.1,496.1,3,6673.81,Pump Station,59
+EQ-014,Water Pump,2,2024-02-18,Corrective,Engine,15.9,146.2,2,6563.63,Diversion Dam,47
+EQ-014,Water Pump,2,2024-03-17,Corrective,Cooling,25.1,267.3,3,8874.05,Lateral B,28
+EQ-014,Water Pump,2,2024-05-01,Corrective,Cooling,17.6,244.1,3,16428.75,Lateral B,45
+EQ-014,Water Pump,2,2024-06-20,Corrective,Engine,60.6,607.9,2,15832.16,Main Canal,50
+EQ-014,Water Pump,2,2024-07-18,Preventive,Electrical,10.0,109.7,1,3768.36,Lateral A,28
+EQ-014,Water Pump,2,2024-08-12,Corrective,Cooling,27.7,315.7,2,6912.36,Main Canal,25
+EQ-014,Water Pump,2,2024-09-18,Emergency,Transmission,66.2,654.8,10,18813.68,Pump Station,37
+EQ-014,Water Pump,2,2025-03-18,Corrective,Electrical,45.7,451.5,6,12132.94,Pump Station,181
+EQ-014,Water Pump,2,2025-05-02,Preventive,Cooling,10.0,95.6,1,11449.26,Main Canal,45
+EQ-014,Water Pump,2,2025-06-10,Preventive,Cooling,68.7,734.6,1,4637.07,Diversion Dam,39
+EQ-014,Water Pump,2,2025-09-09,Preventive,Cooling,38.0,437.8,1,4652.25,Diversion Dam,91
+EQ-014,Water Pump,2,2025-10-04,Preventive,Engine,49.9,592.5,1,6150.79,Diversion Dam,25
+EQ-014,Water Pump,2,2025-11-27,Preventive,Electrical,52.2,558.6,1,4397.3,Pump Station,54
+EQ-014,Water Pump,2,2025-12-10,Corrective,Cooling,73.9,865.0,3,8760.79,Lateral B,13
+EQ-014,Water Pump,2,2026-01-19,Preventive,Engine,69.3,688.7,1,6041.96,Diversion Dam,40
+EQ-014,Water Pump,2,2026-06-16,Corrective,Engine,23.0,285.1,5,16712.48,Diversion Dam,148
+EQ-014,Water Pump,2,2026-08-09,Preventive,Cooling,68.2,786.7,1,6242.06,Lateral B,54
+EQ-014,Water Pump,2,2026-10-15,Preventive,Electrical,27.9,248.8,1,3878.61,Diversion Dam,67
+EQ-014,Water Pump,2,2026-11-22,Preventive,Electrical,25.9,286.3,1,4548.56,Pump Station,38
+EQ-014,Water Pump,2,2026-12-07,Preventive,Cooling,43.2,482.9,1,5329.12,Pump Station,15
+EQ-015,Water Pump,11,2022-01-02,Corrective,Cooling,66.2,695.1,3,11397.47,Main Canal,31
+EQ-015,Water Pump,11,2022-02-14,Corrective,Engine,65.6,553.2,4,12484.49,Lateral B,43
+EQ-015,Water Pump,11,2022-03-07,Corrective,Electrical,48.5,460.8,3,9333.06,Diversion Dam,21
+EQ-015,Water Pump,11,2022-04-27,Corrective,Cooling,40.0,390.7,4,5298.09,Diversion Dam,51
+EQ-015,Water Pump,11,2022-12-24,Preventive,Engine,10.0,84.2,1,5704.47,Diversion Dam,241
+EQ-015,Water Pump,11,2023-01-07,Preventive,Electrical,10.0,87.0,1,5242.86,Diversion Dam,14
+EQ-015,Water Pump,11,2023-03-25,Preventive,Electrical,35.2,440.3,1,8700.63,Main Canal,77
+EQ-015,Water Pump,11,2023-04-19,Corrective,Electrical,27.9,242.5,2,10657.15,Pump Station,25
+EQ-015,Water Pump,11,2023-06-03,Preventive,Engine,62.3,623.6,1,5453.69,Pump Station,45
+EQ-015,Water Pump,11,2023-07-23,Preventive,Electrical,19.6,271.2,1,5481.46,Main Canal,50
+EQ-015,Water Pump,11,2023-08-13,Emergency,Electrical,49.0,585.2,13,83428.36,Main Canal,21
+EQ-015,Water Pump,11,2023-11-13,Emergency,Engine,93.9,1201.5,12,42698.82,Diversion Dam,92
+EQ-015,Water Pump,11,2023-12-08,Preventive,Engine,30.0,323.8,1,6420.98,Diversion Dam,25
+EQ-015,Water Pump,11,2024-02-16,Corrective,Cooling,38.4,404.2,6,15165.67,Diversion Dam,70
+EQ-015,Water Pump,11,2024-07-04,Emergency,Electrical,17.2,167.7,18,21091.26,Main Canal,139
+EQ-015,Water Pump,11,2024-09-27,Emergency,Engine,102.9,956.8,6,13971.12,Diversion Dam,85
+EQ-015,Water Pump,11,2024-12-07,Preventive,Electrical,18.9,218.2,1,3424.48,Diversion Dam,71
+EQ-015,Water Pump,11,2025-01-09,Preventive,Electrical,10.0,87.5,1,5183.97,Diversion Dam,33
+EQ-015,Water Pump,11,2025-03-21,Preventive,Electrical,44.9,525.6,1,5401.85,Pump Station,71
+EQ-015,Water Pump,11,2025-07-16,Preventive,Transmission,57.6,480.8,1,6349.69,Main Canal,117
+EQ-015,Water Pump,11,2025-11-18,Corrective,Engine,20.0,162.8,6,16586.27,Diversion Dam,125
+EQ-015,Water Pump,11,2025-12-16,Emergency,Transmission,44.8,613.4,15,24531.27,Lateral B,28
+EQ-015,Water Pump,11,2026-03-12,Emergency,Engine,28.3,344.0,15,38831.89,Pump Station,86
+EQ-015,Water Pump,11,2026-05-19,Emergency,Cooling,71.9,897.0,16,49802.83,Lateral B,68
+EQ-015,Water Pump,11,2026-06-11,Emergency,Electrical,27.2,301.4,16,50387.16,Lateral B,23
+EQ-015,Water Pump,11,2026-07-26,Preventive,Cooling,53.9,599.6,1,7047.14,Main Canal,45
+EQ-015,Water Pump,11,2026-08-09,Preventive,Electrical,79.2,975.9,1,4951.37,Diversion Dam,14
+EQ-015,Water Pump,11,2026-10-04,Preventive,Electrical,54.3,681.5,1,8224.91,Lateral A,56
+EQ-015,Water Pump,11,2026-11-23,Preventive,Electrical,27.5,318.4,1,7780.41,Main Canal,50
+EQ-016,Water Pump,8,2022-01-11,Corrective,Cooling,50.5,481.8,6,17204.32,Main Canal,40
+EQ-016,Water Pump,8,2022-03-26,Preventive,Engine,43.3,405.6,1,4214.2,Lateral A,74
+EQ-016,Water Pump,8,2022-05-15,Corrective,Electrical,46.9,609.3,2,8756.1,Main Canal,50
+EQ-016,Water Pump,8,2022-06-21,Preventive,Electrical,14.2,117.1,1,4333.05,Lateral A,37
+EQ-016,Water Pump,8,2022-07-05,Emergency,Electrical,37.8,427.7,18,34239.81,Lateral B,14
+EQ-016,Water Pump,8,2022-08-04,Preventive,Electrical,10.0,88.9,1,3968.53,Pump Station,30
+EQ-016,Water Pump,8,2022-10-20,Corrective,Cooling,65.1,579.9,6,17339.89,Lateral A,77
+EQ-016,Water Pump,8,2022-11-10,Corrective,Electrical,10.0,82.4,5,13051.48,Diversion Dam,21
+EQ-016,Water Pump,8,2022-12-04,Corrective,Cooling,15.6,184.2,5,8636.02,Diversion Dam,24
+EQ-016,Water Pump,8,2023-02-11,Preventive,Electrical,51.8,577.7,1,4996.0,Main Canal,69
+EQ-016,Water Pump,8,2023-05-01,Preventive,Cooling,76.0,616.8,1,6036.69,Lateral B,79
+EQ-016,Water Pump,8,2023-06-21,Emergency,Electrical,12.3,154.7,12,43901.24,Lateral A,51
+EQ-016,Water Pump,8,2023-07-21,Preventive,Engine,50.1,530.6,1,5377.48,Main Canal,30
+EQ-016,Water Pump,8,2023-08-17,Emergency,Cooling,22.3,276.9,13,44488.45,Lateral B,27
+EQ-016,Water Pump,8,2023-12-27,Corrective,Electrical,48.3,412.2,4,11416.48,Pump Station,132
+EQ-016,Water Pump,8,2024-03-03,Emergency,Electrical,65.2,629.1,11,19179.66,Diversion Dam,67
+EQ-016,Water Pump,8,2024-05-04,Emergency,Engine,46.5,442.2,12,42010.75,Pump Station,62
+EQ-016,Water Pump,8,2024-09-10,Emergency,Cooling,105.7,1264.9,6,16624.96,Lateral A,129
+EQ-016,Water Pump,8,2024-11-18,Corrective,Engine,68.7,898.8,4,24022.85,Diversion Dam,69
+EQ-016,Water Pump,8,2024-12-09,Preventive,Cooling,88.6,1161.1,1,6050.1,Main Canal,21
+EQ-016,Water Pump,8,2025-04-12,Preventive,Electrical,49.7,458.4,1,4086.3,Lateral A,124
+EQ-016,Water Pump,8,2025-05-04,Corrective,Electrical,21.4,289.9,6,10333.13,Lateral A,22
+EQ-016,Water Pump,8,2025-09-26,Emergency,Cooling,11.3,136.3,7,22037.91,Diversion Dam,145
+EQ-016,Water Pump,8,2025-10-22,Emergency,Electrical,37.4,347.9,12,28366.36,Lateral B,26
+EQ-016,Water Pump,8,2026-02-18,Corrective,Electrical,63.6,679.8,5,13909.16,Main Canal,119
+EQ-016,Water Pump,8,2026-03-15,Emergency,Cooling,48.7,454.3,17,41019.36,Lateral A,25
+EQ-016,Water Pump,8,2026-04-04,Emergency,Cooling,53.2,493.9,10,29032.44,Lateral A,20
+EQ-016,Water Pump,8,2026-05-23,Preventive,Engine,19.8,262.2,1,5112.17,Main Canal,49
+EQ-016,Water Pump,8,2026-07-27,Preventive,Electrical,27.1,310.5,1,9114.28,Diversion Dam,65
+EQ-016,Water Pump,8,2026-08-18,Preventive,Engine,12.6,103.2,1,4493.11,Lateral A,22
+EQ-016,Water Pump,8,2026-09-01,Emergency,Engine,47.0,589.7,11,29264.37,Main Canal,14
+EQ-016,Water Pump,8,2026-12-01,Preventive,Electrical,54.9,679.2,1,2694.64,Pump Station,91
+EQ-017,Grader,5,2022-02-11,Preventive,Tires/Tracks,47.7,509.0,1,10862.95,Lateral B,71
+EQ-017,Grader,5,2022-03-24,Corrective,Transmission,39.5,398.1,3,14654.94,Main Canal,41
+EQ-017,Grader,5,2022-05-08,Preventive,Hydraulics,35.0,386.5,1,11662.44,Main Canal,45
+EQ-017,Grader,5,2022-06-12,Corrective,Engine,41.1,527.2,4,13732.64,Pump Station,35
+EQ-017,Grader,5,2022-07-02,Corrective,Hydraulics,33.4,449.9,5,9749.26,Diversion Dam,20
+EQ-017,Grader,5,2022-10-10,Corrective,Tires/Tracks,45.7,385.1,2,10772.94,Lateral A,100
+EQ-017,Grader,5,2022-11-15,Preventive,Engine,10.0,101.8,1,10252.93,Main Canal,36
+EQ-017,Grader,5,2022-12-22,Preventive,Engine,32.2,354.6,1,12156.56,Diversion Dam,37
+EQ-017,Grader,5,2023-01-13,Preventive,Tires/Tracks,42.5,394.9,1,7030.12,Lateral A,22
+EQ-017,Grader,5,2023-04-18,Emergency,Transmission,22.3,215.4,17,38513.14,Main Canal,95
+EQ-017,Grader,5,2023-06-18,Preventive,Electrical,66.1,826.6,1,7370.54,Diversion Dam,61
+EQ-017,Grader,5,2023-07-04,Emergency,Cooling,58.0,526.7,16,66539.02,Lateral A,16
+EQ-017,Grader,5,2023-08-13,Preventive,Engine,84.4,909.0,1,7681.81,Lateral B,40
+EQ-017,Grader,5,2023-11-20,Preventive,Tires/Tracks,71.7,978.0,1,9000.53,Lateral B,99
+EQ-017,Grader,5,2023-12-01,Preventive,Tires/Tracks,71.0,684.8,1,5418.48,Lateral B,11
+EQ-017,Grader,5,2024-03-08,Corrective,Cooling,23.8,233.5,4,26968.19,Pump Station,98
+EQ-017,Grader,5,2024-06-19,Emergency,Engine,51.2,540.0,17,61718.0,Main Canal,103
+EQ-017,Grader,5,2024-07-19,Corrective,Tires/Tracks,36.0,455.0,4,18449.03,Main Canal,30
+EQ-017,Grader,5,2024-08-10,Corrective,Cooling,34.3,404.0,5,28929.81,Main Canal,22
+EQ-017,Grader,5,2024-09-15,Preventive,Tires/Tracks,41.4,359.7,1,11699.61,Lateral A,36
+EQ-017,Grader,5,2024-10-11,Preventive,Engine,65.7,755.5,1,15943.91,Lateral B,26
+EQ-017,Grader,5,2024-11-08,Preventive,Transmission,19.3,223.8,1,10215.74,Lateral A,28
+EQ-017,Grader,5,2025-01-19,Emergency,Transmission,70.5,682.6,7,13245.49,Pump Station,72
+EQ-017,Grader,5,2025-02-15,Preventive,Tires/Tracks,61.9,789.2,1,9422.14,Lateral A,27
+EQ-017,Grader,5,2025-03-18,Preventive,Tires/Tracks,51.8,452.5,1,9366.74,Pump Station,31
+EQ-017,Grader,5,2025-05-22,Corrective,Hydraulics,62.3,778.6,2,14069.9,Diversion Dam,65
+EQ-017,Grader,5,2025-08-27,Corrective,Transmission,54.2,504.0,3,13929.49,Diversion Dam,97
+EQ-017,Grader,5,2025-09-09,Preventive,Tires/Tracks,29.8,351.1,1,9284.65,Pump Station,13
+EQ-017,Grader,5,2025-10-22,Preventive,Electrical,91.0,1053.2,1,8103.47,Main Canal,43
+EQ-017,Grader,5,2025-12-15,Preventive,Tires/Tracks,27.7,345.4,1,5294.33,Pump Station,54
+EQ-017,Grader,5,2026-01-24,Corrective,Engine,23.7,291.3,6,19157.61,Diversion Dam,40
+EQ-017,Grader,5,2026-02-19,Corrective,Engine,18.9,187.6,2,16435.23,Lateral A,26
+EQ-017,Grader,5,2026-03-17,Emergency,Electrical,44.6,467.2,8,19254.7,Lateral A,26
+EQ-017,Grader,5,2026-04-14,Preventive,Engine,27.9,250.1,1,11158.24,Diversion Dam,28
+EQ-017,Grader,5,2026-05-06,Corrective,Engine,46.2,606.1,3,16465.99,Diversion Dam,22
+EQ-017,Grader,5,2026-07-18,Corrective,Transmission,18.0,167.3,4,22617.62,Lateral B,73
+EQ-017,Grader,5,2026-10-26,Preventive,Tires/Tracks,55.0,517.9,1,8864.32,Pump Station,100
+EQ-017,Grader,5,2026-11-03,Corrective,Tires/Tracks,16.4,190.9,3,19239.82,Lateral A,8
+EQ-017,Grader,5,2026-12-07,Preventive,Tires/Tracks,10.0,106.1,1,17557.2,Pump Station,34
+EQ-018,Excavator,4,2022-01-20,Emergency,Engine,97.2,1136.0,17,104623.42,Diversion Dam,49
+EQ-018,Excavator,4,2022-02-10,Preventive,Hydraulics,66.8,660.9,1,12651.99,Pump Station,21
+EQ-018,Excavator,4,2022-03-12,Corrective,Hydraulics,74.6,697.9,3,37591.04,Diversion Dam,30
+EQ-018,Excavator,4,2022-04-14,Preventive,Hydraulics,153.3,1780.5,1,15121.12,Lateral A,33
+EQ-018,Excavator,4,2022-05-16,Corrective,Electrical,119.3,1400.3,2,18102.86,Main Canal,32
+EQ-018,Excavator,4,2022-06-11,Corrective,Hydraulics,109.4,1520.9,3,23448.87,Lateral A,26
+EQ-018,Excavator,4,2022-07-11,Corrective,Hydraulics,112.0,1176.0,4,23766.83,Pump Station,30
+EQ-018,Excavator,4,2022-08-24,Preventive,Cooling,93.8,982.0,1,12670.65,Lateral B,44
+EQ-018,Excavator,4,2022-10-13,Preventive,Transmission,41.5,547.0,1,16569.37,Pump Station,50
+EQ-018,Excavator,4,2022-12-19,Preventive,Hydraulics,67.2,743.4,1,15737.48,Lateral B,67
+EQ-018,Excavator,4,2023-02-12,Preventive,Electrical,108.4,1365.3,1,19342.43,Main Canal,55
+EQ-018,Excavator,4,2023-03-11,Corrective,Transmission,87.7,723.5,4,32978.0,Lateral B,27
+EQ-018,Excavator,4,2023-04-04,Preventive,Hydraulics,120.6,1310.7,1,9561.76,Lateral A,24
+EQ-018,Excavator,4,2023-06-15,Corrective,Transmission,99.5,986.6,2,24765.77,Diversion Dam,72
+EQ-018,Excavator,4,2023-08-09,Preventive,Hydraulics,99.3,847.2,1,17930.09,Diversion Dam,55
+EQ-018,Excavator,4,2023-09-18,Emergency,Transmission,141.3,1386.3,11,79265.05,Lateral A,40
+EQ-018,Excavator,4,2023-12-24,Preventive,Tires/Tracks,119.4,1468.5,1,18360.42,Lateral A,97
+EQ-018,Excavator,4,2024-03-21,Emergency,Hydraulics,137.4,1641.3,14,72792.96,Main Canal,88
+EQ-018,Excavator,4,2024-04-16,Emergency,Engine,83.8,1120.2,7,40269.95,Diversion Dam,26
+EQ-018,Excavator,4,2024-08-05,Preventive,Hydraulics,108.8,1224.6,1,14164.95,Lateral B,111
+EQ-018,Excavator,4,2024-09-19,Preventive,Engine,92.9,1261.0,1,13102.61,Main Canal,45
+EQ-018,Excavator,4,2024-10-21,Corrective,Electrical,91.7,980.0,2,21941.5,Diversion Dam,32
+EQ-018,Excavator,4,2024-11-17,Emergency,Transmission,103.7,893.5,12,50778.87,Main Canal,27
+EQ-018,Excavator,4,2024-12-22,Emergency,Hydraulics,106.6,1438.5,10,52644.77,Main Canal,35
+EQ-018,Excavator,4,2025-01-09,Preventive,Engine,104.1,1185.9,1,16688.22,Main Canal,18
+EQ-018,Excavator,4,2025-02-27,Corrective,Tires/Tracks,126.3,1163.5,3,23410.5,Lateral B,49
+EQ-018,Excavator,4,2025-03-19,Emergency,Tires/Tracks,144.3,1913.1,11,64229.46,Lateral A,20
+EQ-018,Excavator,4,2025-05-23,Preventive,Hydraulics,120.3,1228.7,1,13255.78,Lateral B,65
+EQ-018,Excavator,4,2025-06-20,Preventive,Cooling,68.0,880.1,1,14009.03,Lateral B,28
+EQ-018,Excavator,4,2025-08-27,Preventive,Tires/Tracks,143.9,1412.1,1,16240.96,Main Canal,68
+EQ-018,Excavator,4,2025-10-26,Preventive,Hydraulics,150.4,1503.0,1,7942.58,Lateral B,60
+EQ-018,Excavator,4,2025-11-15,Preventive,Cooling,128.2,1227.0,1,25971.17,Lateral B,20
+EQ-018,Excavator,4,2025-12-20,Preventive,Engine,66.5,930.2,1,13748.96,Lateral A,35
+EQ-018,Excavator,4,2026-01-26,Preventive,Hydraulics,115.7,1165.4,1,14470.49,Lateral A,37
+EQ-018,Excavator,4,2026-02-15,Preventive,Engine,118.2,1558.1,1,14302.66,Lateral A,20
+EQ-018,Excavator,4,2026-03-10,Preventive,Hydraulics,116.3,1464.9,1,8530.98,Diversion Dam,23
+EQ-018,Excavator,4,2026-05-13,Preventive,Tires/Tracks,76.6,740.2,1,12279.72,Pump Station,64
+EQ-018,Excavator,4,2026-06-19,Preventive,Engine,139.9,1747.8,1,7735.91,Lateral A,37
+EQ-018,Excavator,4,2026-08-13,Preventive,Electrical,111.2,1287.3,1,18163.61,Pump Station,55
+EQ-018,Excavator,4,2026-09-18,Preventive,Engine,94.3,1255.5,1,11225.39,Main Canal,36
+EQ-018,Excavator,4,2026-11-11,Corrective,Cooling,130.6,1512.4,5,31728.0,Main Canal,54
+EQ-019,Bulldozer,9,2022-02-20,Preventive,Tires/Tracks,152.7,1395.1,1,18903.68,Lateral A,80
+EQ-019,Bulldozer,9,2022-03-02,Emergency,Electrical,123.1,1270.9,11,55569.69,Lateral B,10
+EQ-019,Bulldozer,9,2022-05-04,Corrective,Tires/Tracks,91.2,1102.4,4,40388.29,Lateral A,63
+EQ-019,Bulldozer,9,2022-06-17,Preventive,Hydraulics,98.2,919.3,1,18321.39,Pump Station,44
+EQ-019,Bulldozer,9,2022-08-03,Emergency,Hydraulics,86.4,1188.5,15,113189.09,Pump Station,47
+EQ-019,Bulldozer,9,2022-09-02,Preventive,Engine,112.6,1336.8,1,19669.66,Pump Station,30
+EQ-019,Bulldozer,9,2023-02-01,Corrective,Engine,113.4,1045.8,4,25196.62,Pump Station,152
+EQ-019,Bulldozer,9,2023-04-02,Preventive,Cooling,136.8,1773.1,1,17623.4,Pump Station,60
+EQ-019,Bulldozer,9,2023-05-20,Emergency,Tires/Tracks,89.0,1209.3,6,35638.48,Lateral B,48
+EQ-019,Bulldozer,9,2023-06-05,Emergency,Tires/Tracks,120.0,1036.3,7,37348.55,Main Canal,16
+EQ-019,Bulldozer,9,2023-08-09,Emergency,Engine,114.7,960.9,19,118441.84,Lateral B,65
+EQ-019,Bulldozer,9,2023-10-25,Emergency,Transmission,109.3,874.2,7,40054.88,Lateral B,77
+EQ-019,Bulldozer,9,2023-11-26,Preventive,Engine,108.6,1354.3,1,17021.81,Diversion Dam,32
+EQ-019,Bulldozer,9,2023-12-25,Corrective,Hydraulics,159.9,1572.7,5,67699.59,Diversion Dam,29
+EQ-019,Bulldozer,9,2024-01-15,Preventive,Transmission,94.4,981.8,1,14853.29,Main Canal,21
+EQ-019,Bulldozer,9,2024-04-18,Corrective,Cooling,119.5,1094.0,4,31256.39,Main Canal,94
+EQ-019,Bulldozer,9,2024-05-17,Corrective,Tires/Tracks,74.4,1004.2,4,36878.9,Lateral B,29
+EQ-019,Bulldozer,9,2024-06-04,Preventive,Tires/Tracks,124.6,1256.3,1,14873.47,Lateral A,18
+EQ-019,Bulldozer,9,2024-09-06,Emergency,Transmission,70.4,816.2,7,64812.94,Diversion Dam,94
+EQ-019,Bulldozer,9,2024-11-02,Preventive,Hydraulics,68.9,696.2,1,11358.61,Lateral B,57
+EQ-019,Bulldozer,9,2024-12-07,Corrective,Tires/Tracks,109.0,1479.8,5,40861.4,Lateral A,35
+EQ-019,Bulldozer,9,2025-01-17,Preventive,Tires/Tracks,117.9,1080.4,1,13340.62,Lateral A,41
+EQ-019,Bulldozer,9,2025-03-22,Preventive,Engine,109.9,1324.9,1,23143.84,Lateral A,64
+EQ-019,Bulldozer,9,2025-07-17,Preventive,Transmission,88.2,965.1,1,19379.55,Diversion Dam,117
+EQ-019,Bulldozer,9,2025-09-17,Emergency,Transmission,124.0,1299.3,18,86202.54,Lateral B,62
+EQ-019,Bulldozer,9,2025-11-27,Preventive,Transmission,133.1,1110.9,1,14545.27,Diversion Dam,71
+EQ-019,Bulldozer,9,2026-01-08,Preventive,Tires/Tracks,132.2,1237.2,1,16414.41,Lateral A,42
+EQ-019,Bulldozer,9,2026-02-03,Emergency,Hydraulics,157.7,1843.3,14,85391.64,Lateral B,26
+EQ-019,Bulldozer,9,2026-03-24,Preventive,Hydraulics,129.6,1176.5,1,20291.19,Main Canal,49
+EQ-019,Bulldozer,9,2026-04-05,Preventive,Tires/Tracks,82.7,941.2,1,14001.61,Lateral A,12
+EQ-019,Bulldozer,9,2026-05-04,Corrective,Hydraulics,120.1,1019.0,5,24982.84,Pump Station,29
+EQ-019,Bulldozer,9,2026-06-08,Corrective,Hydraulics,111.9,1031.2,2,27169.92,Lateral B,35
+EQ-019,Bulldozer,9,2026-09-22,Emergency,Engine,121.4,1478.0,10,55476.66,Lateral B,106
+EQ-019,Bulldozer,9,2026-10-17,Preventive,Tires/Tracks,118.9,1343.3,1,19348.81,Pump Station,25
+EQ-019,Bulldozer,9,2026-11-17,Preventive,Hydraulics,125.1,1280.4,1,27316.81,Pump Station,31
+EQ-019,Bulldozer,9,2026-12-07,Emergency,Engine,128.0,1708.6,16,98583.82,Main Canal,20
+EQ-020,Dump Truck,11,2022-01-03,Preventive,Engine,161.5,2165.0,1,17725.57,Pump Station,32
+EQ-020,Dump Truck,11,2022-03-10,Emergency,Transmission,209.5,2812.5,19,80877.75,Pump Station,66
+EQ-020,Dump Truck,11,2022-05-17,Corrective,Tires/Tracks,173.9,1598.4,5,27756.29,Diversion Dam,68
+EQ-020,Dump Truck,11,2022-08-27,Emergency,Electrical,179.9,2391.4,10,26283.78,Main Canal,102
+EQ-020,Dump Truck,11,2022-10-12,Emergency,Tires/Tracks,187.5,1675.6,14,51690.49,Diversion Dam,46
+EQ-020,Dump Truck,11,2023-03-07,Preventive,Tires/Tracks,170.6,1552.2,1,11074.34,Diversion Dam,146
+EQ-020,Dump Truck,11,2023-07-21,Preventive,Tires/Tracks,173.4,1900.7,1,8892.06,Main Canal,136
+EQ-020,Dump Truck,11,2023-08-01,Preventive,Cooling,206.7,2166.4,1,4929.44,Pump Station,11
+EQ-020,Dump Truck,11,2023-09-23,Preventive,Electrical,214.0,2388.5,1,4150.55,Diversion Dam,53
+EQ-020,Dump Truck,11,2023-10-10,Preventive,Engine,190.6,2662.2,1,14198.81,Pump Station,17
+EQ-020,Dump Truck,11,2023-11-04,Preventive,Tires/Tracks,154.9,1669.0,1,5469.33,Diversion Dam,25
+EQ-020,Dump Truck,11,2024-02-05,Preventive,Cooling,167.7,1740.1,1,9038.6,Lateral B,93
+EQ-020,Dump Truck,11,2024-03-22,Preventive,Tires/Tracks,173.6,2253.9,1,9826.63,Lateral B,46
+EQ-020,Dump Truck,11,2024-04-10,Emergency,Tires/Tracks,168.4,2149.3,15,56534.99,Pump Station,19
+EQ-020,Dump Truck,11,2024-05-12,Corrective,Tires/Tracks,223.4,2020.3,3,8559.58,Pump Station,32
+EQ-020,Dump Truck,11,2024-06-14,Emergency,Tires/Tracks,153.6,1503.8,10,54483.04,Lateral B,33
+EQ-020,Dump Truck,11,2024-07-10,Emergency,Transmission,166.1,1526.3,18,83736.27,Diversion Dam,26
+EQ-020,Dump Truck,11,2024-08-26,Preventive,Electrical,181.7,1692.6,1,6613.71,Lateral B,47
+EQ-020,Dump Truck,11,2024-09-26,Preventive,Engine,240.3,3105.3,1,7311.56,Main Canal,31
+EQ-020,Dump Truck,11,2024-11-13,Preventive,Tires/Tracks,176.4,2123.8,1,5028.35,Main Canal,48
+EQ-020,Dump Truck,11,2024-12-11,Emergency,Tires/Tracks,122.1,1064.0,9,29292.19,Main Canal,28
+EQ-020,Dump Truck,11,2025-01-03,Preventive,Tires/Tracks,131.5,1297.4,1,10007.04,Main Canal,23
+EQ-020,Dump Truck,11,2025-02-14,Corrective,Engine,130.5,1704.3,5,22919.22,Main Canal,42
+EQ-020,Dump Truck,11,2025-03-04,Preventive,Engine,154.2,1341.4,1,9251.35,Diversion Dam,18
+EQ-020,Dump Truck,11,2025-05-26,Emergency,Tires/Tracks,224.2,2979.0,15,82730.53,Main Canal,83
+EQ-020,Dump Truck,11,2025-08-21,Emergency,Engine,203.8,2357.0,13,46731.93,Lateral B,87
+EQ-020,Dump Truck,11,2025-12-15,Preventive,Tires/Tracks,174.6,2255.2,1,6751.99,Lateral A,116
+EQ-020,Dump Truck,11,2026-03-04,Emergency,Engine,151.2,1426.8,14,50411.98,Lateral A,79
+EQ-020,Dump Truck,11,2026-04-18,Preventive,Engine,141.1,1160.7,1,7501.18,Lateral B,45
+EQ-020,Dump Truck,11,2026-05-05,Corrective,Hydraulics,150.7,1619.9,2,14859.41,Pump Station,17
+EQ-020,Dump Truck,11,2026-06-15,Preventive,Tires/Tracks,169.3,1368.9,1,5637.51,Main Canal,41
+EQ-020,Dump Truck,11,2026-07-27,Preventive,Tires/Tracks,188.7,2212.4,1,7146.47,Lateral A,42
+EQ-020,Dump Truck,11,2026-09-11,Preventive,Engine,171.6,1728.2,1,8313.12,Diversion Dam,46
+EQ-020,Dump Truck,11,2026-10-01,Preventive,Hydraulics,175.7,1791.8,1,11210.84,Diversion Dam,20
+EQ-020,Dump Truck,11,2026-11-11,Corrective,Tires/Tracks,201.2,2706.0,3,11187.42,Main Canal,41
+EQ-021,Grader,15,2022-01-21,Preventive,Transmission,142.9,1195.3,1,10787.44,Diversion Dam,50
+EQ-021,Grader,15,2022-02-17,Preventive,Tires/Tracks,143.1,1153.7,1,19451.67,Diversion Dam,27
+EQ-021,Grader,15,2022-04-20,Preventive,Cooling,97.4,1301.9,1,13107.8,Pump Station,62
+EQ-021,Grader,15,2022-05-18,Preventive,Engine,129.6,1171.6,1,12216.05,Main Canal,28
+EQ-021,Grader,15,2022-06-02,Preventive,Cooling,160.0,1490.9,1,11094.1,Diversion Dam,15
+EQ-021,Grader,15,2022-07-11,Preventive,Tires/Tracks,111.3,1152.5,1,8890.22,Diversion Dam,39
+EQ-021,Grader,15,2022-08-09,Corrective,Tires/Tracks,111.3,909.0,3,26047.92,Lateral B,29
+EQ-021,Grader,15,2022-09-26,Preventive,Tires/Tracks,123.2,1099.8,1,10688.51,Diversion Dam,48
+EQ-021,Grader,15,2022-10-23,Corrective,Hydraulics,177.8,2401.9,3,15511.82,Lateral A,27
+EQ-021,Grader,15,2022-11-12,Preventive,Tires/Tracks,123.2,1036.6,1,5802.72,Lateral B,20
+EQ-021,Grader,15,2023-01-05,Emergency,Tires/Tracks,125.3,1183.7,19,30124.08,Main Canal,54
+EQ-021,Grader,15,2023-02-01,Emergency,Tires/Tracks,87.8,899.6,6,32031.18,Pump Station,27
+EQ-021,Grader,15,2023-03-02,Emergency,Engine,104.8,1363.9,13,31947.46,Lateral B,29
+EQ-021,Grader,15,2023-04-24,Emergency,Tires/Tracks,149.9,1543.1,6,20463.7,Lateral A,53
+EQ-021,Grader,15,2023-05-06,Preventive,Engine,120.9,967.8,1,13804.16,Lateral A,12
+EQ-021,Grader,15,2023-06-14,Corrective,Hydraulics,96.2,1077.8,3,15038.43,Main Canal,39
+EQ-021,Grader,15,2023-07-03,Preventive,Hydraulics,106.0,1456.1,1,4935.38,Lateral A,19
+EQ-021,Grader,15,2023-08-24,Emergency,Engine,85.8,1002.0,16,63062.18,Main Canal,52
+EQ-021,Grader,15,2023-11-20,Preventive,Transmission,35.4,372.5,1,8820.25,Pump Station,88
+EQ-021,Grader,15,2023-12-15,Emergency,Tires/Tracks,129.1,1296.9,10,53509.11,Diversion Dam,25
+EQ-021,Grader,15,2024-05-27,Preventive,Transmission,125.3,1322.7,1,7694.19,Lateral B,164
+EQ-021,Grader,15,2024-08-27,Emergency,Tires/Tracks,119.7,1100.5,19,81619.48,Lateral B,92
+EQ-021,Grader,15,2024-11-20,Preventive,Engine,76.4,631.3,1,7952.62,Main Canal,85
+EQ-021,Grader,15,2024-12-13,Corrective,Tires/Tracks,100.0,888.1,5,27501.75,Diversion Dam,23
+EQ-021,Grader,15,2025-02-03,Preventive,Tires/Tracks,97.0,1124.2,1,9588.92,Main Canal,52
+EQ-021,Grader,15,2025-03-08,Preventive,Transmission,126.1,1172.2,1,6742.45,Main Canal,33
+EQ-021,Grader,15,2025-05-16,Corrective,Transmission,45.2,607.6,4,12516.63,Lateral A,69
+EQ-021,Grader,15,2025-06-27,Corrective,Transmission,82.5,1074.5,6,32186.13,Main Canal,42
+EQ-021,Grader,15,2025-09-12,Emergency,Cooling,97.0,1135.0,13,38311.74,Main Canal,77
+EQ-021,Grader,15,2025-10-05,Corrective,Cooling,92.3,1098.7,6,27398.28,Lateral A,23
+EQ-021,Grader,15,2025-11-26,Preventive,Engine,92.0,985.9,1,7562.67,Main Canal,52
+EQ-021,Grader,15,2026-01-05,Emergency,Engine,97.9,798.5,17,83189.94,Lateral B,40
+EQ-021,Grader,15,2026-02-11,Preventive,Engine,129.5,1245.0,1,8761.29,Pump Station,37
+EQ-021,Grader,15,2026-03-13,Preventive,Cooling,73.2,977.4,1,4993.87,Lateral B,30
+EQ-021,Grader,15,2026-08-04,Corrective,Cooling,98.7,1085.7,5,33348.84,Lateral A,144
+EQ-021,Grader,15,2026-09-17,Emergency,Tires/Tracks,90.0,1102.6,7,54973.88,Pump Station,44
+EQ-021,Grader,15,2026-10-09,Emergency,Tires/Tracks,134.7,1648.7,7,25419.05,Pump Station,22
+EQ-021,Grader,15,2026-11-18,Corrective,Engine,43.3,394.5,5,13023.67,Diversion Dam,40
+EQ-022,Dump Truck,7,2022-02-02,Preventive,Transmission,118.5,1217.6,1,6066.27,Lateral B,62
+EQ-022,Dump Truck,7,2022-03-16,Preventive,Cooling,100.5,1076.1,1,8567.91,Diversion Dam,42
+EQ-022,Dump Truck,7,2022-04-24,Preventive,Tires/Tracks,131.4,1775.6,1,7861.42,Lateral B,39
+EQ-022,Dump Truck,7,2022-06-22,Preventive,Hydraulics,91.3,1015.1,1,8773.9,Lateral B,59
+EQ-022,Dump Truck,7,2022-07-26,Corrective,Tires/Tracks,145.3,2010.5,6,19396.34,Lateral A,34
+EQ-022,Dump Truck,7,2022-09-18,Preventive,Transmission,102.8,1360.1,1,6822.38,Lateral A,54
+EQ-022,Dump Truck,7,2022-12-06,Emergency,Engine,102.6,1205.6,18,57192.52,Diversion Dam,79
+EQ-022,Dump Truck,7,2023-01-06,Preventive,Engine,155.2,1999.4,1,5658.96,Pump Station,31
+EQ-022,Dump Truck,7,2023-02-09,Preventive,Tires/Tracks,109.2,1010.1,1,12241.68,Main Canal,34
+EQ-022,Dump Truck,7,2023-04-12,Corrective,Transmission,103.3,1105.3,2,12175.74,Diversion Dam,62
+EQ-022,Dump Truck,7,2023-05-04,Corrective,Tires/Tracks,82.1,696.6,6,21245.16,Lateral B,22
+EQ-022,Dump Truck,7,2023-06-08,Preventive,Transmission,120.7,1044.8,1,9395.81,Main Canal,35
+EQ-022,Dump Truck,7,2023-09-04,Preventive,Transmission,128.6,1675.3,1,9946.8,Lateral B,88
+EQ-022,Dump Truck,7,2023-11-01,Preventive,Tires/Tracks,78.0,757.0,1,6494.12,Pump Station,58
+EQ-022,Dump Truck,7,2023-12-12,Preventive,Tires/Tracks,96.0,1178.9,1,8686.93,Lateral B,41
+EQ-022,Dump Truck,7,2024-01-05,Corrective,Electrical,92.1,1215.0,5,38274.66,Lateral B,24
+EQ-022,Dump Truck,7,2024-02-02,Preventive,Engine,73.8,778.3,1,9181.03,Main Canal,28
+EQ-022,Dump Truck,7,2024-03-12,Preventive,Tires/Tracks,108.5,1445.8,1,5566.12,Diversion Dam,39
+EQ-022,Dump Truck,7,2024-04-01,Preventive,Tires/Tracks,117.0,1048.6,1,11391.09,Lateral A,20
+EQ-022,Dump Truck,7,2024-06-18,Corrective,Cooling,65.4,750.6,4,11562.83,Lateral B,78
+EQ-022,Dump Truck,7,2024-09-25,Preventive,Tires/Tracks,89.9,815.8,1,7828.36,Lateral B,99
+EQ-022,Dump Truck,7,2024-11-01,Preventive,Hydraulics,161.8,1729.5,1,10701.25,Lateral A,37
+EQ-022,Dump Truck,7,2024-12-25,Preventive,Engine,136.9,1163.8,1,8487.92,Lateral A,54
+EQ-022,Dump Truck,7,2025-01-12,Emergency,Engine,84.9,978.2,13,83876.92,Lateral B,18
+EQ-022,Dump Truck,7,2025-02-26,Corrective,Transmission,113.6,1485.1,5,20050.79,Diversion Dam,45
+EQ-022,Dump Truck,7,2025-03-02,Corrective,Engine,80.7,683.8,4,11077.68,Diversion Dam,4
+EQ-022,Dump Truck,7,2025-04-04,Emergency,Engine,75.0,758.9,14,43932.47,Diversion Dam,33
+EQ-022,Dump Truck,7,2025-05-15,Preventive,Transmission,128.0,1714.5,1,5549.78,Lateral B,41
+EQ-022,Dump Truck,7,2025-07-25,Corrective,Transmission,81.8,1129.3,5,20851.22,Pump Station,71
+EQ-022,Dump Truck,7,2025-12-10,Emergency,Electrical,107.6,1025.0,6,24883.82,Diversion Dam,138
+EQ-022,Dump Truck,7,2026-02-09,Corrective,Transmission,141.1,1225.2,6,22018.99,Main Canal,61
+EQ-022,Dump Truck,7,2026-03-11,Emergency,Engine,132.5,1068.2,14,56896.11,Diversion Dam,30
+EQ-022,Dump Truck,7,2026-05-12,Preventive,Transmission,153.0,1449.2,1,13029.08,Main Canal,62
+EQ-022,Dump Truck,7,2026-06-16,Emergency,Engine,118.3,1401.9,6,25339.47,Lateral B,35
+EQ-022,Dump Truck,7,2026-08-11,Emergency,Tires/Tracks,103.1,987.4,14,57999.89,Diversion Dam,56
+EQ-022,Dump Truck,7,2026-09-26,Corrective,Tires/Tracks,127.8,1282.2,5,12107.67,Main Canal,46
+EQ-022,Dump Truck,7,2026-11-01,Preventive,Tires/Tracks,103.8,1247.5,1,14089.08,Lateral A,36
+EQ-022,Dump Truck,7,2026-12-07,Preventive,Tires/Tracks,109.3,1092.3,1,7406.04,Diversion Dam,36
+EQ-023,Backhoe,3,2022-02-23,Preventive,Hydraulics,175.0,2286.8,1,14942.88,Diversion Dam,83
+EQ-023,Backhoe,3,2022-03-07,Preventive,Engine,180.1,2404.1,1,8453.53,Pump Station,12
+EQ-023,Backhoe,3,2022-04-03,Preventive,Tires/Tracks,186.3,1885.1,1,7277.03,Lateral B,27
+EQ-023,Backhoe,3,2022-08-16,Preventive,Hydraulics,191.2,1923.1,1,11492.92,Diversion Dam,135
+EQ-023,Backhoe,3,2022-09-14,Corrective,Cooling,168.4,1810.0,5,38074.92,Pump Station,29
+EQ-023,Backhoe,3,2022-10-12,Preventive,Hydraulics,168.0,1658.3,1,14085.06,Main Canal,28
+EQ-023,Backhoe,3,2023-05-23,Corrective,Hydraulics,172.8,1418.6,3,16395.7,Main Canal,223
+EQ-023,Backhoe,3,2023-06-04,Preventive,Electrical,132.5,1138.1,1,12258.49,Lateral B,12
+EQ-023,Backhoe,3,2023-08-25,Corrective,Hydraulics,158.4,1275.0,4,18534.94,Lateral B,82
+EQ-023,Backhoe,3,2023-09-10,Preventive,Tires/Tracks,135.9,1308.4,1,10778.25,Lateral B,16
+EQ-023,Backhoe,3,2023-12-23,Preventive,Hydraulics,159.8,1845.4,1,12998.05,Lateral B,104
+EQ-023,Backhoe,3,2024-03-22,Preventive,Hydraulics,150.8,1733.9,1,12446.2,Diversion Dam,90
+EQ-023,Backhoe,3,2024-04-25,Corrective,Hydraulics,172.4,2126.5,6,13509.96,Lateral A,34
+EQ-023,Backhoe,3,2024-05-02,Emergency,Hydraulics,218.1,2685.9,14,80684.62,Pump Station,7
+EQ-023,Backhoe,3,2024-08-22,Preventive,Transmission,185.8,1698.4,1,9522.78,Pump Station,112
+EQ-023,Backhoe,3,2024-10-14,Preventive,Electrical,164.7,1837.2,1,9322.29,Lateral A,53
+EQ-023,Backhoe,3,2024-12-24,Corrective,Engine,170.0,1556.0,5,25080.75,Lateral A,71
+EQ-023,Backhoe,3,2025-02-04,Preventive,Hydraulics,196.5,2249.0,1,11655.91,Diversion Dam,42
+EQ-023,Backhoe,3,2025-04-18,Preventive,Transmission,130.7,1809.8,1,9970.71,Lateral B,73
+EQ-023,Backhoe,3,2025-05-25,Preventive,Electrical,196.3,2737.0,1,11981.19,Diversion Dam,37
+EQ-023,Backhoe,3,2025-07-07,Corrective,Cooling,172.6,1764.6,5,29671.46,Lateral A,43
+EQ-023,Backhoe,3,2025-09-09,Corrective,Hydraulics,133.0,1237.1,2,24058.15,Lateral A,64
+EQ-023,Backhoe,3,2025-11-03,Corrective,Engine,163.5,1861.3,3,15964.24,Lateral B,55
+EQ-023,Backhoe,3,2026-02-04,Preventive,Hydraulics,150.6,1302.9,1,13056.81,Main Canal,93
+EQ-023,Backhoe,3,2026-03-24,Preventive,Cooling,180.6,1731.3,1,9003.65,Diversion Dam,48
+EQ-023,Backhoe,3,2026-07-27,Emergency,Electrical,141.1,1638.1,7,30263.99,Main Canal,125
+EQ-023,Backhoe,3,2026-09-22,Corrective,Tires/Tracks,167.7,2155.4,4,36331.29,Lateral B,57
+EQ-023,Backhoe,3,2026-11-12,Preventive,Tires/Tracks,212.8,2148.7,1,9886.98,Pump Station,51
+EQ-024,Bulldozer,13,2022-01-19,Preventive,Transmission,43.6,393.1,1,12854.68,Lateral B,48
+EQ-024,Bulldozer,13,2022-02-14,Preventive,Tires/Tracks,32.7,397.8,1,21292.26,Lateral A,26
+EQ-024,Bulldozer,13,2022-07-24,Corrective,Transmission,88.2,1115.3,3,28251.02,Lateral B,160
+EQ-024,Bulldozer,13,2023-02-24,Corrective,Transmission,15.1,203.8,5,23379.88,Lateral A,215
+EQ-024,Bulldozer,13,2023-03-10,Corrective,Transmission,62.6,725.4,2,22604.31,Main Canal,14
+EQ-024,Bulldozer,13,2023-06-20,Preventive,Tires/Tracks,32.1,407.8,1,19975.6,Main Canal,102
+EQ-024,Bulldozer,13,2023-10-11,Preventive,Engine,32.5,270.8,1,16551.3,Lateral B,113
+EQ-024,Bulldozer,13,2023-11-02,Preventive,Tires/Tracks,28.6,295.9,1,22442.21,Pump Station,22
+EQ-024,Bulldozer,13,2024-05-01,Preventive,Engine,67.0,565.7,1,18128.06,Main Canal,181
+EQ-024,Bulldozer,13,2024-07-11,Preventive,Engine,24.2,274.4,1,19745.05,Lateral A,71
+EQ-024,Bulldozer,13,2024-10-26,Emergency,Tires/Tracks,91.2,854.7,15,98336.46,Pump Station,107
+EQ-024,Bulldozer,13,2024-11-13,Preventive,Tires/Tracks,56.0,758.8,1,16711.55,Main Canal,18
+EQ-024,Bulldozer,13,2025-01-11,Preventive,Hydraulics,60.3,666.7,1,23123.47,Diversion Dam,59
+EQ-024,Bulldozer,13,2025-02-27,Corrective,Engine,63.0,827.8,6,47185.17,Lateral B,47
+EQ-024,Bulldozer,13,2025-03-26,Emergency,Hydraulics,34.5,354.4,18,84784.77,Main Canal,27
+EQ-024,Bulldozer,13,2025-07-01,Emergency,Transmission,41.7,449.0,14,64233.09,Lateral A,97
+EQ-024,Bulldozer,13,2025-08-13,Preventive,Tires/Tracks,77.9,720.8,1,20513.19,Diversion Dam,43
+EQ-024,Bulldozer,13,2025-12-04,Corrective,Tires/Tracks,61.1,737.0,2,20645.98,Lateral B,113
+EQ-024,Bulldozer,13,2026-01-17,Emergency,Hydraulics,79.1,904.2,16,102897.32,Main Canal,44
+EQ-024,Bulldozer,13,2026-02-22,Preventive,Hydraulics,25.1,344.7,1,16909.45,Lateral B,36
+EQ-024,Bulldozer,13,2026-05-21,Corrective,Hydraulics,39.2,407.3,6,38452.88,Pump Station,88
+EQ-024,Bulldozer,13,2026-06-08,Corrective,Hydraulics,92.9,1217.5,6,75996.11,Diversion Dam,18
+EQ-024,Bulldozer,13,2026-07-27,Emergency,Hydraulics,38.9,342.7,19,97752.34,Lateral B,49
+EQ-024,Bulldozer,13,2026-08-08,Corrective,Tires/Tracks,38.5,504.7,5,61179.63,Pump Station,12
+EQ-024,Bulldozer,13,2026-10-10,Preventive,Tires/Tracks,79.6,913.4,1,9328.65,Lateral B,63
+EQ-025,Water Pump,10,2022-03-04,Corrective,Cooling,13.4,141.3,2,9489.95,Lateral B,92
+EQ-025,Water Pump,10,2022-05-14,Preventive,Cooling,37.1,376.2,1,5102.54,Lateral B,71
+EQ-025,Water Pump,10,2022-06-10,Preventive,Electrical,10.0,121.4,1,4456.91,Lateral A,27
+EQ-025,Water Pump,10,2022-07-07,Corrective,Engine,35.7,397.9,2,6738.48,Lateral A,27
+EQ-025,Water Pump,10,2022-08-19,Preventive,Engine,80.9,989.9,1,5812.27,Diversion Dam,43
+EQ-025,Water Pump,10,2022-10-10,Preventive,Electrical,45.0,371.3,1,5176.25,Pump Station,52
+EQ-025,Water Pump,10,2022-11-10,Preventive,Electrical,46.0,386.5,1,6617.61,Pump Station,31
+EQ-025,Water Pump,10,2023-02-06,Emergency,Engine,10.0,86.3,8,23265.33,Lateral B,88
+EQ-025,Water Pump,10,2023-03-07,Preventive,Transmission,57.0,583.6,1,7338.18,Lateral A,29
+EQ-025,Water Pump,10,2023-06-15,Preventive,Electrical,70.5,911.2,1,8993.19,Lateral B,100
+EQ-025,Water Pump,10,2023-07-19,Corrective,Electrical,41.9,464.0,6,13978.21,Pump Station,34
+EQ-025,Water Pump,10,2023-10-17,Preventive,Engine,21.2,274.6,1,5377.55,Pump Station,90
+EQ-025,Water Pump,10,2023-11-06,Emergency,Electrical,26.7,270.6,19,30394.01,Lateral A,20
+EQ-025,Water Pump,10,2024-02-25,Preventive,Cooling,11.3,140.3,1,8121.5,Lateral A,111
+EQ-025,Water Pump,10,2024-04-20,Preventive,Cooling,40.6,464.3,1,6626.99,Diversion Dam,55
+EQ-025,Water Pump,10,2024-05-06,Preventive,Electrical,48.7,589.8,1,3972.46,Main Canal,16
+EQ-025,Water Pump,10,2024-06-17,Preventive,Cooling,48.1,538.7,1,6538.39,Pump Station,42
+EQ-025,Water Pump,10,2024-07-01,Emergency,Electrical,30.5,318.1,8,17262.45,Lateral A,14
+EQ-025,Water Pump,10,2024-09-16,Preventive,Electrical,126.3,1038.7,1,4262.07,Lateral B,77
+EQ-025,Water Pump,10,2024-10-27,Corrective,Electrical,84.2,889.3,6,13652.7,Diversion Dam,41
+EQ-025,Water Pump,10,2024-11-03,Preventive,Cooling,89.0,973.2,1,5835.37,Lateral A,7
+EQ-025,Water Pump,10,2024-12-19,Corrective,Engine,33.6,377.0,6,19033.58,Diversion Dam,46
+EQ-025,Water Pump,10,2025-01-20,Emergency,Engine,40.5,463.3,7,27969.55,Main Canal,32
+EQ-025,Water Pump,10,2025-02-25,Emergency,Cooling,59.5,750.6,6,13666.17,Lateral A,36
+EQ-025,Water Pump,10,2025-05-04,Preventive,Cooling,21.3,278.3,1,7594.81,Diversion Dam,68
+EQ-025,Water Pump,10,2025-06-02,Emergency,Cooling,29.7,300.4,6,20111.5,Main Canal,29
+EQ-025,Water Pump,10,2025-07-17,Emergency,Cooling,30.9,270.9,13,24041.54,Main Canal,45
+EQ-025,Water Pump,10,2025-08-14,Emergency,Cooling,48.4,648.6,7,11009.49,Lateral A,28
+EQ-025,Water Pump,10,2025-09-18,Corrective,Electrical,60.3,487.1,3,7580.87,Lateral A,35
+EQ-025,Water Pump,10,2026-01-22,Emergency,Cooling,70.6,651.8,8,27845.7,Lateral B,126
+EQ-025,Water Pump,10,2026-03-06,Emergency,Electrical,71.5,651.8,7,12571.36,Lateral A,43
+EQ-025,Water Pump,10,2026-05-09,Preventive,Cooling,31.5,253.6,1,5432.52,Pump Station,64
+EQ-025,Water Pump,10,2026-06-27,Corrective,Cooling,26.0,319.6,2,10838.23,Diversion Dam,49
+EQ-025,Water Pump,10,2026-07-20,Preventive,Electrical,54.5,514.7,1,6736.57,Lateral A,23
+EQ-025,Water Pump,10,2026-08-08,Preventive,Cooling,60.8,527.8,1,4691.73,Lateral B,19
+EQ-025,Water Pump,10,2026-10-05,Preventive,Engine,20.3,184.4,1,3505.34,Diversion Dam,58
+EQ-026,Grader,11,2022-01-27,Corrective,Tires/Tracks,88.4,852.8,6,20103.48,Lateral A,56
+EQ-026,Grader,11,2022-02-10,Preventive,Tires/Tracks,45.2,576.3,1,7798.6,Lateral B,14
+EQ-026,Grader,11,2022-03-23,Emergency,Cooling,33.0,285.7,8,34111.72,Diversion Dam,41
+EQ-026,Grader,11,2022-06-20,Emergency,Tires/Tracks,48.4,516.3,7,27876.37,Lateral B,89
+EQ-026,Grader,11,2022-07-18,Preventive,Tires/Tracks,15.8,178.1,1,14152.75,Pump Station,28
+EQ-026,Grader,11,2022-08-19,Preventive,Tires/Tracks,72.7,589.9,1,16868.72,Diversion Dam,32
+EQ-026,Grader,11,2022-09-15,Emergency,Engine,18.4,232.7,10,48047.61,Main Canal,27
+EQ-026,Grader,11,2022-10-25,Emergency,Engine,10.0,137.7,9,43368.47,Lateral A,40
+EQ-026,Grader,11,2022-11-10,Corrective,Transmission,45.4,629.5,6,23331.19,Diversion Dam,16
+EQ-026,Grader,11,2023-01-13,Emergency,Electrical,32.4,317.5,15,49065.73,Main Canal,64
+EQ-026,Grader,11,2023-02-18,Corrective,Electrical,61.2,824.9,5,21314.75,Lateral A,36
+EQ-026,Grader,11,2023-03-04,Corrective,Engine,10.3,138.9,2,12970.16,Diversion Dam,14
+EQ-026,Grader,11,2023-07-06,Preventive,Engine,41.7,425.8,1,10466.52,Diversion Dam,124
+EQ-026,Grader,11,2023-08-19,Preventive,Transmission,58.3,815.5,1,9863.45,Lateral B,44
+EQ-026,Grader,11,2023-10-02,Preventive,Tires/Tracks,37.2,364.1,1,10032.89,Diversion Dam,44
+EQ-026,Grader,11,2023-12-11,Preventive,Tires/Tracks,10.0,139.1,1,8545.73,Lateral B,70
+EQ-026,Grader,11,2024-02-11,Preventive,Tires/Tracks,49.0,510.7,1,8451.4,Pump Station,62
+EQ-026,Grader,11,2024-04-14,Preventive,Tires/Tracks,80.1,707.3,1,12900.2,Lateral A,63
+EQ-026,Grader,11,2024-05-10,Preventive,Tires/Tracks,22.5,274.3,1,9031.77,Main Canal,26
+EQ-026,Grader,11,2024-08-20,Preventive,Transmission,10.0,134.9,1,8461.99,Lateral B,102
+EQ-026,Grader,11,2024-09-17,Corrective,Transmission,27.9,340.6,5,31052.39,Main Canal,28
+EQ-026,Grader,11,2024-11-12,Emergency,Tires/Tracks,34.0,301.0,8,34625.36,Pump Station,56
+EQ-026,Grader,11,2025-01-05,Preventive,Transmission,59.9,611.3,1,7857.04,Main Canal,54
+EQ-026,Grader,11,2025-03-15,Preventive,Transmission,34.2,328.0,1,8762.79,Lateral B,69
+EQ-026,Grader,11,2025-09-15,Preventive,Tires/Tracks,49.5,505.4,1,4864.35,Lateral B,184
+EQ-026,Grader,11,2025-10-03,Corrective,Tires/Tracks,49.8,646.0,4,15443.73,Lateral A,18
+EQ-026,Grader,11,2025-11-07,Preventive,Tires/Tracks,51.5,569.7,1,11833.46,Lateral B,35
+EQ-026,Grader,11,2025-12-18,Preventive,Tires/Tracks,10.0,94.1,1,7973.41,Lateral B,41
+EQ-026,Grader,11,2026-01-21,Preventive,Transmission,58.9,775.9,1,5954.51,Pump Station,34
+EQ-026,Grader,11,2026-02-16,Corrective,Hydraulics,121.9,1086.6,3,11943.1,Main Canal,26
+EQ-026,Grader,11,2026-04-05,Preventive,Tires/Tracks,83.8,716.7,1,10750.07,Lateral A,48
+EQ-026,Grader,11,2026-05-15,Preventive,Tires/Tracks,60.8,683.4,1,14771.68,Diversion Dam,40
+EQ-026,Grader,11,2026-07-16,Corrective,Tires/Tracks,23.8,320.3,6,21384.11,Diversion Dam,62
+EQ-026,Grader,11,2026-08-15,Preventive,Cooling,10.0,96.9,1,9293.84,Lateral A,30
+EQ-026,Grader,11,2026-10-23,Preventive,Engine,43.5,371.1,1,5460.86,Pump Station,69
+EQ-027,Dump Truck,2,2022-01-13,Corrective,Tires/Tracks,159.4,1758.2,3,12694.8,Pump Station,42
+EQ-027,Dump Truck,2,2022-02-07,Preventive,Transmission,82.9,1018.2,1,5384.8,Diversion Dam,25
+EQ-027,Dump Truck,2,2022-03-24,Preventive,Engine,128.7,1322.3,1,8356.55,Pump Station,45
+EQ-027,Dump Truck,2,2022-04-27,Corrective,Engine,96.9,1229.0,2,14632.62,Lateral B,34
+EQ-027,Dump Truck,2,2022-05-08,Corrective,Tires/Tracks,103.3,1170.2,6,23431.65,Lateral B,11
+EQ-027,Dump Truck,2,2022-06-01,Preventive,Tires/Tracks,102.4,1014.5,1,7269.63,Lateral B,24
+EQ-027,Dump Truck,2,2022-07-16,Preventive,Tires/Tracks,126.6,1746.8,1,10870.48,Main Canal,45
+EQ-027,Dump Truck,2,2022-09-12,Corrective,Tires/Tracks,55.0,547.5,5,8289.72,Lateral A,58
+EQ-027,Dump Truck,2,2022-11-20,Emergency,Transmission,96.3,894.3,6,25077.42,Lateral A,69
+EQ-027,Dump Truck,2,2023-01-19,Preventive,Tires/Tracks,96.4,911.7,1,11090.22,Lateral A,60
+EQ-027,Dump Truck,2,2023-05-19,Emergency,Tires/Tracks,77.9,639.1,18,47433.36,Main Canal,120
+EQ-027,Dump Truck,2,2023-06-27,Preventive,Tires/Tracks,63.4,876.3,1,9769.13,Main Canal,39
+EQ-027,Dump Truck,2,2023-08-13,Preventive,Transmission,81.5,759.7,1,6998.72,Main Canal,47
+EQ-027,Dump Truck,2,2023-11-13,Corrective,Tires/Tracks,49.5,417.7,6,39630.24,Lateral A,92
+EQ-027,Dump Truck,2,2024-01-10,Preventive,Cooling,135.8,1590.4,1,5936.34,Pump Station,58
+EQ-027,Dump Truck,2,2024-03-05,Corrective,Electrical,77.3,1073.6,3,13076.74,Lateral B,55
+EQ-027,Dump Truck,2,2024-05-23,Preventive,Tires/Tracks,82.9,1083.7,1,6279.38,Lateral A,79
+EQ-027,Dump Truck,2,2024-06-08,Emergency,Engine,99.1,834.3,9,38418.14,Pump Station,16
+EQ-027,Dump Truck,2,2024-07-07,Corrective,Engine,104.3,939.6,5,14362.71,Lateral A,29
+EQ-027,Dump Truck,2,2024-08-02,Preventive,Cooling,114.7,1114.7,1,7716.19,Lateral A,26
+EQ-027,Dump Truck,2,2025-01-17,Corrective,Engine,122.0,1079.7,6,15171.1,Lateral A,168
+EQ-027,Dump Truck,2,2025-02-08,Corrective,Transmission,96.5,822.4,5,14627.2,Diversion Dam,22
+EQ-027,Dump Truck,2,2025-03-11,Preventive,Tires/Tracks,118.7,1546.6,1,7828.35,Main Canal,31
+EQ-027,Dump Truck,2,2025-06-19,Preventive,Tires/Tracks,101.1,1382.4,1,7434.49,Diversion Dam,100
+EQ-027,Dump Truck,2,2025-12-10,Corrective,Transmission,124.1,1701.1,6,15541.13,Main Canal,174
+EQ-027,Dump Truck,2,2026-03-11,Preventive,Tires/Tracks,121.8,1403.9,1,6954.77,Lateral B,91
+EQ-027,Dump Truck,2,2026-07-07,Preventive,Hydraulics,134.9,1237.2,1,8379.32,Pump Station,118
+EQ-027,Dump Truck,2,2026-08-08,Corrective,Transmission,99.2,1366.2,6,27619.34,Lateral B,32
+EQ-027,Dump Truck,2,2026-11-04,Emergency,Transmission,104.3,887.0,15,40208.45,Diversion Dam,88
+EQ-028,Water Pump,5,2022-01-01,Preventive,Transmission,72.6,1006.3,1,10572.22,Diversion Dam,30
+EQ-028,Water Pump,5,2022-02-14,Preventive,Cooling,114.3,1318.2,1,4024.27,Diversion Dam,44
+EQ-028,Water Pump,5,2022-04-25,Preventive,Electrical,108.8,1483.4,1,5500.93,Lateral A,70
+EQ-028,Water Pump,5,2022-05-01,Emergency,Electrical,95.9,898.2,9,25234.62,Diversion Dam,6
+EQ-028,Water Pump,5,2022-06-22,Emergency,Cooling,131.3,1216.2,17,24146.78,Lateral A,52
+EQ-028,Water Pump,5,2022-08-18,Preventive,Engine,109.9,946.4,1,9187.81,Diversion Dam,57
+EQ-028,Water Pump,5,2022-09-20,Preventive,Cooling,104.6,1168.9,1,7747.93,Main Canal,33
+EQ-028,Water Pump,5,2022-10-07,Corrective,Cooling,124.4,1014.5,6,18650.76,Pump Station,17
+EQ-028,Water Pump,5,2022-11-26,Preventive,Electrical,82.5,1020.8,1,6671.25,Lateral A,50
+EQ-028,Water Pump,5,2022-12-20,Corrective,Cooling,89.3,1023.9,6,15668.82,Lateral A,24
+EQ-028,Water Pump,5,2023-02-26,Corrective,Electrical,69.1,821.7,6,12519.06,Pump Station,68
+EQ-028,Water Pump,5,2023-06-02,Emergency,Electrical,128.6,1229.3,12,33035.01,Pump Station,96
+EQ-028,Water Pump,5,2023-07-19,Preventive,Transmission,74.3,635.8,1,4974.14,Lateral A,47
+EQ-028,Water Pump,5,2023-08-06,Preventive,Cooling,126.9,1178.8,1,10364.35,Pump Station,18
+EQ-028,Water Pump,5,2023-09-08,Preventive,Transmission,105.4,1268.7,1,5728.68,Lateral A,33
+EQ-028,Water Pump,5,2023-12-05,Preventive,Electrical,153.2,2047.4,1,4064.1,Lateral B,88
+EQ-028,Water Pump,5,2024-03-08,Preventive,Engine,108.2,1468.3,1,5839.92,Lateral B,94
+EQ-028,Water Pump,5,2024-04-19,Preventive,Cooling,74.8,1012.9,1,3768.69,Pump Station,42
+EQ-028,Water Pump,5,2024-06-20,Preventive,Engine,104.1,994.7,1,3201.23,Lateral A,62
+EQ-028,Water Pump,5,2024-08-27,Corrective,Cooling,120.1,1662.5,3,7440.0,Pump Station,68
+EQ-028,Water Pump,5,2024-11-03,Preventive,Cooling,147.5,1873.2,1,4236.24,Lateral B,68
+EQ-028,Water Pump,5,2024-12-03,Emergency,Engine,115.4,1376.8,17,44230.33,Pump Station,30
+EQ-028,Water Pump,5,2025-01-15,Preventive,Engine,106.7,1186.7,1,4857.58,Diversion Dam,43
+EQ-028,Water Pump,5,2025-03-25,Preventive,Cooling,119.1,1063.5,1,7566.01,Lateral A,69
+EQ-028,Water Pump,5,2025-04-14,Corrective,Cooling,123.9,1502.3,3,14024.53,Main Canal,20
+EQ-028,Water Pump,5,2025-05-15,Corrective,Cooling,86.2,1033.5,5,11245.64,Main Canal,31
+EQ-028,Water Pump,5,2025-08-18,Preventive,Cooling,127.7,1226.2,1,4315.37,Main Canal,95
+EQ-028,Water Pump,5,2025-09-23,Preventive,Electrical,172.0,1782.0,1,3911.82,Lateral A,36
+EQ-028,Water Pump,5,2025-10-16,Corrective,Electrical,125.4,1348.2,2,25429.13,Diversion Dam,23
+EQ-028,Water Pump,5,2025-11-13,Preventive,Engine,94.1,1150.3,1,9546.47,Lateral A,28
+EQ-028,Water Pump,5,2025-12-26,Preventive,Cooling,143.4,1466.5,1,7617.69,Main Canal,43
+EQ-028,Water Pump,5,2026-03-09,Corrective,Cooling,89.2,877.2,2,5444.98,Lateral B,73
+EQ-028,Water Pump,5,2026-04-27,Emergency,Cooling,133.1,1622.8,16,22543.75,Diversion Dam,49
+EQ-028,Water Pump,5,2026-07-09,Emergency,Transmission,104.7,1358.4,15,40826.48,Lateral B,73
+EQ-028,Water Pump,5,2026-08-03,Emergency,Cooling,147.7,1919.5,8,26298.41,Lateral B,25
+EQ-028,Water Pump,5,2026-09-09,Emergency,Cooling,103.9,1334.7,6,14793.5,Main Canal,37
+EQ-028,Water Pump,5,2026-10-15,Preventive,Cooling,84.5,763.4,1,6520.16,Main Canal,36
+EQ-028,Water Pump,5,2026-12-07,Preventive,Cooling,127.7,1110.9,1,3985.03,Main Canal,53
+EQ-029,Grader,12,2022-01-12,Corrective,Tires/Tracks,26.0,338.6,4,13336.33,Pump Station,41
+EQ-029,Grader,12,2022-02-11,Preventive,Hydraulics,89.9,927.4,1,10993.36,Main Canal,30
+EQ-029,Grader,12,2022-05-16,Corrective,Tires/Tracks,49.0,550.8,4,16350.06,Lateral B,94
+EQ-029,Grader,12,2022-06-20,Preventive,Engine,11.7,151.8,1,5600.61,Lateral B,35
+EQ-029,Grader,12,2022-09-09,Preventive,Tires/Tracks,45.9,448.2,1,8918.16,Pump Station,81
+EQ-029,Grader,12,2022-10-08,Preventive,Engine,54.2,707.8,1,10925.63,Lateral A,29
+EQ-029,Grader,12,2023-01-09,Emergency,Tires/Tracks,33.5,272.9,13,50909.98,Diversion Dam,93
+EQ-029,Grader,12,2023-06-11,Emergency,Hydraulics,49.8,521.7,16,43969.35,Pump Station,153
+EQ-029,Grader,12,2023-08-04,Emergency,Cooling,49.6,442.4,10,58250.65,Pump Station,54
+EQ-029,Grader,12,2023-10-14,Preventive,Tires/Tracks,76.8,916.4,1,7473.49,Pump Station,71
+EQ-029,Grader,12,2024-02-01,Corrective,Transmission,44.9,471.3,3,14439.15,Lateral A,110
+EQ-029,Grader,12,2024-03-05,Preventive,Hydraulics,112.8,915.7,1,6929.02,Lateral B,33
+EQ-029,Grader,12,2024-04-16,Preventive,Cooling,54.1,692.0,1,11599.19,Diversion Dam,42
+EQ-029,Grader,12,2024-06-15,Preventive,Tires/Tracks,55.7,751.5,1,9847.09,Pump Station,60
+EQ-029,Grader,12,2024-08-25,Emergency,Tires/Tracks,31.2,355.7,18,78224.05,Lateral B,71
+EQ-029,Grader,12,2024-09-07,Corrective,Tires/Tracks,10.0,103.6,6,17633.71,Lateral B,13
+EQ-029,Grader,12,2024-12-27,Preventive,Cooling,56.0,493.7,1,11503.69,Lateral A,111
+EQ-029,Grader,12,2025-05-17,Emergency,Tires/Tracks,50.0,433.0,19,135992.08,Diversion Dam,141
+EQ-029,Grader,12,2025-07-04,Emergency,Cooling,73.2,806.7,10,55186.57,Lateral A,48
+EQ-029,Grader,12,2026-05-10,Emergency,Hydraulics,12.3,162.5,18,34272.76,Diversion Dam,310
+EQ-029,Grader,12,2026-06-15,Preventive,Tires/Tracks,23.4,275.4,1,10023.0,Lateral B,36
+EQ-029,Grader,12,2026-09-12,Emergency,Tires/Tracks,55.3,636.1,14,50075.16,Lateral A,89
+EQ-029,Grader,12,2026-10-09,Preventive,Engine,44.7,487.9,1,14448.62,Lateral A,27
+EQ-029,Grader,12,2026-12-07,Corrective,Tires/Tracks,83.1,989.1,2,10143.33,Main Canal,59
+EQ-030,Dump Truck,13,2022-01-02,Emergency,Cooling,100.4,1055.1,8,37045.44,Lateral A,31
+EQ-030,Dump Truck,13,2022-02-01,Emergency,Tires/Tracks,113.7,957.0,9,33486.5,Main Canal,30
+EQ-030,Dump Truck,13,2022-03-26,Preventive,Tires/Tracks,129.7,1505.8,1,10225.03,Main Canal,53
+EQ-030,Dump Truck,13,2022-04-18,Emergency,Cooling,135.6,1788.1,17,60473.03,Lateral A,23
+EQ-030,Dump Truck,13,2022-05-09,Preventive,Transmission,111.2,1151.0,1,8602.5,Main Canal,21
+EQ-030,Dump Truck,13,2022-06-05,Preventive,Hydraulics,117.7,1209.9,1,11260.79,Main Canal,27
+EQ-030,Dump Truck,13,2022-08-12,Corrective,Cooling,116.6,1173.3,4,21647.52,Diversion Dam,68
+EQ-030,Dump Truck,13,2022-09-05,Preventive,Engine,97.3,1357.1,1,9274.14,Lateral B,24
+EQ-030,Dump Truck,13,2022-11-14,Preventive,Electrical,96.7,976.1,1,10409.48,Lateral B,70
+EQ-030,Dump Truck,13,2023-01-10,Preventive,Tires/Tracks,124.0,1093.2,1,13183.13,Pump Station,57
+EQ-030,Dump Truck,13,2023-05-20,Emergency,Tires/Tracks,104.3,1039.2,8,30157.38,Main Canal,130
+EQ-030,Dump Truck,13,2023-06-19,Corrective,Transmission,93.3,809.3,2,13080.0,Main Canal,30
+EQ-030,Dump Truck,13,2023-07-07,Corrective,Transmission,134.6,1108.3,4,17584.46,Lateral B,18
+EQ-030,Dump Truck,13,2023-08-05,Emergency,Tires/Tracks,81.8,667.8,11,37972.43,Pump Station,29
+EQ-030,Dump Truck,13,2023-09-16,Emergency,Transmission,102.0,1275.1,12,22817.81,Diversion Dam,42
+EQ-030,Dump Truck,13,2023-10-12,Corrective,Transmission,96.5,1079.7,6,37265.11,Main Canal,26
+EQ-030,Dump Truck,13,2023-11-21,Emergency,Hydraulics,105.1,1244.5,16,58244.92,Lateral B,40
+EQ-030,Dump Truck,13,2023-12-20,Preventive,Transmission,118.1,1552.3,1,10858.85,Lateral B,29
+EQ-030,Dump Truck,13,2024-02-15,Preventive,Engine,90.7,872.8,1,14515.84,Diversion Dam,57
+EQ-030,Dump Truck,13,2024-03-05,Preventive,Engine,133.6,1387.9,1,11053.59,Main Canal,19
+EQ-030,Dump Truck,13,2024-04-03,Preventive,Engine,137.6,1661.4,1,6421.09,Main Canal,29
+EQ-030,Dump Truck,13,2024-07-14,Preventive,Tires/Tracks,121.4,1668.9,1,9525.17,Lateral A,102
+EQ-030,Dump Truck,13,2024-08-13,Preventive,Hydraulics,151.8,2021.3,1,5872.56,Pump Station,30
+EQ-030,Dump Truck,13,2024-10-15,Preventive,Tires/Tracks,127.6,1334.1,1,8599.71,Lateral B,63
+EQ-030,Dump Truck,13,2024-11-26,Emergency,Transmission,110.6,1407.6,11,43318.59,Pump Station,42
+EQ-030,Dump Truck,13,2025-07-15,Preventive,Transmission,97.4,1153.4,1,7611.8,Diversion Dam,231
+EQ-030,Dump Truck,13,2026-01-20,Corrective,Tires/Tracks,82.5,700.1,6,22132.77,Main Canal,189
+EQ-030,Dump Truck,13,2026-04-16,Emergency,Tires/Tracks,93.7,1085.1,10,38165.58,Main Canal,86
+EQ-030,Dump Truck,13,2026-09-06,Corrective,Engine,106.7,1466.4,2,11062.68,Lateral B,143
+EQ-030,Dump Truck,13,2026-10-09,Corrective,Tires/Tracks,80.1,868.1,3,17424.7,Diversion Dam,33
+EQ-030,Dump Truck,13,2026-11-23,Preventive,Electrical,114.7,1450.3,1,8165.32,Lateral B,45
+EQ-030,Dump Truck,13,2026-12-07,Preventive,Transmission,110.9,1511.0,1,13205.16,Main Canal,14
+EQ-031,Dump Truck,7,2022-02-04,Emergency,Tires/Tracks,60.2,764.4,9,33920.5,Lateral B,64
+EQ-031,Dump Truck,7,2022-05-06,Corrective,Hydraulics,11.2,102.7,3,10837.94,Lateral A,91
+EQ-031,Dump Truck,7,2022-08-10,Corrective,Transmission,73.2,747.1,6,15428.57,Diversion Dam,96
+EQ-031,Dump Truck,7,2022-09-08,Preventive,Transmission,28.9,382.2,1,7278.64,Lateral A,29
+EQ-031,Dump Truck,7,2022-11-18,Corrective,Transmission,46.3,637.5,5,31234.45,Lateral B,71
+EQ-031,Dump Truck,7,2022-12-20,Corrective,Cooling,101.2,1392.1,3,17777.24,Main Canal,32
+EQ-031,Dump Truck,7,2023-01-24,Preventive,Engine,14.4,180.7,1,9138.85,Main Canal,35
+EQ-031,Dump Truck,7,2023-04-25,Emergency,Transmission,30.1,415.7,9,20494.97,Lateral A,91
+EQ-031,Dump Truck,7,2023-05-20,Preventive,Tires/Tracks,79.2,811.9,1,4860.16,Main Canal,25
+EQ-031,Dump Truck,7,2023-08-05,Corrective,Transmission,45.4,469.3,2,17444.68,Diversion Dam,77
+EQ-031,Dump Truck,7,2023-10-04,Emergency,Tires/Tracks,50.8,569.2,8,29385.16,Diversion Dam,60
+EQ-031,Dump Truck,7,2024-04-25,Corrective,Engine,51.5,524.9,6,24538.1,Diversion Dam,204
+EQ-031,Dump Truck,7,2024-05-23,Preventive,Tires/Tracks,85.0,805.6,1,5250.89,Diversion Dam,28
+EQ-031,Dump Truck,7,2024-06-14,Preventive,Transmission,48.2,394.5,1,9633.39,Main Canal,22
+EQ-031,Dump Truck,7,2024-07-23,Corrective,Tires/Tracks,39.2,406.1,5,16292.68,Diversion Dam,39
+EQ-031,Dump Truck,7,2024-10-08,Preventive,Transmission,54.6,707.1,1,8180.08,Pump Station,77
+EQ-031,Dump Truck,7,2024-11-18,Preventive,Electrical,62.7,610.2,1,10555.76,Lateral A,41
+EQ-031,Dump Truck,7,2025-02-08,Emergency,Tires/Tracks,10.0,83.9,15,35618.13,Lateral A,82
+EQ-031,Dump Truck,7,2025-03-03,Preventive,Tires/Tracks,10.0,127.2,1,7068.63,Main Canal,23
+EQ-031,Dump Truck,7,2025-08-12,Preventive,Tires/Tracks,74.8,869.6,1,15004.89,Lateral B,162
+EQ-031,Dump Truck,7,2025-09-09,Corrective,Hydraulics,33.2,400.7,4,15516.9,Lateral A,28
+EQ-031,Dump Truck,7,2025-11-10,Emergency,Transmission,66.3,577.5,19,96768.4,Lateral A,62
+EQ-031,Dump Truck,7,2025-12-24,Corrective,Transmission,18.2,217.5,2,8971.66,Diversion Dam,44
+EQ-031,Dump Truck,7,2026-01-11,Corrective,Transmission,18.6,211.0,2,10865.46,Lateral B,18
+EQ-031,Dump Truck,7,2026-03-27,Preventive,Tires/Tracks,62.0,663.1,1,12292.99,Pump Station,75
+EQ-031,Dump Truck,7,2026-05-19,Preventive,Transmission,96.7,864.1,1,13677.16,Lateral B,53
+EQ-031,Dump Truck,7,2026-12-04,Emergency,Engine,70.5,604.0,10,33184.53,Pump Station,199
+EQ-032,Backhoe,13,2022-02-04,Preventive,Transmission,117.8,1045.5,1,8882.48,Lateral B,64
+EQ-032,Backhoe,13,2022-03-01,Preventive,Tires/Tracks,74.5,798.3,1,14086.07,Main Canal,25
+EQ-032,Backhoe,13,2022-04-06,Corrective,Cooling,80.6,1087.7,2,22458.35,Lateral B,36
+EQ-032,Backhoe,13,2022-05-05,Corrective,Electrical,100.8,1156.1,2,18551.51,Lateral A,29
+EQ-032,Backhoe,13,2022-06-06,Emergency,Hydraulics,68.2,822.9,18,68781.52,Main Canal,32
+EQ-032,Backhoe,13,2022-07-08,Preventive,Hydraulics,107.9,886.9,1,9283.97,Lateral B,32
+EQ-032,Backhoe,13,2022-08-17,Preventive,Cooling,118.1,1375.3,1,7341.02,Pump Station,40
+EQ-032,Backhoe,13,2022-11-04,Emergency,Engine,121.5,1151.1,15,68760.5,Lateral B,79
+EQ-032,Backhoe,13,2022-12-20,Preventive,Hydraulics,85.1,1111.1,1,8974.57,Lateral B,46
+EQ-032,Backhoe,13,2023-02-07,Preventive,Engine,70.0,562.3,1,7340.86,Lateral A,49
+EQ-032,Backhoe,13,2023-07-04,Emergency,Engine,67.9,949.3,6,34813.47,Pump Station,147
+EQ-032,Backhoe,13,2023-10-26,Preventive,Engine,95.7,972.2,1,11711.33,Diversion Dam,114
+EQ-032,Backhoe,13,2024-02-25,Corrective,Hydraulics,111.2,1306.5,4,26747.12,Lateral B,122
+EQ-032,Backhoe,13,2024-04-01,Preventive,Hydraulics,95.9,1285.0,1,8803.41,Diversion Dam,36
+EQ-032,Backhoe,13,2024-05-17,Emergency,Electrical,195.9,2406.9,16,59199.04,Pump Station,46
+EQ-032,Backhoe,13,2024-06-20,Preventive,Tires/Tracks,98.4,1154.3,1,12436.69,Main Canal,34
+EQ-032,Backhoe,13,2024-08-19,Corrective,Cooling,93.4,1013.9,6,17337.57,Diversion Dam,60
+EQ-032,Backhoe,13,2024-09-06,Preventive,Hydraulics,122.3,1275.8,1,7438.44,Lateral B,18
+EQ-032,Backhoe,13,2024-12-06,Emergency,Tires/Tracks,102.9,1310.0,16,54894.69,Diversion Dam,91
+EQ-032,Backhoe,13,2025-01-03,Emergency,Tires/Tracks,79.8,802.7,16,55354.52,Lateral B,28
+EQ-032,Backhoe,13,2025-03-19,Preventive,Cooling,108.8,1090.5,1,10767.98,Main Canal,75
+EQ-032,Backhoe,13,2025-05-04,Emergency,Hydraulics,114.4,1272.3,10,49929.77,Pump Station,46
+EQ-032,Backhoe,13,2025-06-14,Preventive,Hydraulics,77.0,919.2,1,8024.01,Main Canal,41
+EQ-032,Backhoe,13,2025-08-22,Corrective,Engine,84.3,775.3,4,25423.87,Main Canal,69
+EQ-032,Backhoe,13,2025-11-09,Emergency,Hydraulics,84.5,1044.1,6,21128.48,Pump Station,79
+EQ-032,Backhoe,13,2026-01-22,Preventive,Hydraulics,119.2,1404.9,1,7735.76,Main Canal,74
+EQ-032,Backhoe,13,2026-02-01,Preventive,Tires/Tracks,105.5,1406.4,1,10904.21,Diversion Dam,10
+EQ-032,Backhoe,13,2026-03-03,Preventive,Cooling,142.0,1422.3,1,9402.61,Lateral A,30
+EQ-032,Backhoe,13,2026-04-24,Corrective,Hydraulics,100.6,1340.6,4,20396.51,Diversion Dam,52
+EQ-032,Backhoe,13,2026-06-27,Preventive,Hydraulics,108.5,1303.3,1,6225.06,Lateral B,64
+EQ-033,Excavator,13,2022-01-18,Preventive,Engine,96.4,1144.8,1,8004.71,Lateral B,47
+EQ-033,Excavator,13,2022-02-19,Preventive,Transmission,164.1,2038.6,1,15121.01,Diversion Dam,32
+EQ-033,Excavator,13,2022-03-12,Emergency,Hydraulics,98.3,1247.7,10,22165.95,Lateral B,21
+EQ-033,Excavator,13,2022-04-07,Preventive,Hydraulics,131.6,1411.6,1,9134.69,Lateral B,26
+EQ-033,Excavator,13,2022-07-15,Emergency,Cooling,115.2,1128.2,8,34032.14,Lateral B,99
+EQ-033,Excavator,13,2022-09-04,Emergency,Cooling,113.0,1447.3,11,64123.39,Lateral A,51
+EQ-033,Excavator,13,2022-11-02,Emergency,Cooling,91.4,745.0,16,88383.41,Lateral B,59
+EQ-033,Excavator,13,2022-12-06,Emergency,Transmission,142.4,1332.5,19,125628.04,Lateral A,34
+EQ-033,Excavator,13,2023-02-05,Corrective,Hydraulics,130.2,1292.7,2,19239.32,Diversion Dam,61
+EQ-033,Excavator,13,2023-05-26,Preventive,Transmission,108.5,1491.0,1,13201.43,Lateral A,110
+EQ-033,Excavator,13,2023-07-12,Preventive,Hydraulics,105.5,912.3,1,9566.77,Main Canal,47
+EQ-033,Excavator,13,2023-09-13,Preventive,Transmission,114.0,1302.1,1,13987.8,Lateral A,63
+EQ-033,Excavator,13,2023-10-13,Preventive,Hydraulics,69.1,625.9,1,19177.76,Lateral B,30
+EQ-033,Excavator,13,2024-01-09,Preventive,Engine,108.3,922.6,1,13369.16,Pump Station,88
+EQ-033,Excavator,13,2024-03-02,Emergency,Transmission,84.5,926.3,11,54573.06,Lateral B,53
+EQ-033,Excavator,13,2024-05-13,Preventive,Cooling,63.1,672.8,1,23156.68,Main Canal,72
+EQ-033,Excavator,13,2024-06-01,Preventive,Hydraulics,113.9,1539.6,1,12154.8,Pump Station,19
+EQ-033,Excavator,13,2024-07-05,Emergency,Hydraulics,88.0,979.6,6,40969.64,Main Canal,34
+EQ-033,Excavator,13,2024-10-15,Preventive,Hydraulics,110.2,931.5,1,15857.29,Lateral B,102
+EQ-033,Excavator,13,2024-12-01,Preventive,Transmission,102.0,1233.6,1,12583.89,Main Canal,47
+EQ-033,Excavator,13,2025-01-17,Emergency,Tires/Tracks,58.3,765.0,19,84762.37,Lateral A,47
+EQ-033,Excavator,13,2025-02-06,Emergency,Engine,103.5,1223.6,16,72645.68,Pump Station,20
+EQ-033,Excavator,13,2025-03-06,Corrective,Hydraulics,80.1,734.2,4,29961.27,Pump Station,28
+EQ-033,Excavator,13,2025-05-23,Corrective,Cooling,119.6,1634.0,2,11973.83,Lateral B,78
+EQ-033,Excavator,13,2025-08-08,Emergency,Transmission,91.9,827.8,15,109511.95,Main Canal,77
+EQ-033,Excavator,13,2026-02-01,Preventive,Cooling,84.1,834.7,1,25817.35,Pump Station,177
+EQ-033,Excavator,13,2026-04-27,Preventive,Tires/Tracks,136.5,1825.1,1,12696.28,Lateral A,85
+EQ-033,Excavator,13,2026-05-25,Corrective,Hydraulics,160.5,2101.7,6,26419.81,Lateral B,28
+EQ-033,Excavator,13,2026-07-14,Preventive,Engine,80.5,835.1,1,10707.16,Lateral B,50
+EQ-033,Excavator,13,2026-08-10,Preventive,Tires/Tracks,107.5,1502.4,1,20720.28,Main Canal,27
+EQ-033,Excavator,13,2026-11-07,Corrective,Engine,87.9,1072.1,6,56750.79,Lateral B,89
+EQ-033,Excavator,13,2026-12-04,Emergency,Hydraulics,124.9,1003.7,19,112516.4,Diversion Dam,27
+EQ-034,Grader,6,2022-03-01,Emergency,Engine,74.8,770.7,11,31247.21,Pump Station,89
+EQ-034,Grader,6,2022-04-07,Corrective,Engine,103.3,999.8,4,24415.32,Main Canal,37
+EQ-034,Grader,6,2022-05-09,Preventive,Tires/Tracks,113.3,1180.7,1,7001.16,Pump Station,32
+EQ-034,Grader,6,2022-08-18,Emergency,Engine,112.7,1570.3,14,91772.07,Diversion Dam,101
+EQ-034,Grader,6,2022-09-02,Preventive,Hydraulics,91.1,1242.8,1,12349.53,Lateral A,15
+EQ-034,Grader,6,2022-10-05,Emergency,Tires/Tracks,137.7,1250.3,6,23813.48,Main Canal,33
+EQ-034,Grader,6,2023-01-13,Preventive,Tires/Tracks,99.9,1335.6,1,11305.93,Diversion Dam,100
+EQ-034,Grader,6,2023-03-07,Corrective,Tires/Tracks,115.0,1436.7,6,19101.72,Main Canal,53
+EQ-034,Grader,6,2023-04-24,Preventive,Tires/Tracks,150.2,1610.0,1,10536.12,Main Canal,48
+EQ-034,Grader,6,2023-05-27,Preventive,Transmission,94.2,1161.2,1,5694.63,Main Canal,33
+EQ-034,Grader,6,2023-06-13,Emergency,Tires/Tracks,138.6,1259.1,9,42952.29,Pump Station,17
+EQ-034,Grader,6,2023-07-11,Preventive,Engine,44.5,413.4,1,9348.72,Pump Station,28
+EQ-034,Grader,6,2023-09-23,Emergency,Tires/Tracks,125.9,1223.7,13,45872.31,Main Canal,74
+EQ-034,Grader,6,2023-10-05,Preventive,Tires/Tracks,126.1,1665.3,1,6823.21,Pump Station,12
+EQ-034,Grader,6,2023-12-02,Corrective,Tires/Tracks,112.5,1553.1,4,22524.65,Lateral A,58
+EQ-034,Grader,6,2024-01-06,Corrective,Tires/Tracks,109.3,1224.1,2,11090.27,Diversion Dam,35
+EQ-034,Grader,6,2024-02-05,Preventive,Transmission,126.4,1613.8,1,9641.31,Lateral B,30
+EQ-034,Grader,6,2024-03-19,Preventive,Engine,134.6,1763.8,1,11389.68,Main Canal,43
+EQ-034,Grader,6,2024-06-25,Emergency,Tires/Tracks,115.7,1188.5,13,52565.13,Lateral B,98
+EQ-034,Grader,6,2024-07-21,Corrective,Engine,133.4,1594.5,3,28039.19,Main Canal,26
+EQ-034,Grader,6,2024-09-05,Preventive,Cooling,123.2,1299.0,1,6685.54,Main Canal,46
+EQ-034,Grader,6,2024-10-09,Preventive,Engine,95.8,972.3,1,5945.89,Pump Station,34
+EQ-034,Grader,6,2025-01-08,Emergency,Hydraulics,150.5,1985.7,19,85761.37,Pump Station,91
+EQ-034,Grader,6,2025-04-01,Preventive,Electrical,141.0,1826.0,1,7979.21,Main Canal,83
+EQ-034,Grader,6,2025-09-10,Corrective,Tires/Tracks,67.5,859.2,3,13548.22,Lateral B,162
+EQ-034,Grader,6,2025-10-23,Preventive,Hydraulics,144.2,1418.3,1,13157.0,Diversion Dam,43
+EQ-034,Grader,6,2025-12-10,Corrective,Tires/Tracks,102.5,878.6,2,15257.62,Lateral B,48
+EQ-034,Grader,6,2026-03-06,Emergency,Transmission,108.5,1438.9,17,74871.37,Pump Station,86
+EQ-034,Grader,6,2026-04-04,Preventive,Cooling,118.9,1512.2,1,5633.04,Pump Station,29
+EQ-034,Grader,6,2026-06-06,Corrective,Tires/Tracks,131.0,1829.3,2,12865.88,Pump Station,63
+EQ-034,Grader,6,2026-08-09,Preventive,Transmission,96.6,1038.9,1,6389.25,Main Canal,64
+EQ-034,Grader,6,2026-09-16,Emergency,Transmission,79.5,721.9,13,115162.95,Main Canal,38
+EQ-034,Grader,6,2026-10-24,Preventive,Tires/Tracks,155.4,1904.2,1,5307.82,Lateral A,38
+EQ-034,Grader,6,2026-12-07,Emergency,Tires/Tracks,121.1,1665.9,10,47726.64,Diversion Dam,44
+EQ-035,Bulldozer,14,2022-03-16,Emergency,Engine,122.8,1311.7,14,128284.21,Lateral A,104
+EQ-035,Bulldozer,14,2022-04-20,Corrective,Tires/Tracks,46.6,383.0,2,31607.9,Pump Station,35
+EQ-035,Bulldozer,14,2022-05-11,Preventive,Hydraulics,116.0,1282.9,1,9433.14,Main Canal,21
+EQ-035,Bulldozer,14,2022-06-03,Emergency,Tires/Tracks,93.8,1158.0,19,128729.3,Pump Station,23
+EQ-035,Bulldozer,14,2022-07-26,Preventive,Engine,128.4,1151.9,1,15392.89,Lateral A,53
+EQ-035,Bulldozer,14,2023-01-18,Preventive,Transmission,132.3,1070.2,1,21363.55,Pump Station,176
+EQ-035,Bulldozer,14,2023-02-10,Corrective,Transmission,93.2,1283.5,5,46927.35,Lateral B,23
+EQ-035,Bulldozer,14,2023-04-18,Corrective,Engine,83.2,859.1,2,22765.99,Diversion Dam,67
+EQ-035,Bulldozer,14,2023-08-26,Corrective,Hydraulics,101.3,944.7,6,39989.5,Diversion Dam,130
+EQ-035,Bulldozer,14,2023-09-18,Corrective,Engine,111.8,1268.6,4,20190.31,Diversion Dam,23
+EQ-035,Bulldozer,14,2023-10-01,Corrective,Engine,142.9,1705.6,5,44041.03,Lateral A,13
+EQ-035,Bulldozer,14,2024-02-05,Emergency,Transmission,121.4,1452.4,8,32436.58,Main Canal,127
+EQ-035,Bulldozer,14,2024-03-24,Emergency,Tires/Tracks,112.9,1450.0,12,56107.05,Diversion Dam,48
+EQ-035,Bulldozer,14,2024-05-21,Preventive,Hydraulics,130.6,1300.7,1,12478.24,Lateral A,58
+EQ-035,Bulldozer,14,2024-07-01,Corrective,Hydraulics,104.5,976.4,4,52034.89,Lateral B,41
+EQ-035,Bulldozer,14,2024-08-02,Corrective,Cooling,117.1,1205.8,2,39925.9,Main Canal,32
+EQ-035,Bulldozer,14,2024-10-14,Preventive,Tires/Tracks,76.9,636.5,1,15864.81,Lateral A,73
+EQ-035,Bulldozer,14,2024-11-11,Emergency,Electrical,79.1,659.8,15,105566.85,Lateral B,28
+EQ-035,Bulldozer,14,2024-12-20,Preventive,Hydraulics,68.9,691.3,1,28747.79,Main Canal,39
+EQ-035,Bulldozer,14,2025-01-03,Preventive,Transmission,131.8,1480.5,1,16335.66,Main Canal,14
+EQ-035,Bulldozer,14,2025-02-22,Preventive,Engine,103.5,1025.3,1,16110.87,Diversion Dam,50
+EQ-035,Bulldozer,14,2025-04-07,Emergency,Hydraulics,89.8,1188.5,13,83869.34,Pump Station,44
+EQ-035,Bulldozer,14,2025-06-08,Emergency,Hydraulics,105.9,986.2,15,42657.43,Lateral B,62
+EQ-035,Bulldozer,14,2025-08-17,Emergency,Engine,65.9,776.0,10,95027.53,Diversion Dam,70
+EQ-035,Bulldozer,14,2025-12-14,Corrective,Hydraulics,141.5,1436.3,4,32361.99,Lateral B,119
+EQ-035,Bulldozer,14,2026-01-14,Preventive,Transmission,109.5,875.9,1,12210.68,Pump Station,31
+EQ-035,Bulldozer,14,2026-02-02,Preventive,Tires/Tracks,129.9,1603.4,1,18554.55,Pump Station,19
+EQ-035,Bulldozer,14,2026-04-12,Corrective,Hydraulics,150.5,1909.7,2,20983.46,Pump Station,69
+EQ-035,Bulldozer,14,2026-05-17,Corrective,Hydraulics,132.5,1247.0,6,46404.31,Lateral B,35
+EQ-035,Bulldozer,14,2026-06-06,Emergency,Engine,129.2,1646.7,17,137140.72,Lateral A,20
+EQ-035,Bulldozer,14,2026-09-12,Preventive,Hydraulics,105.1,1367.8,1,13866.04,Lateral B,98
+EQ-035,Bulldozer,14,2026-11-01,Corrective,Hydraulics,92.2,860.7,3,33032.74,Lateral B,50
+EQ-036,Excavator,5,2022-03-12,Preventive,Engine,112.3,1351.2,1,26614.04,Lateral B,100
+EQ-036,Excavator,5,2022-05-20,Emergency,Electrical,91.1,797.8,10,41400.81,Diversion Dam,69
+EQ-036,Excavator,5,2022-06-02,Corrective,Tires/Tracks,89.2,1026.2,5,37691.75,Main Canal,13
+EQ-036,Excavator,5,2022-08-06,Preventive,Transmission,87.6,765.1,1,14658.33,Diversion Dam,65
+EQ-036,Excavator,5,2022-10-02,Preventive,Tires/Tracks,66.2,667.4,1,22137.5,Diversion Dam,57
+EQ-036,Excavator,5,2022-11-11,Preventive,Hydraulics,104.5,972.9,1,8261.75,Lateral B,40
+EQ-036,Excavator,5,2022-12-20,Corrective,Hydraulics,86.9,984.8,3,20637.06,Diversion Dam,39
+EQ-036,Excavator,5,2023-01-13,Preventive,Hydraulics,101.1,1276.7,1,10289.94,Diversion Dam,24
+EQ-036,Excavator,5,2023-03-27,Preventive,Transmission,114.0,1479.2,1,27945.85,Lateral B,73
+EQ-036,Excavator,5,2023-04-11,Preventive,Tires/Tracks,88.3,1055.1,1,27490.79,Lateral B,15
+EQ-036,Excavator,5,2023-08-24,Emergency,Tires/Tracks,130.0,1428.5,16,109237.06,Lateral A,135
+EQ-036,Excavator,5,2023-10-22,Corrective,Tires/Tracks,129.9,1237.7,2,14051.59,Pump Station,59
+EQ-036,Excavator,5,2023-11-16,Preventive,Tires/Tracks,133.4,1314.3,1,14460.0,Main Canal,25
+EQ-036,Excavator,5,2024-02-26,Preventive,Transmission,92.4,983.1,1,14932.27,Lateral B,102
+EQ-036,Excavator,5,2024-03-12,Preventive,Hydraulics,107.1,1232.9,1,13777.92,Diversion Dam,15
+EQ-036,Excavator,5,2024-04-04,Preventive,Hydraulics,97.6,794.3,1,14165.98,Pump Station,23
+EQ-036,Excavator,5,2024-05-19,Preventive,Engine,98.8,1220.6,1,13162.12,Lateral B,45
+EQ-036,Excavator,5,2024-06-18,Corrective,Hydraulics,97.5,1239.1,2,13321.68,Pump Station,30
+EQ-036,Excavator,5,2024-07-25,Preventive,Hydraulics,108.0,1510.1,1,12369.55,Lateral A,37
+EQ-036,Excavator,5,2024-08-07,Preventive,Hydraulics,123.2,1442.9,1,10702.46,Lateral A,13
+EQ-036,Excavator,5,2024-09-19,Emergency,Hydraulics,49.7,664.0,9,88345.56,Main Canal,43
+EQ-036,Excavator,5,2024-11-03,Preventive,Hydraulics,105.8,1464.8,1,14085.34,Main Canal,45
+EQ-036,Excavator,5,2025-01-15,Preventive,Hydraulics,110.2,1050.2,1,15950.17,Lateral A,73
+EQ-036,Excavator,5,2025-02-10,Preventive,Engine,116.6,1236.0,1,18970.78,Lateral A,26
+EQ-036,Excavator,5,2025-03-25,Emergency,Transmission,140.2,1655.6,11,60230.38,Pump Station,43
+EQ-036,Excavator,5,2025-04-08,Preventive,Hydraulics,51.3,545.7,1,17125.82,Lateral A,14
+EQ-036,Excavator,5,2025-07-07,Preventive,Engine,119.5,1398.3,1,11180.74,Lateral A,90
+EQ-036,Excavator,5,2025-11-10,Preventive,Hydraulics,123.3,1666.0,1,12057.49,Pump Station,126
+EQ-036,Excavator,5,2025-12-19,Preventive,Electrical,103.0,1120.7,1,5828.49,Diversion Dam,39
+EQ-036,Excavator,5,2026-02-20,Emergency,Tires/Tracks,99.6,1003.1,15,97425.0,Lateral B,63
+EQ-036,Excavator,5,2026-04-27,Preventive,Cooling,134.9,1462.6,1,12476.76,Lateral B,66
+EQ-036,Excavator,5,2026-05-26,Preventive,Hydraulics,126.6,1417.0,1,12574.85,Lateral B,29
+EQ-036,Excavator,5,2026-07-06,Preventive,Hydraulics,122.1,1566.1,1,19631.9,Diversion Dam,41
+EQ-036,Excavator,5,2026-09-26,Emergency,Hydraulics,126.7,1646.2,15,107800.71,Pump Station,82
+EQ-036,Excavator,5,2026-10-08,Preventive,Hydraulics,142.6,1720.7,1,17964.47,Lateral B,12
+EQ-036,Excavator,5,2026-12-02,Preventive,Hydraulics,95.7,1012.9,1,9266.5,Lateral B,55
+EQ-037,Bulldozer,4,2022-04-26,Preventive,Hydraulics,85.6,918.6,1,12880.26,Pump Station,145
+EQ-037,Bulldozer,4,2022-05-09,Preventive,Tires/Tracks,94.2,820.3,1,22231.87,Pump Station,13
+EQ-037,Bulldozer,4,2022-06-26,Preventive,Engine,88.6,784.6,1,16547.99,Lateral A,48
+EQ-037,Bulldozer,4,2022-08-07,Preventive,Hydraulics,91.2,1226.7,1,19749.23,Pump Station,42
+EQ-037,Bulldozer,4,2022-10-05,Emergency,Transmission,70.8,693.2,10,60118.47,Diversion Dam,59
+EQ-037,Bulldozer,4,2023-02-19,Preventive,Tires/Tracks,105.1,1336.1,1,14027.76,Lateral A,137
+EQ-037,Bulldozer,4,2023-05-25,Corrective,Tires/Tracks,83.4,1075.5,4,30236.73,Lateral A,95
+EQ-037,Bulldozer,4,2023-06-17,Preventive,Hydraulics,117.5,1033.5,1,23364.75,Pump Station,23
+EQ-037,Bulldozer,4,2023-10-26,Emergency,Engine,124.9,1595.7,7,36754.08,Main Canal,131
+EQ-037,Bulldozer,4,2023-11-03,Preventive,Tires/Tracks,125.5,1326.7,1,22183.85,Lateral B,8
+EQ-037,Bulldozer,4,2023-12-13,Preventive,Transmission,89.8,1189.5,1,19672.33,Pump Station,40
+EQ-037,Bulldozer,4,2024-01-08,Corrective,Engine,90.2,1049.1,6,56414.84,Pump Station,26
+EQ-037,Bulldozer,4,2024-05-08,Emergency,Cooling,97.2,1154.0,6,67938.99,Lateral B,121
+EQ-037,Bulldozer,4,2024-08-13,Preventive,Transmission,117.8,954.4,1,15113.23,Lateral A,97
+EQ-037,Bulldozer,4,2024-10-12,Emergency,Cooling,98.4,1148.8,12,68436.42,Diversion Dam,60
+EQ-037,Bulldozer,4,2025-01-16,Preventive,Hydraulics,85.8,887.3,1,24746.4,Lateral A,96
+EQ-037,Bulldozer,4,2025-03-18,Emergency,Tires/Tracks,105.4,1157.0,13,81957.9,Diversion Dam,61
+EQ-037,Bulldozer,4,2025-05-11,Corrective,Engine,94.0,1014.6,2,23438.85,Pump Station,54
+EQ-037,Bulldozer,4,2025-07-19,Emergency,Hydraulics,122.4,1445.6,19,66135.71,Pump Station,69
+EQ-037,Bulldozer,4,2025-08-16,Preventive,Engine,136.2,1434.6,1,11861.62,Pump Station,28
+EQ-037,Bulldozer,4,2025-10-03,Preventive,Hydraulics,112.5,1319.9,1,27401.24,Pump Station,48
+EQ-037,Bulldozer,4,2025-11-27,Preventive,Engine,138.8,1256.5,1,14473.18,Pump Station,55
+EQ-037,Bulldozer,4,2026-02-26,Preventive,Hydraulics,104.6,1382.0,1,11951.44,Main Canal,91
+EQ-037,Bulldozer,4,2026-03-22,Emergency,Transmission,76.8,749.9,11,67706.94,Lateral B,24
+EQ-037,Bulldozer,4,2026-04-18,Preventive,Tires/Tracks,114.7,966.6,1,13175.06,Lateral A,27
+EQ-037,Bulldozer,4,2026-07-20,Emergency,Hydraulics,80.8,960.7,8,51106.61,Main Canal,93
+EQ-037,Bulldozer,4,2026-09-26,Preventive,Hydraulics,123.1,1227.9,1,20592.58,Main Canal,68
+EQ-037,Bulldozer,4,2026-10-26,Emergency,Tires/Tracks,126.9,1201.5,19,123565.47,Pump Station,30
+EQ-037,Bulldozer,4,2026-12-07,Emergency,Transmission,93.1,979.7,16,118593.23,Pump Station,42
+EQ-038,Water Pump,11,2022-04-07,Preventive,Electrical,65.6,643.0,1,5418.19,Lateral B,126
+EQ-038,Water Pump,11,2022-05-11,Emergency,Cooling,36.0,385.7,7,13341.71,Main Canal,34
+EQ-038,Water Pump,11,2022-06-18,Preventive,Transmission,40.8,408.9,1,9143.58,Lateral B,38
+EQ-038,Water Pump,11,2022-08-07,Preventive,Transmission,48.9,640.0,1,5223.37,Diversion Dam,50
+EQ-038,Water Pump,11,2022-09-21,Corrective,Electrical,18.8,258.8,2,8187.46,Diversion Dam,45
+EQ-038,Water Pump,11,2022-10-09,Emergency,Electrical,51.2,555.9,18,40368.56,Main Canal,18
+EQ-038,Water Pump,11,2022-11-06,Emergency,Cooling,34.6,400.9,17,44139.3,Diversion Dam,28
+EQ-038,Water Pump,11,2023-04-17,Emergency,Cooling,29.3,299.7,9,37506.19,Lateral B,162
+EQ-038,Water Pump,11,2023-05-17,Preventive,Electrical,12.1,153.7,1,5771.9,Diversion Dam,30
+EQ-038,Water Pump,11,2023-07-24,Corrective,Cooling,93.7,1015.8,3,11807.51,Diversion Dam,68
+EQ-038,Water Pump,11,2023-08-12,Preventive,Electrical,28.9,297.4,1,8828.16,Diversion Dam,19
+EQ-038,Water Pump,11,2023-10-15,Preventive,Electrical,62.8,874.0,1,4126.35,Diversion Dam,64
+EQ-038,Water Pump,11,2023-11-26,Preventive,Engine,10.0,136.7,1,5911.33,Lateral B,42
+EQ-038,Water Pump,11,2024-01-01,Preventive,Electrical,48.0,513.7,1,6263.16,Lateral B,36
+EQ-038,Water Pump,11,2024-02-12,Corrective,Engine,19.9,243.8,4,11182.32,Lateral A,42
+EQ-038,Water Pump,11,2024-03-09,Preventive,Cooling,10.0,90.8,1,4175.76,Pump Station,26
+EQ-038,Water Pump,11,2024-06-04,Preventive,Engine,39.4,544.7,1,5661.15,Diversion Dam,87
+EQ-038,Water Pump,11,2024-08-12,Corrective,Electrical,35.6,427.4,6,25671.58,Diversion Dam,69
+EQ-038,Water Pump,11,2024-09-20,Preventive,Engine,20.1,213.0,1,6240.73,Lateral B,39
+EQ-038,Water Pump,11,2025-01-18,Preventive,Cooling,52.7,505.0,1,5543.09,Lateral B,120
+EQ-038,Water Pump,11,2025-03-04,Preventive,Electrical,56.3,776.7,1,8602.96,Lateral B,45
+EQ-038,Water Pump,11,2025-04-01,Preventive,Cooling,34.0,347.4,1,7040.13,Diversion Dam,28
+EQ-038,Water Pump,11,2025-05-19,Preventive,Electrical,90.6,841.6,1,4105.97,Lateral B,48
+EQ-038,Water Pump,11,2025-06-18,Corrective,Transmission,31.1,289.8,6,14434.95,Lateral B,30
+EQ-038,Water Pump,11,2025-07-09,Corrective,Cooling,50.0,661.5,6,29470.83,Lateral A,21
+EQ-038,Water Pump,11,2025-08-17,Emergency,Transmission,70.4,841.2,17,37482.14,Lateral B,39
+EQ-038,Water Pump,11,2025-10-18,Preventive,Electrical,22.8,262.5,1,4039.9,Pump Station,62
+EQ-038,Water Pump,11,2025-12-26,Preventive,Cooling,31.3,331.6,1,4880.27,Main Canal,69
+EQ-038,Water Pump,11,2026-02-24,Preventive,Cooling,15.8,166.9,1,8228.43,Main Canal,60
+EQ-038,Water Pump,11,2026-03-03,Emergency,Cooling,37.5,381.6,16,43281.51,Lateral B,7
+EQ-038,Water Pump,11,2026-04-27,Preventive,Engine,47.5,469.6,1,4013.5,Pump Station,55
+EQ-038,Water Pump,11,2026-05-01,Preventive,Electrical,10.0,138.5,1,7202.33,Lateral A,4
+EQ-038,Water Pump,11,2026-10-02,Emergency,Engine,82.9,1002.9,10,21992.77,Pump Station,154
+EQ-038,Water Pump,11,2026-11-20,Preventive,Engine,78.7,984.6,1,10893.97,Main Canal,49
+EQ-038,Water Pump,11,2026-12-01,Preventive,Electrical,37.5,462.1,1,7309.55,Main Canal,11
+EQ-039,Backhoe,10,2022-01-22,Preventive,Electrical,23.4,297.7,1,5620.71,Main Canal,51
+EQ-039,Backhoe,10,2022-02-10,Preventive,Hydraulics,58.2,710.5,1,14807.39,Lateral B,19
+EQ-039,Backhoe,10,2022-05-23,Preventive,Hydraulics,19.3,213.0,1,9070.68,Main Canal,102
+EQ-039,Backhoe,10,2022-06-16,Emergency,Transmission,54.0,629.9,16,66937.92,Pump Station,24
+EQ-039,Backhoe,10,2022-07-07,Emergency,Engine,56.3,510.6,18,67697.03,Pump Station,21
+EQ-039,Backhoe,10,2022-08-12,Preventive,Engine,45.0,569.4,1,13232.17,Diversion Dam,36
+EQ-039,Backhoe,10,2022-09-10,Emergency,Hydraulics,28.0,352.8,11,48347.89,Diversion Dam,29
+EQ-039,Backhoe,10,2022-10-11,Preventive,Hydraulics,10.0,123.1,1,9557.84,Main Canal,31
+EQ-039,Backhoe,10,2023-01-09,Preventive,Transmission,69.8,874.9,1,14722.23,Pump Station,90
+EQ-039,Backhoe,10,2023-03-04,Preventive,Hydraulics,40.6,444.5,1,17820.46,Diversion Dam,54
+EQ-039,Backhoe,10,2023-04-25,Preventive,Hydraulics,19.5,161.7,1,11799.62,Lateral A,52
+EQ-039,Backhoe,10,2023-05-24,Corrective,Electrical,94.9,922.5,3,14559.8,Lateral B,29
+EQ-039,Backhoe,10,2023-06-10,Preventive,Hydraulics,22.0,217.9,1,11279.24,Main Canal,17
+EQ-039,Backhoe,10,2023-08-10,Emergency,Hydraulics,82.9,708.5,13,76234.9,Main Canal,61
+EQ-039,Backhoe,10,2023-10-19,Corrective,Cooling,92.1,863.4,2,11865.1,Diversion Dam,70
+EQ-039,Backhoe,10,2023-12-23,Preventive,Tires/Tracks,63.6,788.6,1,10320.23,Diversion Dam,65
+EQ-039,Backhoe,10,2024-02-13,Preventive,Transmission,51.8,686.5,1,9819.41,Pump Station,52
+EQ-039,Backhoe,10,2024-03-05,Preventive,Hydraulics,50.8,474.2,1,14384.33,Lateral B,21
+EQ-039,Backhoe,10,2024-04-01,Corrective,Hydraulics,63.1,830.1,2,13674.36,Lateral A,27
+EQ-039,Backhoe,10,2024-05-06,Emergency,Cooling,54.2,744.6,11,64636.01,Diversion Dam,35
+EQ-039,Backhoe,10,2024-06-27,Emergency,Hydraulics,82.6,768.3,7,34088.27,Lateral A,52
+EQ-039,Backhoe,10,2024-08-02,Preventive,Tires/Tracks,33.4,352.5,1,8453.34,Lateral B,36
+EQ-039,Backhoe,10,2024-10-16,Emergency,Hydraulics,34.7,469.3,6,30646.46,Lateral B,75
+EQ-039,Backhoe,10,2024-11-22,Corrective,Hydraulics,81.8,1107.7,2,14008.27,Diversion Dam,37
+EQ-039,Backhoe,10,2024-12-06,Preventive,Hydraulics,41.0,563.8,1,10168.54,Main Canal,14
+EQ-039,Backhoe,10,2025-01-23,Corrective,Hydraulics,50.4,461.6,2,14988.3,Lateral B,48
+EQ-039,Backhoe,10,2025-02-10,Corrective,Tires/Tracks,25.9,252.7,4,19773.79,Main Canal,18
+EQ-039,Backhoe,10,2025-03-12,Preventive,Tires/Tracks,10.0,123.0,1,16918.12,Diversion Dam,30
+EQ-039,Backhoe,10,2025-04-11,Preventive,Hydraulics,54.2,569.0,1,17075.32,Main Canal,30
+EQ-039,Backhoe,10,2025-06-09,Emergency,Tires/Tracks,10.0,136.8,8,30850.3,Main Canal,59
+EQ-039,Backhoe,10,2025-09-21,Preventive,Tires/Tracks,33.4,282.3,1,26804.91,Main Canal,104
+EQ-039,Backhoe,10,2025-12-07,Emergency,Tires/Tracks,50.4,559.1,8,30311.76,Main Canal,77
+EQ-039,Backhoe,10,2026-01-13,Preventive,Hydraulics,25.3,243.0,1,9622.83,Diversion Dam,37
+EQ-039,Backhoe,10,2026-02-12,Preventive,Tires/Tracks,36.6,476.3,1,8669.26,Lateral A,30
+EQ-039,Backhoe,10,2026-04-09,Corrective,Electrical,15.2,166.7,2,13731.57,Main Canal,56
+EQ-039,Backhoe,10,2026-05-24,Preventive,Hydraulics,33.4,431.3,1,7582.59,Pump Station,45
+EQ-039,Backhoe,10,2026-07-19,Emergency,Engine,63.0,828.0,9,47940.17,Main Canal,56
+EQ-039,Backhoe,10,2026-12-07,Corrective,Electrical,25.8,320.6,5,13821.42,Diversion Dam,141
+EQ-040,Grader,3,2022-01-19,Emergency,Transmission,170.9,2379.9,11,44034.14,Pump Station,48
+EQ-040,Grader,3,2022-02-13,Preventive,Tires/Tracks,168.4,1652.4,1,9747.55,Lateral B,25
+EQ-040,Grader,3,2022-03-14,Corrective,Tires/Tracks,168.6,1617.7,2,8750.04,Diversion Dam,29
+EQ-040,Grader,3,2022-04-14,Corrective,Transmission,204.8,2696.4,6,29281.02,Lateral B,31
+EQ-040,Grader,3,2022-05-14,Emergency,Tires/Tracks,206.6,2368.8,9,50948.81,Pump Station,30
+EQ-040,Grader,3,2022-06-06,Emergency,Transmission,133.4,1699.1,9,31757.32,Lateral A,23
+EQ-040,Grader,3,2022-09-10,Corrective,Tires/Tracks,212.1,2048.5,4,28859.68,Pump Station,96
+EQ-040,Grader,3,2022-11-01,Emergency,Transmission,171.6,2362.7,19,106462.68,Pump Station,52
+EQ-040,Grader,3,2023-03-04,Emergency,Transmission,181.6,1934.9,15,78660.4,Lateral B,123
+EQ-040,Grader,3,2023-07-06,Emergency,Engine,166.8,1889.7,15,64213.24,Lateral A,124
+EQ-040,Grader,3,2023-08-27,Corrective,Cooling,142.6,1326.1,5,20577.57,Diversion Dam,52
+EQ-040,Grader,3,2023-09-22,Corrective,Tires/Tracks,181.4,1749.4,3,14458.86,Diversion Dam,26
+EQ-040,Grader,3,2023-10-10,Emergency,Engine,194.1,2710.0,8,30628.74,Diversion Dam,18
+EQ-040,Grader,3,2023-11-22,Corrective,Engine,170.8,1901.9,2,8392.41,Main Canal,43
+EQ-040,Grader,3,2023-12-23,Emergency,Engine,153.4,1447.5,18,60549.62,Lateral A,31
+EQ-040,Grader,3,2024-02-18,Preventive,Engine,192.4,1908.5,1,5167.88,Lateral A,57
+EQ-040,Grader,3,2024-05-06,Preventive,Tires/Tracks,170.2,2292.3,1,6530.49,Lateral B,78
+EQ-040,Grader,3,2024-08-03,Preventive,Tires/Tracks,120.9,1213.5,1,14627.68,Main Canal,89
+EQ-040,Grader,3,2024-10-21,Preventive,Tires/Tracks,141.6,1689.8,1,12507.08,Lateral A,79
+EQ-040,Grader,3,2024-11-11,Preventive,Transmission,160.8,1918.7,1,10722.96,Lateral A,21
+EQ-040,Grader,3,2025-02-16,Corrective,Engine,173.1,1693.0,5,13783.61,Pump Station,97
+EQ-040,Grader,3,2025-04-23,Corrective,Cooling,184.8,2411.7,3,21597.28,Diversion Dam,66
+EQ-040,Grader,3,2025-05-11,Preventive,Tires/Tracks,215.5,2063.7,1,6215.56,Lateral A,18
+EQ-040,Grader,3,2025-06-15,Preventive,Tires/Tracks,193.4,2454.5,1,10320.01,Diversion Dam,35
+EQ-040,Grader,3,2025-07-26,Corrective,Engine,207.2,2468.1,4,24533.71,Lateral B,41
+EQ-040,Grader,3,2025-09-27,Preventive,Hydraulics,144.6,1657.8,1,5129.57,Diversion Dam,63
+EQ-040,Grader,3,2025-11-01,Corrective,Engine,151.1,1836.1,4,29543.77,Main Canal,35
+EQ-040,Grader,3,2026-01-14,Preventive,Tires/Tracks,176.4,2282.2,1,10277.32,Main Canal,74
+EQ-040,Grader,3,2026-03-06,Corrective,Hydraulics,153.0,2053.1,5,21555.33,Diversion Dam,51
+EQ-040,Grader,3,2026-04-05,Preventive,Engine,183.0,2087.1,1,6746.85,Diversion Dam,30
+EQ-040,Grader,3,2026-08-08,Corrective,Engine,200.9,2735.3,3,16849.78,Lateral B,125
+EQ-040,Grader,3,2026-09-12,Emergency,Transmission,174.4,1752.9,14,53876.18,Lateral A,35
+EQ-040,Grader,3,2026-11-16,Corrective,Cooling,175.0,1956.9,2,15763.42,Lateral A,65
+EQ-041,Excavator,13,2022-03-01,Preventive,Tires/Tracks,153.9,1833.2,1,13957.95,Main Canal,89
+EQ-041,Excavator,13,2022-04-02,Corrective,Hydraulics,203.1,2555.9,5,29382.86,Lateral A,32
+EQ-041,Excavator,13,2022-05-23,Preventive,Transmission,209.3,1923.1,1,14415.07,Pump Station,51
+EQ-041,Excavator,13,2022-08-24,Corrective,Transmission,209.0,1730.9,6,45856.67,Pump Station,93
+EQ-041,Excavator,13,2022-09-02,Preventive,Tires/Tracks,212.5,2298.9,1,11520.87,Pump Station,9
+EQ-041,Excavator,13,2022-10-26,Emergency,Transmission,165.8,1592.0,19,134335.95,Lateral A,54
+EQ-041,Excavator,13,2022-12-25,Emergency,Electrical,180.7,2025.6,14,78014.14,Diversion Dam,60
+EQ-041,Excavator,13,2023-01-15,Corrective,Engine,168.9,1606.0,4,29068.16,Main Canal,21
+EQ-041,Excavator,13,2023-02-20,Corrective,Hydraulics,134.8,1508.4,6,23163.3,Lateral A,36
+EQ-041,Excavator,13,2023-07-20,Preventive,Hydraulics,189.1,2204.0,1,9736.5,Main Canal,150
+EQ-041,Excavator,13,2023-09-17,Preventive,Engine,175.6,2028.3,1,9184.12,Main Canal,59
+EQ-041,Excavator,13,2024-01-24,Emergency,Engine,222.4,1983.9,8,68012.16,Pump Station,129
+EQ-041,Excavator,13,2024-04-19,Emergency,Cooling,137.0,1444.4,18,143745.8,Lateral A,86
+EQ-041,Excavator,13,2024-05-09,Preventive,Tires/Tracks,170.4,1983.2,1,12580.36,Pump Station,20
+EQ-041,Excavator,13,2024-09-10,Preventive,Cooling,193.9,2413.8,1,10931.12,Pump Station,124
+EQ-041,Excavator,13,2025-01-27,Preventive,Tires/Tracks,167.1,1934.8,1,11599.04,Pump Station,139
+EQ-041,Excavator,13,2025-02-13,Preventive,Cooling,181.0,2234.1,1,9445.32,Diversion Dam,17
+EQ-041,Excavator,13,2025-03-18,Emergency,Transmission,227.6,2410.2,10,53868.05,Main Canal,33
+EQ-041,Excavator,13,2025-04-14,Corrective,Cooling,196.4,2348.6,4,26863.3,Main Canal,27
+EQ-041,Excavator,13,2025-06-06,Corrective,Tires/Tracks,154.8,1473.7,5,23220.07,Main Canal,53
+EQ-041,Excavator,13,2025-07-26,Corrective,Tires/Tracks,161.9,2209.4,5,52503.57,Lateral A,50
+EQ-041,Excavator,13,2025-08-03,Emergency,Hydraulics,157.7,1751.0,19,111107.37,Lateral B,8
+EQ-041,Excavator,13,2025-09-17,Emergency,Engine,148.5,2023.8,13,57675.41,Lateral A,45
+EQ-041,Excavator,13,2025-12-14,Emergency,Engine,234.1,3024.2,11,52619.93,Diversion Dam,88
+EQ-041,Excavator,13,2026-02-17,Preventive,Hydraulics,165.9,2230.6,1,6479.53,Main Canal,65
+EQ-041,Excavator,13,2026-04-19,Preventive,Hydraulics,161.1,2254.9,1,20728.31,Main Canal,61
+EQ-041,Excavator,13,2026-07-27,Emergency,Tires/Tracks,215.3,2890.0,17,54427.51,Main Canal,99
+EQ-041,Excavator,13,2026-08-16,Emergency,Tires/Tracks,180.8,1792.0,11,67612.84,Pump Station,20
+EQ-041,Excavator,13,2026-10-08,Preventive,Tires/Tracks,146.1,1215.4,1,11021.74,Main Canal,53
+EQ-041,Excavator,13,2026-11-03,Corrective,Tires/Tracks,141.0,1246.8,5,33088.26,Lateral B,26
+EQ-041,Excavator,13,2026-12-06,Corrective,Electrical,161.6,1786.7,4,27848.04,Lateral A,33
+EQ-042,Water Pump,3,2022-01-02,Preventive,Electrical,68.8,949.2,1,6178.48,Lateral A,31
+EQ-042,Water Pump,3,2022-02-26,Corrective,Engine,88.4,1234.5,5,11766.43,Lateral A,55
+EQ-042,Water Pump,3,2022-03-08,Preventive,Cooling,109.3,1319.6,1,4047.55,Diversion Dam,10
+EQ-042,Water Pump,3,2022-07-03,Preventive,Electrical,126.6,1389.5,1,6170.65,Lateral A,117
+EQ-042,Water Pump,3,2022-08-17,Preventive,Engine,85.3,896.0,1,4858.36,Pump Station,45
+EQ-042,Water Pump,3,2023-01-08,Corrective,Cooling,118.4,1395.4,3,11826.82,Lateral B,144
+EQ-042,Water Pump,3,2023-02-04,Emergency,Electrical,69.7,954.5,14,33116.66,Lateral A,27
+EQ-042,Water Pump,3,2023-05-04,Preventive,Engine,82.3,1053.6,1,8025.1,Lateral B,89
+EQ-042,Water Pump,3,2023-07-20,Preventive,Electrical,110.2,1448.7,1,5955.47,Pump Station,77
+EQ-042,Water Pump,3,2023-08-26,Preventive,Engine,132.3,1087.6,1,5129.34,Pump Station,37
+EQ-042,Water Pump,3,2023-11-18,Preventive,Engine,160.4,1305.2,1,3655.94,Pump Station,84
+EQ-042,Water Pump,3,2024-01-22,Emergency,Cooling,138.8,1620.4,7,18835.34,Lateral B,65
+EQ-042,Water Pump,3,2024-02-21,Preventive,Electrical,101.2,1349.3,1,4342.26,Diversion Dam,30
+EQ-042,Water Pump,3,2024-03-15,Preventive,Electrical,137.6,1422.7,1,11252.88,Diversion Dam,23
+EQ-042,Water Pump,3,2024-04-14,Emergency,Engine,101.6,1045.7,12,17117.83,Pump Station,30
+EQ-042,Water Pump,3,2024-05-08,Corrective,Cooling,116.1,1452.1,2,6007.02,Lateral B,24
+EQ-042,Water Pump,3,2024-08-05,Corrective,Engine,105.8,881.9,5,12507.14,Lateral A,89
+EQ-042,Water Pump,3,2024-11-05,Corrective,Cooling,96.5,1071.2,2,9876.41,Diversion Dam,92
+EQ-042,Water Pump,3,2025-02-14,Preventive,Electrical,107.6,1458.2,1,5604.23,Diversion Dam,101
+EQ-042,Water Pump,3,2025-03-19,Preventive,Transmission,123.3,1553.1,1,3583.82,Pump Station,33
+EQ-042,Water Pump,3,2025-05-03,Preventive,Electrical,95.1,1062.1,1,4416.56,Lateral B,45
+EQ-042,Water Pump,3,2025-06-15,Preventive,Engine,110.5,1350.7,1,6361.3,Main Canal,43
+EQ-042,Water Pump,3,2025-07-22,Preventive,Electrical,106.4,1311.6,1,7376.13,Lateral B,37
+EQ-042,Water Pump,3,2025-08-05,Emergency,Cooling,100.0,967.1,6,11190.95,Main Canal,14
+EQ-042,Water Pump,3,2025-09-10,Preventive,Electrical,129.7,1069.4,1,5387.57,Pump Station,36
+EQ-042,Water Pump,3,2025-12-17,Preventive,Cooling,79.0,960.5,1,3621.95,Pump Station,98
+EQ-042,Water Pump,3,2026-02-25,Preventive,Engine,117.4,1041.1,1,3981.79,Diversion Dam,70
+EQ-042,Water Pump,3,2026-03-17,Preventive,Electrical,108.7,1413.2,1,6999.35,Pump Station,20
+EQ-042,Water Pump,3,2026-05-10,Preventive,Electrical,180.6,2022.3,1,7018.73,Pump Station,54
+EQ-042,Water Pump,3,2026-06-17,Corrective,Electrical,149.7,1360.1,6,16848.16,Main Canal,38
+EQ-042,Water Pump,3,2026-08-14,Corrective,Cooling,83.5,712.0,3,12917.1,Pump Station,58
+EQ-042,Water Pump,3,2026-09-04,Preventive,Electrical,112.7,970.3,1,6084.0,Pump Station,21
+EQ-042,Water Pump,3,2026-12-07,Preventive,Cooling,103.3,1112.9,1,5506.72,Lateral A,94
+EQ-043,Water Pump,13,2022-02-18,Emergency,Cooling,29.7,332.4,18,33257.64,Diversion Dam,78
+EQ-043,Water Pump,13,2022-03-22,Preventive,Transmission,79.2,744.9,1,5013.82,Diversion Dam,32
+EQ-043,Water Pump,13,2022-05-20,Emergency,Engine,38.2,484.0,9,13350.6,Main Canal,59
+EQ-043,Water Pump,13,2022-06-02,Preventive,Electrical,32.3,294.9,1,5751.37,Lateral A,13
+EQ-043,Water Pump,13,2022-10-10,Emergency,Electrical,44.8,459.0,12,41776.58,Main Canal,130
+EQ-043,Water Pump,13,2022-11-20,Preventive,Electrical,14.6,180.1,1,4441.99,Pump Station,41
+EQ-043,Water Pump,13,2022-12-27,Preventive,Cooling,51.2,701.2,1,6564.13,Pump Station,37
+EQ-043,Water Pump,13,2023-04-24,Emergency,Electrical,38.6,363.0,11,24506.49,Lateral A,118
+EQ-043,Water Pump,13,2023-05-25,Preventive,Electrical,38.7,335.9,1,4157.01,Lateral B,31
+EQ-043,Water Pump,13,2023-08-26,Preventive,Cooling,48.5,513.2,1,5390.3,Lateral B,93
+EQ-043,Water Pump,13,2023-09-04,Preventive,Cooling,37.9,366.5,1,3793.3,Pump Station,9
+EQ-043,Water Pump,13,2024-01-26,Preventive,Cooling,49.9,436.6,1,3400.69,Main Canal,144
+EQ-043,Water Pump,13,2024-02-18,Corrective,Transmission,50.5,626.4,6,20558.98,Main Canal,23
+EQ-043,Water Pump,13,2024-03-20,Preventive,Cooling,36.9,508.8,1,4121.46,Pump Station,31
+EQ-043,Water Pump,13,2024-04-13,Emergency,Electrical,54.6,495.4,16,33350.09,Diversion Dam,24
+EQ-043,Water Pump,13,2024-05-24,Emergency,Electrical,10.0,118.6,19,24278.7,Lateral A,41
+EQ-043,Water Pump,13,2024-07-11,Emergency,Engine,23.2,308.5,18,29430.24,Pump Station,48
+EQ-043,Water Pump,13,2024-09-17,Preventive,Engine,42.8,408.6,1,7713.8,Pump Station,68
+EQ-043,Water Pump,13,2024-11-14,Corrective,Transmission,40.5,458.2,5,12025.14,Main Canal,58
+EQ-043,Water Pump,13,2025-01-08,Preventive,Cooling,31.7,287.8,1,6577.44,Main Canal,55
+EQ-043,Water Pump,13,2025-03-02,Preventive,Electrical,38.3,458.5,1,4642.08,Lateral A,53
+EQ-043,Water Pump,13,2025-04-05,Preventive,Cooling,64.6,593.8,1,4749.95,Lateral B,34
+EQ-043,Water Pump,13,2025-05-19,Corrective,Electrical,57.3,599.6,3,7422.66,Pump Station,44
+EQ-043,Water Pump,13,2025-06-09,Corrective,Electrical,69.4,946.0,3,5534.15,Lateral A,21
+EQ-043,Water Pump,13,2025-07-15,Corrective,Electrical,29.3,395.0,2,7111.98,Diversion Dam,36
+EQ-043,Water Pump,13,2025-09-20,Corrective,Electrical,53.4,478.7,5,23676.53,Diversion Dam,67
+EQ-043,Water Pump,13,2025-10-03,Preventive,Engine,43.7,481.6,1,7351.24,Lateral A,13
+EQ-043,Water Pump,13,2026-03-24,Preventive,Electrical,86.4,1073.1,1,5839.28,Lateral B,172
+EQ-043,Water Pump,13,2026-06-01,Preventive,Electrical,44.4,537.4,1,8023.4,Diversion Dam,69
+EQ-043,Water Pump,13,2026-07-27,Emergency,Electrical,60.2,581.2,19,74187.82,Pump Station,56
+EQ-044,Dump Truck,1,2022-03-22,Preventive,Tires/Tracks,166.2,1767.8,1,10664.78,Lateral A,110
+EQ-044,Dump Truck,1,2022-04-16,Preventive,Transmission,180.0,1997.4,1,5885.52,Lateral B,25
+EQ-044,Dump Truck,1,2022-05-17,Preventive,Hydraulics,164.4,1736.9,1,9757.89,Main Canal,31
+EQ-044,Dump Truck,1,2022-06-18,Preventive,Transmission,115.3,1427.3,1,5709.77,Lateral A,32
+EQ-044,Dump Truck,1,2022-08-06,Preventive,Engine,152.8,1284.4,1,11025.91,Pump Station,49
+EQ-044,Dump Truck,1,2022-10-10,Preventive,Tires/Tracks,170.9,1553.5,1,7376.59,Main Canal,65
+EQ-044,Dump Truck,1,2022-11-01,Preventive,Hydraulics,220.9,1956.1,1,6663.75,Diversion Dam,22
+EQ-044,Dump Truck,1,2022-12-04,Corrective,Tires/Tracks,138.4,1585.3,4,25238.92,Main Canal,33
+EQ-044,Dump Truck,1,2023-02-19,Preventive,Transmission,173.6,2137.0,1,7952.82,Pump Station,77
+EQ-044,Dump Truck,1,2023-05-06,Emergency,Engine,132.9,1247.7,18,62669.03,Lateral A,76
+EQ-044,Dump Truck,1,2023-07-18,Preventive,Transmission,180.5,1763.6,1,12029.62,Pump Station,73
+EQ-044,Dump Truck,1,2023-08-19,Emergency,Electrical,197.4,2095.3,19,74227.36,Main Canal,32
+EQ-044,Dump Truck,1,2023-11-11,Preventive,Hydraulics,140.8,1416.5,1,5634.47,Diversion Dam,84
+EQ-044,Dump Truck,1,2024-02-05,Preventive,Electrical,154.2,1609.2,1,6348.86,Main Canal,86
+EQ-044,Dump Truck,1,2024-03-07,Preventive,Cooling,175.0,1645.2,1,9179.74,Main Canal,31
+EQ-044,Dump Truck,1,2024-04-15,Preventive,Transmission,159.4,1712.8,1,7303.85,Lateral B,39
+EQ-044,Dump Truck,1,2024-05-04,Preventive,Tires/Tracks,183.4,2232.5,1,8041.14,Main Canal,19
+EQ-044,Dump Truck,1,2024-06-08,Corrective,Transmission,148.9,1281.0,4,16269.07,Main Canal,35
+EQ-044,Dump Truck,1,2024-09-27,Preventive,Tires/Tracks,159.2,1898.0,1,8816.03,Pump Station,111
+EQ-044,Dump Truck,1,2024-10-06,Corrective,Electrical,175.4,1990.9,4,22837.13,Pump Station,9
+EQ-044,Dump Truck,1,2025-02-17,Emergency,Cooling,179.6,1753.0,10,22986.37,Diversion Dam,134
+EQ-044,Dump Truck,1,2025-05-24,Corrective,Tires/Tracks,193.9,2168.1,3,18271.6,Diversion Dam,96
+EQ-044,Dump Truck,1,2025-06-20,Preventive,Tires/Tracks,170.0,1523.0,1,12815.0,Pump Station,27
+EQ-044,Dump Truck,1,2025-08-13,Emergency,Engine,186.7,2540.2,10,35059.7,Main Canal,54
+EQ-044,Dump Truck,1,2025-09-21,Preventive,Cooling,102.4,929.5,1,5995.44,Lateral B,39
+EQ-044,Dump Truck,1,2025-10-14,Emergency,Tires/Tracks,158.9,1410.6,16,74782.97,Pump Station,23
+EQ-044,Dump Truck,1,2025-11-27,Emergency,Tires/Tracks,178.6,2034.9,9,41868.09,Main Canal,44
+EQ-044,Dump Truck,1,2026-01-06,Preventive,Tires/Tracks,140.0,1264.1,1,9031.74,Lateral A,40
+EQ-044,Dump Truck,1,2026-03-20,Corrective,Tires/Tracks,186.2,2216.7,2,14836.03,Lateral A,73
+EQ-044,Dump Truck,1,2026-04-14,Corrective,Cooling,210.5,2091.2,2,21559.93,Diversion Dam,25
+EQ-044,Dump Truck,1,2026-05-27,Preventive,Engine,197.1,2315.9,1,4418.75,Diversion Dam,43
+EQ-044,Dump Truck,1,2026-07-03,Corrective,Tires/Tracks,170.6,2341.0,4,20556.8,Lateral A,37
+EQ-044,Dump Truck,1,2026-08-04,Preventive,Engine,182.9,1776.8,1,8654.27,Lateral A,32
+EQ-044,Dump Truck,1,2026-09-25,Preventive,Tires/Tracks,167.3,1974.3,1,6817.45,Lateral B,52
+EQ-044,Dump Truck,1,2026-12-06,Emergency,Engine,133.7,1549.0,18,88646.07,Pump Station,72
+EQ-045,Excavator,12,2022-03-19,Emergency,Hydraulics,229.0,2309.8,10,55177.28,Lateral A,107
+EQ-045,Excavator,12,2022-05-06,Corrective,Hydraulics,194.7,1864.1,5,37822.07,Lateral B,48
+EQ-045,Excavator,12,2022-07-11,Corrective,Hydraulics,147.5,1539.9,2,17733.4,Diversion Dam,66
+EQ-045,Excavator,12,2022-10-25,Preventive,Tires/Tracks,180.1,1658.3,1,20980.0,Lateral B,106
+EQ-045,Excavator,12,2022-11-19,Corrective,Tires/Tracks,171.8,1446.4,3,26407.33,Diversion Dam,25
+EQ-045,Excavator,12,2023-01-05,Emergency,Tires/Tracks,161.6,1674.8,7,29957.04,Main Canal,47
+EQ-045,Excavator,12,2023-04-06,Corrective,Hydraulics,208.4,2670.9,5,44872.53,Lateral B,91
+EQ-045,Excavator,12,2023-05-24,Preventive,Hydraulics,150.9,1919.9,1,11156.07,Lateral B,48
+EQ-045,Excavator,12,2023-06-26,Preventive,Tires/Tracks,201.6,2160.6,1,15061.67,Lateral B,33
+EQ-045,Excavator,12,2023-09-23,Preventive,Hydraulics,159.0,2122.1,1,28013.24,Lateral B,89
+EQ-045,Excavator,12,2023-10-23,Emergency,Hydraulics,204.5,1936.1,15,59873.78,Main Canal,30
+EQ-045,Excavator,12,2023-11-11,Emergency,Engine,222.7,3026.3,19,87337.24,Main Canal,19
+EQ-045,Excavator,12,2024-01-18,Corrective,Tires/Tracks,203.1,2573.8,6,65678.17,Main Canal,68
+EQ-045,Excavator,12,2024-05-02,Emergency,Hydraulics,153.4,1250.5,6,22598.74,Lateral A,105
+EQ-045,Excavator,12,2024-07-02,Preventive,Cooling,152.7,1223.9,1,17379.72,Lateral B,61
+EQ-045,Excavator,12,2024-10-05,Emergency,Hydraulics,163.0,2151.6,16,96746.42,Lateral B,95
+EQ-045,Excavator,12,2024-11-20,Preventive,Hydraulics,226.3,2659.2,1,11715.01,Lateral B,46
+EQ-045,Excavator,12,2024-12-06,Emergency,Tires/Tracks,198.4,2408.8,16,54952.88,Diversion Dam,16
+EQ-045,Excavator,12,2025-01-10,Corrective,Hydraulics,180.0,1851.8,5,39161.96,Main Canal,35
+EQ-045,Excavator,12,2025-02-21,Preventive,Tires/Tracks,165.4,1661.3,1,21813.07,Lateral A,42
+EQ-045,Excavator,12,2025-04-21,Emergency,Engine,143.2,1612.7,19,77740.51,Main Canal,59
+EQ-045,Excavator,12,2025-06-25,Corrective,Cooling,186.0,1709.9,5,28819.96,Lateral A,65
+EQ-045,Excavator,12,2025-10-14,Emergency,Engine,195.6,1693.5,19,122728.33,Lateral B,111
+EQ-045,Excavator,12,2025-11-04,Preventive,Hydraulics,193.3,2014.6,1,14013.27,Main Canal,21
+EQ-045,Excavator,12,2025-12-13,Corrective,Tires/Tracks,188.3,1954.8,6,36991.02,Lateral A,39
+EQ-045,Excavator,12,2026-04-13,Emergency,Hydraulics,179.1,1597.2,6,48423.51,Main Canal,121
+EQ-045,Excavator,12,2026-05-03,Corrective,Hydraulics,157.0,1409.9,5,61681.4,Lateral B,20
+EQ-045,Excavator,12,2026-07-15,Corrective,Hydraulics,138.5,1492.9,2,20629.26,Lateral A,73
+EQ-045,Excavator,12,2026-09-19,Emergency,Engine,216.8,2714.0,14,58902.04,Main Canal,66
+EQ-045,Excavator,12,2026-10-07,Corrective,Hydraulics,160.1,2082.7,6,59655.1,Lateral A,18
+EQ-045,Excavator,12,2026-11-09,Emergency,Hydraulics,161.0,1694.1,13,83766.65,Lateral B,33
+EQ-045,Excavator,12,2026-12-07,Preventive,Hydraulics,168.1,1737.6,1,22451.14,Pump Station,28
+EQ-046,Bulldozer,12,2022-02-24,Preventive,Transmission,87.1,1039.6,1,13709.37,Lateral B,84
+EQ-046,Bulldozer,12,2022-03-23,Preventive,Engine,139.2,1495.1,1,6585.05,Lateral B,27
+EQ-046,Bulldozer,12,2022-08-19,Emergency,Engine,125.4,1749.9,11,52153.72,Main Canal,149
+EQ-046,Bulldozer,12,2022-09-20,Preventive,Tires/Tracks,124.8,1568.6,1,15069.5,Lateral A,32
+EQ-046,Bulldozer,12,2022-10-14,Preventive,Hydraulics,34.6,286.1,1,18824.28,Main Canal,24
+EQ-046,Bulldozer,12,2022-12-17,Corrective,Transmission,90.0,954.1,2,21207.26,Main Canal,64
+EQ-046,Bulldozer,12,2023-01-27,Preventive,Hydraulics,117.6,1610.3,1,21112.17,Diversion Dam,41
+EQ-046,Bulldozer,12,2023-02-23,Corrective,Cooling,107.4,1486.5,6,28658.86,Main Canal,27
+EQ-046,Bulldozer,12,2023-09-10,Emergency,Hydraulics,148.7,1647.8,19,108889.3,Lateral A,199
+EQ-046,Bulldozer,12,2024-04-01,Emergency,Transmission,94.8,765.6,13,109501.65,Lateral A,204
+EQ-046,Bulldozer,12,2024-06-01,Corrective,Engine,135.4,1101.3,3,21413.11,Pump Station,61
+EQ-046,Bulldozer,12,2024-12-27,Emergency,Hydraulics,112.1,1223.5,18,91837.76,Lateral B,209
+EQ-046,Bulldozer,12,2025-01-27,Preventive,Engine,164.3,1374.9,1,14446.65,Main Canal,31
+EQ-046,Bulldozer,12,2025-02-21,Preventive,Transmission,126.3,1570.5,1,9735.56,Pump Station,25
+EQ-046,Bulldozer,12,2025-08-08,Emergency,Engine,90.4,1249.5,14,116269.94,Main Canal,168
+EQ-046,Bulldozer,12,2025-09-23,Corrective,Transmission,102.6,1136.0,3,29921.24,Pump Station,46
+EQ-046,Bulldozer,12,2025-10-21,Preventive,Tires/Tracks,127.0,1675.2,1,15192.3,Lateral A,28
+EQ-046,Bulldozer,12,2025-11-10,Emergency,Hydraulics,133.0,1739.6,10,101080.79,Pump Station,20
+EQ-046,Bulldozer,12,2025-12-10,Preventive,Engine,102.7,1062.4,1,15066.38,Pump Station,30
+EQ-046,Bulldozer,12,2026-02-01,Corrective,Engine,144.3,1305.0,3,17274.81,Pump Station,53
+EQ-046,Bulldozer,12,2026-04-11,Emergency,Hydraulics,119.1,1166.6,7,36414.19,Pump Station,69
+EQ-046,Bulldozer,12,2026-06-25,Corrective,Cooling,104.5,1119.4,3,29603.74,Pump Station,75
+EQ-046,Bulldozer,12,2026-07-01,Emergency,Cooling,88.3,890.6,11,88164.25,Diversion Dam,6
+EQ-046,Bulldozer,12,2026-10-18,Emergency,Tires/Tracks,123.1,1278.9,15,124609.32,Main Canal,109
+EQ-046,Bulldozer,12,2026-12-06,Emergency,Engine,83.5,984.8,8,70451.25,Diversion Dam,49
+EQ-047,Dump Truck,12,2022-01-08,Preventive,Tires/Tracks,73.9,804.9,1,5748.25,Main Canal,37
+EQ-047,Dump Truck,12,2022-02-04,Emergency,Engine,134.5,1671.4,10,25436.39,Pump Station,27
+EQ-047,Dump Truck,12,2022-03-23,Preventive,Engine,105.4,1217.9,1,10693.72,Main Canal,47
+EQ-047,Dump Truck,12,2022-04-10,Preventive,Engine,112.1,996.6,1,7865.48,Lateral A,18
+EQ-047,Dump Truck,12,2022-05-17,Emergency,Cooling,103.5,1310.8,7,35742.87,Lateral B,37
+EQ-047,Dump Truck,12,2022-07-07,Emergency,Engine,84.8,1099.7,13,32870.59,Lateral B,51
+EQ-047,Dump Truck,12,2022-08-18,Emergency,Engine,143.2,1379.0,8,35923.13,Pump Station,42
+EQ-047,Dump Truck,12,2022-10-21,Corrective,Electrical,109.8,945.9,3,8734.03,Lateral A,64
+EQ-047,Dump Truck,12,2022-11-27,Preventive,Engine,71.3,613.4,1,8081.39,Lateral B,37
+EQ-047,Dump Truck,12,2023-01-04,Preventive,Engine,88.6,1013.0,1,8938.48,Main Canal,38
+EQ-047,Dump Truck,12,2023-02-05,Corrective,Engine,99.7,896.2,5,31723.75,Diversion Dam,32
+EQ-047,Dump Truck,12,2023-03-19,Preventive,Hydraulics,94.2,841.5,1,7920.85,Lateral A,42
+EQ-047,Dump Truck,12,2023-05-09,Emergency,Cooling,123.7,1521.0,11,61356.36,Lateral B,51
+EQ-047,Dump Truck,12,2023-06-18,Corrective,Tires/Tracks,91.7,812.9,2,12203.02,Pump Station,40
+EQ-047,Dump Truck,12,2023-07-27,Emergency,Tires/Tracks,132.7,1722.0,11,42694.39,Diversion Dam,39
+EQ-047,Dump Truck,12,2023-08-02,Corrective,Engine,142.6,1687.8,6,19861.79,Lateral A,6
+EQ-047,Dump Truck,12,2023-09-26,Preventive,Transmission,75.1,897.6,1,9110.72,Pump Station,55
+EQ-047,Dump Truck,12,2023-11-16,Corrective,Hydraulics,173.5,2030.8,5,8648.65,Diversion Dam,51
+EQ-047,Dump Truck,12,2023-12-27,Emergency,Engine,74.2,769.7,16,65712.45,Pump Station,41
+EQ-047,Dump Truck,12,2024-01-24,Preventive,Electrical,130.7,1109.8,1,8372.69,Pump Station,28
+EQ-047,Dump Truck,12,2024-03-27,Preventive,Cooling,61.1,714.4,1,6728.89,Pump Station,63
+EQ-047,Dump Truck,12,2024-05-03,Emergency,Cooling,129.3,1617.4,9,38747.26,Diversion Dam,37
+EQ-047,Dump Truck,12,2024-06-02,Preventive,Engine,114.4,1194.1,1,5693.04,Main Canal,30
+EQ-047,Dump Truck,12,2024-07-02,Preventive,Engine,115.5,1476.4,1,10277.27,Pump Station,30
+EQ-047,Dump Truck,12,2024-08-01,Corrective,Cooling,111.8,1302.5,2,19144.23,Main Canal,30
+EQ-047,Dump Truck,12,2024-09-26,Preventive,Tires/Tracks,125.8,1443.4,1,9421.58,Lateral B,56
+EQ-047,Dump Truck,12,2025-03-05,Preventive,Hydraulics,91.6,768.2,1,6295.7,Lateral B,160
+EQ-047,Dump Truck,12,2025-04-06,Preventive,Engine,103.8,1032.2,1,8850.14,Lateral A,32
+EQ-047,Dump Truck,12,2025-05-04,Preventive,Engine,112.4,1122.8,1,13075.61,Main Canal,28
+EQ-047,Dump Truck,12,2025-06-18,Emergency,Hydraulics,62.1,691.0,6,51496.16,Diversion Dam,45
+EQ-047,Dump Truck,12,2025-07-01,Corrective,Engine,92.0,1067.5,5,32017.11,Diversion Dam,13
+EQ-047,Dump Truck,12,2025-09-06,Preventive,Tires/Tracks,100.9,1124.9,1,4299.08,Lateral A,67
+EQ-047,Dump Truck,12,2025-10-06,Corrective,Engine,65.7,768.4,5,18878.33,Pump Station,30
+EQ-047,Dump Truck,12,2025-11-11,Preventive,Transmission,108.7,1486.3,1,4818.95,Diversion Dam,36
+EQ-047,Dump Truck,12,2026-01-18,Preventive,Electrical,111.7,1190.5,1,5666.78,Lateral B,68
+EQ-047,Dump Truck,12,2026-02-19,Corrective,Engine,144.0,1900.0,4,21037.12,Diversion Dam,32
+EQ-047,Dump Truck,12,2026-04-22,Corrective,Engine,120.2,1434.5,2,12713.34,Lateral B,62
+EQ-047,Dump Truck,12,2026-07-24,Preventive,Tires/Tracks,166.1,2201.6,1,9070.66,Lateral A,93
+EQ-047,Dump Truck,12,2026-08-07,Emergency,Transmission,138.9,1712.1,10,30044.48,Lateral B,14
+EQ-047,Dump Truck,12,2026-09-08,Preventive,Engine,146.8,1561.6,1,8310.43,Lateral A,32
+EQ-047,Dump Truck,12,2026-11-08,Preventive,Transmission,73.5,854.9,1,9368.63,Main Canal,61
+EQ-047,Dump Truck,12,2026-12-07,Preventive,Engine,90.9,895.0,1,10014.09,Lateral B,29
+EQ-048,Bulldozer,10,2022-03-20,Preventive,Cooling,74.6,972.1,1,16207.54,Lateral B,108
+EQ-048,Bulldozer,10,2022-04-01,Preventive,Tires/Tracks,10.0,120.7,1,18872.59,Lateral A,12
+EQ-048,Bulldozer,10,2022-05-18,Emergency,Engine,48.1,627.1,19,110138.56,Lateral A,47
+EQ-048,Bulldozer,10,2022-09-03,Emergency,Tires/Tracks,45.6,568.5,18,61264.66,Lateral B,108
+EQ-048,Bulldozer,10,2022-10-11,Preventive,Hydraulics,76.5,735.3,1,8034.49,Lateral A,38
+EQ-048,Bulldozer,10,2022-11-15,Preventive,Transmission,31.1,333.4,1,35913.92,Lateral A,35
+EQ-048,Bulldozer,10,2023-01-23,Emergency,Tires/Tracks,33.4,449.4,10,71889.09,Pump Station,69
+EQ-048,Bulldozer,10,2023-02-11,Preventive,Hydraulics,51.2,492.9,1,13675.93,Lateral B,19
+EQ-048,Bulldozer,10,2023-04-06,Preventive,Transmission,19.8,276.0,1,21379.51,Lateral A,54
+EQ-048,Bulldozer,10,2023-07-16,Preventive,Engine,42.1,434.6,1,16537.58,Lateral B,101
+EQ-048,Bulldozer,10,2023-08-22,Corrective,Transmission,31.1,259.2,3,27104.27,Pump Station,37
+EQ-048,Bulldozer,10,2023-10-15,Corrective,Engine,59.3,511.0,4,19104.91,Pump Station,54
+EQ-048,Bulldozer,10,2024-01-09,Preventive,Transmission,24.5,342.8,1,12905.69,Pump Station,86
+EQ-048,Bulldozer,10,2024-03-26,Preventive,Tires/Tracks,55.0,632.2,1,22724.57,Lateral B,77
+EQ-048,Bulldozer,10,2024-04-16,Preventive,Tires/Tracks,39.3,496.1,1,17335.77,Lateral A,21
+EQ-048,Bulldozer,10,2024-05-16,Emergency,Tires/Tracks,34.1,467.3,11,64241.05,Pump Station,30
+EQ-048,Bulldozer,10,2024-06-06,Preventive,Cooling,55.3,517.9,1,16170.3,Diversion Dam,21
+EQ-048,Bulldozer,10,2024-07-10,Preventive,Tires/Tracks,51.2,667.2,1,12392.1,Lateral A,34
+EQ-048,Bulldozer,10,2024-09-14,Preventive,Hydraulics,18.0,190.2,1,15502.6,Diversion Dam,66
+EQ-048,Bulldozer,10,2024-10-24,Preventive,Electrical,39.5,379.4,1,24710.69,Diversion Dam,40
+EQ-048,Bulldozer,10,2025-02-13,Preventive,Tires/Tracks,10.0,113.5,1,16276.25,Lateral A,112
+EQ-048,Bulldozer,10,2025-03-27,Corrective,Hydraulics,69.5,796.5,3,45611.15,Lateral B,42
+EQ-048,Bulldozer,10,2025-06-07,Preventive,Cooling,97.3,1300.8,1,16831.81,Diversion Dam,72
+EQ-048,Bulldozer,10,2025-07-17,Preventive,Hydraulics,10.0,102.0,1,17599.86,Lateral B,40
+EQ-048,Bulldozer,10,2025-10-06,Preventive,Transmission,42.5,526.9,1,28406.96,Lateral A,81
+EQ-048,Bulldozer,10,2025-12-10,Preventive,Tires/Tracks,19.9,195.9,1,12163.04,Lateral B,65
+EQ-048,Bulldozer,10,2026-02-03,Preventive,Tires/Tracks,70.6,985.3,1,17884.19,Diversion Dam,55
+EQ-048,Bulldozer,10,2026-04-04,Preventive,Tires/Tracks,59.5,496.1,1,17424.17,Diversion Dam,60
+EQ-048,Bulldozer,10,2026-05-10,Emergency,Hydraulics,18.4,188.8,11,75339.38,Main Canal,36
+EQ-048,Bulldozer,10,2026-06-08,Preventive,Tires/Tracks,75.3,914.2,1,12457.08,Pump Station,29
+EQ-048,Bulldozer,10,2026-07-01,Corrective,Hydraulics,60.8,697.6,4,29532.34,Lateral A,23
+EQ-048,Bulldozer,10,2026-08-07,Corrective,Hydraulics,53.5,455.4,2,21534.61,Pump Station,37
+EQ-048,Bulldozer,10,2026-09-08,Preventive,Hydraulics,10.0,95.6,1,19612.01,Main Canal,32
+EQ-048,Bulldozer,10,2026-11-27,Preventive,Tires/Tracks,63.5,800.6,1,22191.61,Diversion Dam,80
+EQ-048,Bulldozer,10,2026-12-05,Preventive,Hydraulics,91.9,957.8,1,8693.68,Lateral B,8
+EQ-049,Water Pump,8,2022-01-15,Preventive,Electrical,50.3,523.4,1,5109.15,Lateral A,44
+EQ-049,Water Pump,8,2022-02-09,Corrective,Cooling,53.8,709.4,5,15952.98,Lateral B,25
+EQ-049,Water Pump,8,2022-07-13,Emergency,Electrical,10.0,118.6,17,46436.15,Pump Station,154
+EQ-049,Water Pump,8,2022-11-08,Preventive,Electrical,36.8,305.4,1,4249.98,Lateral A,118
+EQ-049,Water Pump,8,2022-12-22,Preventive,Cooling,22.4,262.8,1,8749.15,Pump Station,44
+EQ-049,Water Pump,8,2023-03-18,Preventive,Cooling,20.0,191.5,1,9696.29,Lateral B,86
+EQ-049,Water Pump,8,2023-06-09,Preventive,Engine,36.8,479.9,1,2993.2,Lateral B,83
+EQ-049,Water Pump,8,2023-08-05,Corrective,Cooling,36.5,304.7,6,12282.71,Lateral B,57
+EQ-049,Water Pump,8,2024-02-07,Preventive,Cooling,59.4,515.4,1,5418.35,Lateral B,186
+EQ-049,Water Pump,8,2024-05-26,Preventive,Electrical,51.1,506.9,1,4526.64,Main Canal,109
+EQ-049,Water Pump,8,2024-09-10,Preventive,Electrical,79.4,642.2,1,3646.82,Diversion Dam,107
+EQ-049,Water Pump,8,2024-10-24,Preventive,Cooling,10.0,91.8,1,7532.86,Lateral A,44
+EQ-049,Water Pump,8,2024-11-15,Preventive,Engine,12.3,159.1,1,6134.35,Main Canal,22
+EQ-049,Water Pump,8,2024-12-19,Preventive,Engine,10.0,124.3,1,4822.74,Lateral B,34
+EQ-049,Water Pump,8,2025-01-27,Preventive,Engine,46.6,489.0,1,12183.53,Diversion Dam,39
+EQ-049,Water Pump,8,2025-03-08,Emergency,Electrical,64.1,837.0,11,28534.07,Pump Station,40
+EQ-049,Water Pump,8,2025-05-19,Preventive,Electrical,28.4,344.4,1,7036.71,Diversion Dam,72
+EQ-049,Water Pump,8,2025-06-27,Preventive,Cooling,82.8,740.3,1,5392.92,Main Canal,39
+EQ-049,Water Pump,8,2025-08-13,Preventive,Electrical,11.5,101.6,1,5856.63,Lateral B,47
+EQ-049,Water Pump,8,2025-09-22,Preventive,Electrical,55.4,752.9,1,5210.78,Pump Station,40
+EQ-049,Water Pump,8,2025-10-22,Corrective,Engine,64.1,824.0,3,10903.15,Lateral A,30
+EQ-049,Water Pump,8,2025-11-25,Preventive,Electrical,26.5,304.0,1,6254.78,Pump Station,34
+EQ-049,Water Pump,8,2026-02-27,Corrective,Cooling,41.0,385.0,4,12535.87,Main Canal,94
+EQ-049,Water Pump,8,2026-04-18,Emergency,Cooling,18.1,190.9,11,37703.46,Lateral B,50
+EQ-049,Water Pump,8,2026-06-16,Corrective,Engine,50.0,693.3,4,10984.77,Lateral A,59
+EQ-049,Water Pump,8,2026-08-03,Emergency,Cooling,50.4,694.7,7,15514.23,Diversion Dam,48
+EQ-049,Water Pump,8,2026-09-10,Emergency,Electrical,52.8,668.2,8,18968.16,Diversion Dam,38
+EQ-050,Water Pump,11,2022-03-23,Emergency,Electrical,238.0,3196.6,13,37321.87,Lateral B,111
+EQ-050,Water Pump,11,2022-04-26,Preventive,Engine,189.6,2124.7,1,5238.33,Main Canal,34
+EQ-050,Water Pump,11,2022-05-27,Preventive,Electrical,188.1,2337.3,1,5185.04,Lateral B,31
+EQ-050,Water Pump,11,2022-06-16,Emergency,Engine,178.0,2382.8,11,29569.22,Pump Station,20
+EQ-050,Water Pump,11,2022-10-23,Preventive,Engine,177.1,2236.5,1,8001.9,Lateral A,129
+EQ-050,Water Pump,11,2022-11-27,Preventive,Transmission,119.2,1359.2,1,6218.97,Lateral B,35
+EQ-050,Water Pump,11,2022-12-07,Corrective,Engine,140.7,1715.9,6,14426.42,Main Canal,10
+EQ-050,Water Pump,11,2023-01-20,Preventive,Cooling,199.9,2436.9,1,4942.05,Main Canal,44
+EQ-050,Water Pump,11,2023-02-26,Preventive,Engine,122.2,1224.6,1,3335.33,Main Canal,37
+EQ-050,Water Pump,11,2023-09-15,Emergency,Electrical,132.4,1350.0,14,27024.63,Lateral A,201
+EQ-050,Water Pump,11,2024-01-02,Emergency,Electrical,162.2,1615.7,15,22603.57,Lateral A,109
+EQ-050,Water Pump,11,2024-02-14,Corrective,Electrical,187.2,1551.3,2,9063.47,Pump Station,43
+EQ-050,Water Pump,11,2024-03-22,Preventive,Electrical,162.2,1461.6,1,4233.16,Lateral A,37
+EQ-050,Water Pump,11,2024-05-22,Preventive,Cooling,185.7,2200.0,1,5057.58,Diversion Dam,61
+EQ-050,Water Pump,11,2024-07-14,Emergency,Electrical,183.1,2146.9,13,27522.04,Diversion Dam,53
+EQ-050,Water Pump,11,2024-10-18,Preventive,Electrical,170.6,1930.6,1,5371.64,Diversion Dam,96
+EQ-050,Water Pump,11,2025-01-18,Emergency,Engine,149.8,2065.4,10,27493.24,Lateral A,92
+EQ-050,Water Pump,11,2025-05-18,Emergency,Electrical,147.9,1727.1,16,29078.88,Lateral B,120
+EQ-050,Water Pump,11,2025-06-17,Preventive,Cooling,157.9,2097.5,1,7524.19,Pump Station,30
+EQ-050,Water Pump,11,2025-07-27,Emergency,Engine,177.5,1476.6,10,18682.84,Main Canal,40
+EQ-050,Water Pump,11,2025-08-22,Preventive,Cooling,139.2,1366.1,1,5209.54,Main Canal,26
+EQ-050,Water Pump,11,2025-09-19,Preventive,Electrical,142.2,1260.4,1,5078.13,Pump Station,28
+EQ-050,Water Pump,11,2025-10-26,Corrective,Transmission,136.0,1270.7,6,8452.06,Lateral A,37
+EQ-050,Water Pump,11,2025-12-18,Preventive,Electrical,165.1,2101.8,1,4931.91,Lateral A,53
+EQ-050,Water Pump,11,2026-01-09,Preventive,Cooling,167.8,2121.5,1,8875.21,Lateral B,22
+EQ-050,Water Pump,11,2026-03-03,Emergency,Cooling,150.2,1984.5,14,54132.45,Lateral B,53
+EQ-050,Water Pump,11,2026-08-08,Preventive,Electrical,216.5,2107.2,1,5082.46,Main Canal,158
+EQ-050,Water Pump,11,2026-10-09,Corrective,Electrical,139.5,1938.2,3,8842.32,Main Canal,62
+EQ-051,Water Pump,5,2022-01-18,Preventive,Transmission,117.0,1524.0,1,6822.81,Lateral B,47
+EQ-051,Water Pump,5,2022-03-15,Preventive,Cooling,161.2,1986.5,1,6062.17,Lateral A,56
+EQ-051,Water Pump,5,2022-06-06,Preventive,Cooling,96.8,837.5,1,4279.25,Diversion Dam,83
+EQ-051,Water Pump,5,2022-07-23,Emergency,Electrical,65.7,624.7,18,64453.42,Diversion Dam,47
+EQ-051,Water Pump,5,2022-09-18,Emergency,Engine,105.1,912.4,15,50089.96,Lateral B,57
+EQ-051,Water Pump,5,2022-10-03,Preventive,Cooling,127.7,1463.3,1,7272.26,Lateral B,15
+EQ-051,Water Pump,5,2022-12-24,Preventive,Cooling,144.8,1665.8,1,3030.63,Lateral A,82
+EQ-051,Water Pump,5,2023-04-21,Preventive,Engine,97.8,1053.3,1,8865.38,Pump Station,118
+EQ-051,Water Pump,5,2023-05-19,Preventive,Engine,102.2,1021.6,1,4820.18,Main Canal,28
+EQ-051,Water Pump,5,2023-06-12,Corrective,Cooling,135.2,1616.2,4,9335.1,Pump Station,24
+EQ-051,Water Pump,5,2023-07-17,Emergency,Cooling,74.7,921.4,16,25598.53,Lateral A,35
+EQ-051,Water Pump,5,2023-09-21,Emergency,Electrical,121.5,1131.1,16,78888.32,Diversion Dam,66
+EQ-051,Water Pump,5,2023-10-22,Corrective,Electrical,91.5,1164.0,5,19187.76,Pump Station,31
+EQ-051,Water Pump,5,2023-12-23,Preventive,Electrical,95.1,1307.3,1,4067.68,Diversion Dam,62
+EQ-051,Water Pump,5,2024-02-04,Preventive,Cooling,146.7,1954.4,1,5309.35,Diversion Dam,43
+EQ-051,Water Pump,5,2024-03-02,Preventive,Transmission,110.9,1421.7,1,8027.98,Lateral B,27
+EQ-051,Water Pump,5,2024-04-26,Corrective,Cooling,84.9,831.3,4,10783.99,Lateral A,55
+EQ-051,Water Pump,5,2024-06-07,Preventive,Electrical,108.9,944.8,1,4481.57,Pump Station,42
+EQ-051,Water Pump,5,2024-07-13,Preventive,Cooling,106.8,1395.0,1,5514.99,Lateral B,36
+EQ-051,Water Pump,5,2024-08-18,Emergency,Electrical,68.6,827.7,8,29324.62,Diversion Dam,36
+EQ-051,Water Pump,5,2024-09-06,Preventive,Engine,157.4,1265.4,1,4613.16,Lateral B,19
+EQ-051,Water Pump,5,2024-11-17,Emergency,Cooling,107.6,1197.3,11,20375.31,Lateral B,72
+EQ-051,Water Pump,5,2024-12-23,Corrective,Electrical,83.5,1092.9,2,8001.23,Diversion Dam,36
+EQ-051,Water Pump,5,2025-01-11,Preventive,Cooling,104.8,1400.6,1,6567.05,Lateral B,19
+EQ-051,Water Pump,5,2025-02-01,Preventive,Engine,143.6,1437.9,1,7182.71,Main Canal,21
+EQ-051,Water Pump,5,2025-04-03,Corrective,Engine,149.1,1858.2,2,4080.05,Lateral A,61
+EQ-051,Water Pump,5,2025-06-12,Preventive,Transmission,70.8,667.2,1,6068.69,Lateral A,70
+EQ-051,Water Pump,5,2025-08-27,Emergency,Engine,100.3,982.3,14,25143.86,Lateral B,76
+EQ-051,Water Pump,5,2026-01-02,Corrective,Cooling,106.1,1335.2,5,13966.84,Main Canal,128
+EQ-051,Water Pump,5,2026-02-04,Preventive,Cooling,121.4,1304.0,1,9007.78,Lateral B,33
+EQ-051,Water Pump,5,2026-04-18,Corrective,Engine,131.2,1081.2,2,5685.96,Diversion Dam,73
+EQ-051,Water Pump,5,2026-07-07,Corrective,Cooling,74.7,786.4,2,13642.87,Pump Station,80
+EQ-051,Water Pump,5,2026-09-14,Corrective,Transmission,165.5,1571.2,4,10577.18,Main Canal,69
+EQ-051,Water Pump,5,2026-11-23,Corrective,Engine,100.9,1092.0,4,13820.53,Lateral A,70
+EQ-052,Backhoe,12,2022-01-18,Emergency,Engine,54.6,445.3,15,67866.84,Diversion Dam,47
+EQ-052,Backhoe,12,2022-02-24,Emergency,Electrical,35.0,317.3,6,31966.15,Lateral B,37
+EQ-052,Backhoe,12,2022-04-07,Preventive,Tires/Tracks,88.9,954.6,1,6823.73,Lateral B,42
+EQ-052,Backhoe,12,2022-05-26,Emergency,Electrical,10.0,94.1,16,79702.58,Lateral A,49
+EQ-052,Backhoe,12,2022-06-24,Preventive,Tires/Tracks,27.4,351.0,1,8759.15,Pump Station,29
+EQ-052,Backhoe,12,2022-10-23,Preventive,Transmission,10.0,116.3,1,9670.44,Lateral A,121
+EQ-052,Backhoe,12,2022-11-13,Preventive,Tires/Tracks,61.9,622.6,1,19468.72,Diversion Dam,21
+EQ-052,Backhoe,12,2022-12-01,Emergency,Hydraulics,55.9,740.0,13,59373.05,Main Canal,18
+EQ-052,Backhoe,12,2023-02-26,Corrective,Hydraulics,60.5,663.3,3,12178.04,Main Canal,87
+EQ-052,Backhoe,12,2023-03-25,Corrective,Hydraulics,37.6,484.4,3,20529.67,Lateral B,27
+EQ-052,Backhoe,12,2023-05-26,Preventive,Hydraulics,41.0,550.1,1,15602.48,Main Canal,62
+EQ-052,Backhoe,12,2023-10-19,Preventive,Hydraulics,52.2,484.7,1,7626.13,Diversion Dam,146
+EQ-052,Backhoe,12,2023-12-20,Corrective,Hydraulics,53.6,461.1,6,20785.14,Diversion Dam,62
+EQ-052,Backhoe,12,2024-01-03,Emergency,Tires/Tracks,50.1,656.0,15,87368.55,Lateral A,14
+EQ-052,Backhoe,12,2024-03-15,Preventive,Tires/Tracks,91.1,790.6,1,10448.86,Diversion Dam,72
+EQ-052,Backhoe,12,2024-04-14,Emergency,Transmission,57.7,743.4,15,38442.46,Lateral B,30
+EQ-052,Backhoe,12,2024-05-27,Preventive,Transmission,35.9,421.4,1,13257.13,Main Canal,43
+EQ-052,Backhoe,12,2024-09-22,Corrective,Hydraulics,69.7,619.2,3,22786.5,Pump Station,118
+EQ-052,Backhoe,12,2024-11-05,Preventive,Tires/Tracks,78.9,1084.7,1,11508.77,Lateral A,44
+EQ-052,Backhoe,12,2025-03-06,Preventive,Hydraulics,38.3,412.4,1,11604.33,Main Canal,121
+EQ-052,Backhoe,12,2025-04-24,Emergency,Cooling,101.0,828.6,17,73373.48,Lateral A,49
+EQ-052,Backhoe,12,2025-05-02,Preventive,Hydraulics,21.1,187.4,1,14556.11,Lateral B,8
+EQ-052,Backhoe,12,2025-07-16,Emergency,Hydraulics,61.8,515.9,17,58777.43,Main Canal,75
+EQ-052,Backhoe,12,2025-09-17,Emergency,Tires/Tracks,30.1,341.8,15,54704.03,Lateral A,63
+EQ-052,Backhoe,12,2025-11-07,Emergency,Cooling,28.7,392.5,8,28705.55,Diversion Dam,51
+EQ-052,Backhoe,12,2025-12-08,Corrective,Tires/Tracks,24.9,252.1,6,32965.89,Lateral B,31
+EQ-052,Backhoe,12,2026-02-22,Preventive,Hydraulics,10.0,86.5,1,11652.96,Main Canal,76
+EQ-052,Backhoe,12,2026-04-21,Preventive,Electrical,42.4,350.2,1,11105.69,Main Canal,58
+EQ-052,Backhoe,12,2026-06-09,Preventive,Cooling,61.2,504.2,1,14447.37,Pump Station,49
+EQ-052,Backhoe,12,2026-08-26,Corrective,Hydraulics,80.6,1007.7,2,11878.91,Lateral A,78
+EQ-052,Backhoe,12,2026-10-13,Emergency,Transmission,106.0,986.2,19,63910.83,Lateral A,48
+EQ-053,Dump Truck,9,2022-02-19,Emergency,Tires/Tracks,110.5,1183.7,17,57521.16,Pump Station,79
+EQ-053,Dump Truck,9,2022-03-09,Preventive,Tires/Tracks,109.9,1209.9,1,10376.22,Main Canal,18
+EQ-053,Dump Truck,9,2022-04-09,Preventive,Tires/Tracks,135.1,1797.5,1,7939.57,Main Canal,31
+EQ-053,Dump Truck,9,2022-05-13,Preventive,Tires/Tracks,96.0,932.1,1,7008.63,Pump Station,34
+EQ-053,Dump Truck,9,2022-08-10,Preventive,Engine,118.3,1031.7,1,10455.41,Diversion Dam,89
+EQ-053,Dump Truck,9,2022-10-25,Emergency,Tires/Tracks,162.8,1495.5,8,40226.56,Main Canal,76
+EQ-053,Dump Truck,9,2022-11-08,Preventive,Engine,119.3,1215.4,1,7834.86,Lateral A,14
+EQ-053,Dump Truck,9,2022-12-27,Corrective,Engine,83.8,982.1,2,8071.31,Pump Station,49
+EQ-053,Dump Truck,9,2023-02-05,Preventive,Engine,153.7,1981.4,1,8963.57,Diversion Dam,40
+EQ-053,Dump Truck,9,2023-03-20,Emergency,Transmission,118.3,1011.5,19,42097.42,Pump Station,43
+EQ-053,Dump Truck,9,2023-05-02,Emergency,Engine,139.6,1220.1,17,51305.76,Main Canal,43
+EQ-053,Dump Truck,9,2023-06-16,Emergency,Transmission,154.6,1828.5,14,37854.73,Pump Station,45
+EQ-053,Dump Truck,9,2023-07-09,Corrective,Transmission,87.8,1088.8,4,14292.9,Pump Station,23
+EQ-053,Dump Truck,9,2023-08-22,Preventive,Hydraulics,79.7,1080.6,1,7021.98,Pump Station,44
+EQ-053,Dump Truck,9,2023-09-27,Preventive,Tires/Tracks,96.4,773.3,1,5944.82,Lateral A,36
+EQ-053,Dump Truck,9,2023-11-26,Emergency,Tires/Tracks,153.3,2127.3,6,15104.12,Diversion Dam,60
+EQ-053,Dump Truck,9,2023-12-19,Preventive,Transmission,104.3,1010.2,1,5588.76,Lateral B,23
+EQ-053,Dump Truck,9,2024-01-20,Preventive,Transmission,118.5,1167.3,1,8541.45,Main Canal,32
+EQ-053,Dump Truck,9,2024-03-25,Preventive,Tires/Tracks,156.0,2004.6,1,8205.36,Diversion Dam,65
+EQ-053,Dump Truck,9,2024-05-15,Emergency,Hydraulics,109.8,1096.3,17,74516.84,Diversion Dam,51
+EQ-053,Dump Truck,9,2024-07-07,Corrective,Electrical,156.3,1349.7,3,16607.21,Lateral A,53
+EQ-053,Dump Truck,9,2024-09-10,Emergency,Engine,151.4,1714.4,15,68292.99,Lateral B,65
+EQ-053,Dump Truck,9,2024-10-09,Corrective,Engine,75.9,783.1,6,28504.32,Diversion Dam,29
+EQ-053,Dump Truck,9,2024-11-17,Preventive,Engine,100.2,889.5,1,4614.59,Lateral A,39
+EQ-053,Dump Truck,9,2025-04-08,Preventive,Engine,131.5,1209.5,1,9467.03,Lateral A,142
+EQ-053,Dump Truck,9,2025-05-07,Corrective,Tires/Tracks,114.0,1451.8,2,12397.88,Diversion Dam,29
+EQ-053,Dump Truck,9,2025-10-03,Corrective,Tires/Tracks,87.2,1190.4,3,18214.68,Diversion Dam,149
+EQ-053,Dump Truck,9,2025-12-12,Corrective,Cooling,153.5,1535.4,6,24431.39,Lateral B,70
+EQ-053,Dump Truck,9,2026-03-19,Preventive,Transmission,71.5,861.5,1,10915.51,Lateral A,97
+EQ-053,Dump Truck,9,2026-06-06,Preventive,Engine,90.9,848.8,1,6804.95,Main Canal,79
+EQ-053,Dump Truck,9,2026-07-18,Preventive,Hydraulics,108.2,937.4,1,9920.3,Lateral B,42
+EQ-053,Dump Truck,9,2026-08-09,Preventive,Engine,89.5,779.8,1,10366.51,Main Canal,22
+EQ-053,Dump Truck,9,2026-10-07,Emergency,Transmission,71.4,859.4,9,43723.74,Diversion Dam,59
+EQ-053,Dump Truck,9,2026-12-07,Preventive,Transmission,126.2,1143.4,1,6446.39,Diversion Dam,61
+EQ-054,Dump Truck,7,2022-04-15,Preventive,Transmission,82.0,788.6,1,6978.96,Diversion Dam,134
+EQ-054,Dump Truck,7,2022-07-16,Preventive,Engine,131.2,1579.4,1,8141.51,Lateral B,92
+EQ-054,Dump Truck,7,2022-08-02,Corrective,Cooling,113.5,1552.9,5,15862.98,Diversion Dam,17
+EQ-054,Dump Truck,7,2022-10-16,Preventive,Transmission,118.6,1110.8,1,8458.58,Diversion Dam,75
+EQ-054,Dump Truck,7,2022-11-23,Preventive,Tires/Tracks,66.5,810.5,1,6316.11,Lateral A,38
+EQ-054,Dump Truck,7,2022-12-12,Preventive,Electrical,107.5,895.6,1,5960.69,Lateral B,19
+EQ-054,Dump Truck,7,2023-02-10,Preventive,Tires/Tracks,53.6,597.7,1,12642.02,Lateral B,60
+EQ-054,Dump Truck,7,2023-03-10,Preventive,Tires/Tracks,110.4,1087.3,1,8587.26,Lateral A,28
+EQ-054,Dump Truck,7,2023-05-02,Emergency,Tires/Tracks,144.3,1847.5,8,24671.1,Lateral A,53
+EQ-054,Dump Truck,7,2023-07-15,Preventive,Engine,111.7,1216.9,1,7054.43,Lateral B,74
+EQ-054,Dump Truck,7,2023-09-22,Preventive,Engine,154.4,1868.3,1,5480.58,Pump Station,69
+EQ-054,Dump Truck,7,2023-10-16,Corrective,Engine,116.5,1036.0,4,13496.51,Lateral B,24
+EQ-054,Dump Truck,7,2023-11-05,Preventive,Cooling,117.8,1090.0,1,11874.27,Pump Station,20
+EQ-054,Dump Truck,7,2023-12-09,Corrective,Engine,125.6,1343.7,6,30582.0,Pump Station,34
+EQ-054,Dump Truck,7,2024-03-16,Emergency,Tires/Tracks,116.2,1431.8,11,40918.5,Diversion Dam,98
+EQ-054,Dump Truck,7,2024-04-01,Emergency,Hydraulics,105.7,1382.7,12,41701.94,Lateral B,16
+EQ-054,Dump Truck,7,2024-05-22,Preventive,Tires/Tracks,120.5,1581.5,1,8175.15,Main Canal,51
+EQ-054,Dump Truck,7,2024-06-26,Corrective,Tires/Tracks,138.9,1918.2,2,10521.42,Pump Station,35
+EQ-054,Dump Truck,7,2024-10-12,Preventive,Hydraulics,139.8,1170.9,1,7929.79,Lateral A,108
+EQ-054,Dump Truck,7,2024-12-07,Preventive,Tires/Tracks,122.6,1459.3,1,11940.1,Main Canal,56
+EQ-054,Dump Truck,7,2025-01-15,Emergency,Cooling,123.7,1179.4,14,33357.03,Lateral A,39
+EQ-054,Dump Truck,7,2025-03-24,Preventive,Tires/Tracks,92.1,746.0,1,9113.49,Diversion Dam,68
+EQ-054,Dump Truck,7,2025-05-11,Corrective,Tires/Tracks,124.0,1440.6,6,35159.5,Diversion Dam,48
+EQ-054,Dump Truck,7,2025-07-07,Corrective,Tires/Tracks,140.6,1379.3,2,20272.2,Lateral B,57
+EQ-054,Dump Truck,7,2025-08-03,Preventive,Engine,48.8,610.7,1,5473.38,Diversion Dam,27
+EQ-054,Dump Truck,7,2025-10-21,Preventive,Transmission,116.8,1053.6,1,8041.21,Diversion Dam,79
+EQ-054,Dump Truck,7,2026-02-25,Corrective,Transmission,56.8,661.7,6,22477.43,Lateral B,127
+EQ-054,Dump Truck,7,2026-03-18,Preventive,Transmission,93.3,1186.4,1,6455.81,Lateral B,21
+EQ-054,Dump Truck,7,2026-04-04,Corrective,Engine,128.7,1239.5,4,20765.01,Lateral A,17
+EQ-054,Dump Truck,7,2026-05-08,Preventive,Engine,112.9,1482.1,1,8258.35,Lateral A,34
+EQ-054,Dump Truck,7,2026-06-04,Emergency,Engine,144.4,1888.4,18,80640.88,Pump Station,27
+EQ-054,Dump Truck,7,2026-07-07,Corrective,Tires/Tracks,96.5,896.7,6,12885.52,Main Canal,33
+EQ-054,Dump Truck,7,2026-08-20,Preventive,Tires/Tracks,74.5,1016.1,1,8904.3,Pump Station,44
+EQ-054,Dump Truck,7,2026-09-25,Emergency,Engine,130.0,1600.2,7,31035.75,Pump Station,36
+EQ-054,Dump Truck,7,2026-11-15,Preventive,Engine,159.3,1464.2,1,7063.27,Diversion Dam,51
+EQ-055,Dump Truck,8,2022-02-24,Preventive,Transmission,29.6,366.4,1,7682.8,Lateral B,84
+EQ-055,Dump Truck,8,2022-04-13,Corrective,Transmission,65.5,806.7,4,17107.92,Pump Station,48
+EQ-055,Dump Truck,8,2022-05-16,Preventive,Engine,81.0,711.5,1,13933.25,Pump Station,33
+EQ-055,Dump Truck,8,2022-09-21,Emergency,Hydraulics,55.4,506.8,14,70050.75,Diversion Dam,128
+EQ-055,Dump Truck,8,2022-12-26,Corrective,Cooling,12.7,108.8,3,15377.05,Diversion Dam,96
+EQ-055,Dump Truck,8,2023-03-08,Preventive,Engine,53.6,444.8,1,15112.78,Pump Station,72
+EQ-055,Dump Truck,8,2023-04-03,Preventive,Tires/Tracks,77.8,927.7,1,7154.51,Main Canal,26
+EQ-055,Dump Truck,8,2023-09-27,Preventive,Tires/Tracks,35.9,306.3,1,9549.75,Pump Station,177
+EQ-055,Dump Truck,8,2023-11-27,Corrective,Tires/Tracks,41.8,379.2,3,16787.84,Pump Station,61
+EQ-055,Dump Truck,8,2023-12-03,Corrective,Tires/Tracks,10.0,129.3,2,9416.77,Lateral A,6
+EQ-055,Dump Truck,8,2024-01-24,Corrective,Cooling,30.5,293.2,4,18188.7,Lateral B,52
+EQ-055,Dump Truck,8,2024-04-09,Emergency,Engine,10.0,85.2,8,22181.15,Diversion Dam,76
+EQ-055,Dump Truck,8,2024-10-12,Corrective,Cooling,41.2,329.8,2,9443.09,Main Canal,186
+EQ-055,Dump Truck,8,2025-02-20,Emergency,Engine,50.8,410.0,16,35606.75,Pump Station,131
+EQ-055,Dump Truck,8,2025-03-14,Preventive,Tires/Tracks,45.8,483.5,1,6001.98,Main Canal,22
+EQ-055,Dump Truck,8,2025-07-12,Preventive,Cooling,43.4,556.0,1,13798.9,Pump Station,120
+EQ-055,Dump Truck,8,2025-09-07,Corrective,Tires/Tracks,26.4,295.7,2,15904.72,Pump Station,57
+EQ-055,Dump Truck,8,2025-11-01,Preventive,Engine,15.1,128.5,1,9586.5,Main Canal,55
+EQ-055,Dump Truck,8,2025-12-24,Preventive,Transmission,63.8,880.5,1,6526.14,Main Canal,53
+EQ-055,Dump Truck,8,2026-01-11,Preventive,Hydraulics,32.3,328.9,1,7375.76,Diversion Dam,18
+EQ-055,Dump Truck,8,2026-02-26,Preventive,Engine,95.5,1173.1,1,9685.14,Pump Station,46
+EQ-055,Dump Truck,8,2026-03-12,Corrective,Engine,19.7,239.4,4,17680.71,Lateral B,14
+EQ-055,Dump Truck,8,2026-06-25,Preventive,Cooling,91.1,1274.4,1,7313.17,Diversion Dam,105
+EQ-055,Dump Truck,8,2026-08-04,Emergency,Engine,26.9,252.5,16,100259.28,Lateral A,40
+EQ-055,Dump Truck,8,2026-09-20,Preventive,Engine,16.7,213.9,1,7483.92,Lateral B,47
+EQ-055,Dump Truck,8,2026-11-07,Preventive,Transmission,51.5,631.9,1,10105.34,Pump Station,48
+EQ-055,Dump Truck,8,2026-12-07,Preventive,Transmission,58.3,533.4,1,8309.08,Pump Station,30
+EQ-056,Excavator,9,2022-02-19,Emergency,Hydraulics,194.6,1604.4,9,42596.2,Diversion Dam,79
+EQ-056,Excavator,9,2022-03-06,Preventive,Engine,224.5,1933.0,1,20387.36,Lateral B,15
+EQ-056,Excavator,9,2022-04-25,Preventive,Tires/Tracks,182.6,1803.4,1,11320.67,Diversion Dam,50
+EQ-056,Excavator,9,2022-05-04,Corrective,Hydraulics,187.0,2560.8,5,40786.78,Diversion Dam,9
+EQ-056,Excavator,9,2022-06-01,Corrective,Tires/Tracks,186.9,1840.2,3,19598.59,Diversion Dam,28
+EQ-056,Excavator,9,2022-07-13,Emergency,Electrical,177.3,2313.0,7,48333.13,Pump Station,42
+EQ-056,Excavator,9,2022-08-26,Emergency,Hydraulics,153.0,2077.9,17,57272.08,Lateral B,44
+EQ-056,Excavator,9,2022-10-19,Emergency,Tires/Tracks,180.7,1771.4,8,47525.84,Pump Station,54
+EQ-056,Excavator,9,2022-11-20,Preventive,Hydraulics,162.7,1995.7,1,15818.67,Lateral A,32
+EQ-056,Excavator,9,2023-01-08,Preventive,Hydraulics,189.6,2334.7,1,9006.27,Lateral A,49
+EQ-056,Excavator,9,2023-02-27,Emergency,Hydraulics,154.0,1580.9,14,114819.03,Main Canal,50
+EQ-056,Excavator,9,2023-03-17,Corrective,Electrical,153.5,1394.6,4,17639.74,Diversion Dam,18
+EQ-056,Excavator,9,2023-04-12,Emergency,Transmission,167.4,1599.2,12,53455.72,Main Canal,26
+EQ-056,Excavator,9,2023-07-16,Preventive,Tires/Tracks,201.7,1958.3,1,18870.59,Pump Station,95
+EQ-056,Excavator,9,2023-11-24,Emergency,Tires/Tracks,187.3,1695.1,13,55225.41,Lateral B,131
+EQ-056,Excavator,9,2023-12-17,Preventive,Transmission,129.6,1234.4,1,19021.47,Lateral B,23
+EQ-056,Excavator,9,2024-01-17,Preventive,Tires/Tracks,152.1,1702.4,1,9113.11,Lateral A,31
+EQ-056,Excavator,9,2024-03-21,Preventive,Hydraulics,176.0,2155.0,1,14049.76,Lateral B,64
+EQ-056,Excavator,9,2024-06-17,Emergency,Hydraulics,190.1,2015.0,10,39748.37,Lateral B,88
+EQ-056,Excavator,9,2024-07-05,Emergency,Engine,178.3,1622.9,11,44387.47,Diversion Dam,18
+EQ-056,Excavator,9,2024-08-04,Preventive,Engine,230.2,2599.9,1,18440.81,Lateral B,30
+EQ-056,Excavator,9,2024-11-13,Corrective,Hydraulics,195.6,1767.8,3,34209.33,Main Canal,101
+EQ-056,Excavator,9,2025-01-09,Emergency,Engine,187.6,2409.2,15,121897.94,Pump Station,57
+EQ-056,Excavator,9,2025-02-18,Emergency,Hydraulics,144.9,1311.4,13,61412.87,Diversion Dam,40
+EQ-056,Excavator,9,2025-07-13,Emergency,Cooling,165.1,1370.7,8,38479.12,Main Canal,145
+EQ-056,Excavator,9,2025-10-22,Preventive,Hydraulics,225.3,2479.1,1,11117.16,Lateral B,101
+EQ-056,Excavator,9,2025-11-20,Preventive,Hydraulics,181.9,2504.5,1,13538.66,Lateral B,29
+EQ-056,Excavator,9,2025-12-26,Preventive,Hydraulics,203.3,2552.8,1,13997.34,Lateral B,36
+EQ-056,Excavator,9,2026-01-16,Preventive,Tires/Tracks,194.0,2674.0,1,17090.19,Pump Station,21
+EQ-056,Excavator,9,2026-02-14,Corrective,Tires/Tracks,172.6,1589.0,6,34326.22,Lateral A,29
+EQ-056,Excavator,9,2026-04-02,Preventive,Engine,159.3,1854.1,1,13670.34,Main Canal,47
+EQ-056,Excavator,9,2026-08-24,Corrective,Hydraulics,169.2,1678.4,2,26359.14,Main Canal,144
+EQ-056,Excavator,9,2026-09-11,Corrective,Cooling,166.4,1351.3,5,40979.79,Diversion Dam,18
+EQ-056,Excavator,9,2026-10-18,Preventive,Tires/Tracks,174.5,1942.8,1,10063.34,Lateral B,37
+EQ-056,Excavator,9,2026-12-07,Corrective,Engine,184.3,2027.8,3,22525.43,Lateral A,50
+EQ-057,Grader,1,2022-01-01,Preventive,Tires/Tracks,198.1,2555.8,1,9991.08,Diversion Dam,30
+EQ-057,Grader,1,2022-02-12,Corrective,Hydraulics,167.9,1429.3,3,27150.81,Diversion Dam,42
+EQ-057,Grader,1,2022-03-16,Corrective,Transmission,205.7,2762.0,3,19817.23,Pump Station,32
+EQ-057,Grader,1,2022-04-25,Corrective,Tires/Tracks,210.7,2404.0,6,28308.36,Lateral B,40
+EQ-057,Grader,1,2022-06-25,Preventive,Hydraulics,161.5,2032.5,1,10504.57,Lateral A,61
+EQ-057,Grader,1,2022-07-06,Preventive,Tires/Tracks,177.4,1929.5,1,7897.17,Diversion Dam,11
+EQ-057,Grader,1,2022-09-20,Preventive,Transmission,234.8,2057.1,1,12869.82,Pump Station,76
+EQ-057,Grader,1,2022-10-10,Emergency,Engine,175.8,2359.8,10,51347.33,Pump Station,20
+EQ-057,Grader,1,2022-11-04,Preventive,Transmission,189.7,2546.3,1,7948.56,Lateral B,25
+EQ-057,Grader,1,2022-12-11,Preventive,Engine,149.8,1451.3,1,9307.33,Lateral B,37
+EQ-057,Grader,1,2023-03-26,Preventive,Electrical,158.2,1586.1,1,9734.46,Pump Station,105
+EQ-057,Grader,1,2023-04-13,Emergency,Tires/Tracks,169.4,2358.1,14,74197.63,Lateral A,18
+EQ-057,Grader,1,2023-05-27,Preventive,Cooling,176.8,2245.0,1,8874.44,Lateral A,44
+EQ-057,Grader,1,2023-07-01,Preventive,Tires/Tracks,196.5,2715.3,1,13547.74,Diversion Dam,35
+EQ-057,Grader,1,2023-11-13,Emergency,Tires/Tracks,125.1,1192.3,13,61107.76,Lateral B,135
+EQ-057,Grader,1,2024-03-10,Emergency,Transmission,188.4,1827.0,9,45995.3,Pump Station,118
+EQ-057,Grader,1,2024-04-22,Corrective,Hydraulics,121.4,1059.4,4,18232.39,Main Canal,43
+EQ-057,Grader,1,2024-07-03,Preventive,Tires/Tracks,161.6,1760.2,1,12788.13,Main Canal,72
+EQ-057,Grader,1,2024-08-26,Emergency,Tires/Tracks,141.3,1815.6,6,28305.76,Main Canal,54
+EQ-057,Grader,1,2024-10-02,Preventive,Engine,191.1,2101.5,1,4638.77,Lateral A,37
+EQ-057,Grader,1,2024-11-11,Preventive,Transmission,169.4,1841.0,1,12198.26,Lateral A,40
+EQ-057,Grader,1,2024-12-09,Preventive,Engine,183.7,2056.0,1,13739.15,Diversion Dam,28
+EQ-057,Grader,1,2025-01-17,Corrective,Tires/Tracks,174.6,2107.4,2,8836.38,Main Canal,39
+EQ-057,Grader,1,2025-02-02,Emergency,Tires/Tracks,172.9,1538.8,14,58008.16,Pump Station,16
+EQ-057,Grader,1,2025-04-08,Preventive,Tires/Tracks,192.7,1557.0,1,14410.34,Main Canal,65
+EQ-057,Grader,1,2025-07-09,Preventive,Electrical,237.9,2320.5,1,5793.57,Lateral B,92
+EQ-057,Grader,1,2025-08-12,Corrective,Tires/Tracks,118.5,1183.5,4,27861.36,Main Canal,34
+EQ-057,Grader,1,2025-09-21,Preventive,Cooling,215.8,1759.9,1,8170.57,Main Canal,40
+EQ-057,Grader,1,2025-11-01,Preventive,Tires/Tracks,215.4,2860.1,1,9130.24,Lateral A,41
+EQ-057,Grader,1,2026-03-03,Emergency,Hydraulics,165.5,1434.5,14,42812.6,Pump Station,122
+EQ-057,Grader,1,2026-04-20,Emergency,Tires/Tracks,167.1,2319.5,14,59452.58,Main Canal,48
+EQ-057,Grader,1,2026-06-07,Corrective,Tires/Tracks,203.7,2066.2,4,17401.24,Lateral B,48
+EQ-057,Grader,1,2026-08-22,Corrective,Tires/Tracks,161.8,1379.7,6,50587.82,Pump Station,76
+EQ-057,Grader,1,2026-10-14,Preventive,Cooling,175.5,1942.0,1,13585.25,Main Canal,53
+EQ-057,Grader,1,2026-12-07,Preventive,Cooling,164.8,1429.5,1,9667.57,Lateral B,54
+EQ-058,Excavator,3,2022-01-26,Preventive,Electrical,100.7,969.4,1,13899.19,Lateral A,55
+EQ-058,Excavator,3,2022-03-18,Preventive,Hydraulics,120.7,1489.6,1,13712.47,Diversion Dam,51
+EQ-058,Excavator,3,2022-04-19,Corrective,Hydraulics,122.6,1124.7,5,29416.39,Diversion Dam,32
+EQ-058,Excavator,3,2022-07-13,Preventive,Hydraulics,72.3,780.3,1,10230.36,Lateral A,85
+EQ-058,Excavator,3,2022-09-11,Preventive,Engine,84.5,944.9,1,15843.7,Lateral B,60
+EQ-058,Excavator,3,2022-10-05,Corrective,Hydraulics,160.7,2065.0,5,37194.71,Pump Station,24
+EQ-058,Excavator,3,2022-11-18,Preventive,Engine,135.8,1619.1,1,16366.58,Diversion Dam,44
+EQ-058,Excavator,3,2022-12-12,Preventive,Tires/Tracks,82.7,1022.1,1,11170.98,Diversion Dam,24
+EQ-058,Excavator,3,2023-04-25,Preventive,Transmission,75.3,835.2,1,9888.97,Pump Station,134
+EQ-058,Excavator,3,2023-05-21,Preventive,Hydraulics,93.4,1224.7,1,15494.44,Lateral A,26
+EQ-058,Excavator,3,2023-08-16,Preventive,Tires/Tracks,95.6,849.6,1,16518.19,Main Canal,87
+EQ-058,Excavator,3,2023-12-10,Preventive,Hydraulics,104.6,1220.9,1,10945.94,Lateral B,116
+EQ-058,Excavator,3,2024-02-01,Preventive,Engine,119.1,1126.4,1,17027.4,Lateral A,53
+EQ-058,Excavator,3,2024-05-21,Preventive,Hydraulics,101.8,1114.4,1,17287.38,Lateral B,110
+EQ-058,Excavator,3,2024-06-20,Preventive,Electrical,72.4,865.9,1,23167.75,Main Canal,30
+EQ-058,Excavator,3,2024-07-16,Preventive,Electrical,92.8,1229.7,1,13031.4,Lateral B,26
+EQ-058,Excavator,3,2024-08-24,Corrective,Tires/Tracks,102.7,825.2,6,34100.56,Diversion Dam,39
+EQ-058,Excavator,3,2024-11-05,Corrective,Engine,89.3,1178.7,5,47266.36,Pump Station,73
+EQ-058,Excavator,3,2024-12-26,Corrective,Hydraulics,120.3,1178.8,4,25766.12,Diversion Dam,51
+EQ-058,Excavator,3,2025-03-19,Emergency,Tires/Tracks,92.2,767.2,11,78066.5,Lateral B,83
+EQ-058,Excavator,3,2025-06-01,Emergency,Tires/Tracks,104.6,893.0,16,92681.03,Diversion Dam,74
+EQ-058,Excavator,3,2025-07-07,Preventive,Engine,69.9,956.0,1,13193.66,Lateral B,36
+EQ-058,Excavator,3,2025-09-12,Emergency,Engine,135.6,1585.9,19,135063.92,Pump Station,67
+EQ-058,Excavator,3,2025-10-25,Corrective,Hydraulics,175.8,2351.7,2,14438.86,Lateral B,43
+EQ-058,Excavator,3,2025-11-08,Corrective,Hydraulics,107.1,1350.8,5,63381.41,Lateral A,14
+EQ-058,Excavator,3,2026-03-04,Preventive,Hydraulics,112.7,1198.4,1,21360.78,Diversion Dam,116
+EQ-058,Excavator,3,2026-05-18,Corrective,Tires/Tracks,85.7,907.7,5,33440.41,Lateral B,75
+EQ-058,Excavator,3,2026-06-24,Emergency,Tires/Tracks,110.5,1372.6,7,32733.42,Main Canal,37
+EQ-058,Excavator,3,2026-10-26,Preventive,Hydraulics,120.1,1403.3,1,12811.45,Main Canal,124
+EQ-059,Water Pump,4,2022-03-12,Corrective,Cooling,86.3,1163.1,6,22585.75,Diversion Dam,100
+EQ-059,Water Pump,4,2022-04-02,Preventive,Cooling,125.8,1484.2,1,6246.95,Diversion Dam,21
+EQ-059,Water Pump,4,2022-05-02,Preventive,Cooling,156.4,1544.5,1,7202.94,Main Canal,30
+EQ-059,Water Pump,4,2022-09-19,Preventive,Cooling,104.3,888.8,1,5985.62,Pump Station,140
+EQ-059,Water Pump,4,2022-11-27,Preventive,Engine,93.3,1071.9,1,4114.7,Lateral A,69
+EQ-059,Water Pump,4,2022-12-07,Preventive,Electrical,126.0,1511.5,1,4194.65,Pump Station,10
+EQ-059,Water Pump,4,2023-02-25,Preventive,Electrical,82.6,723.4,1,7176.68,Lateral A,80
+EQ-059,Water Pump,4,2023-03-03,Corrective,Electrical,106.1,1037.8,6,14645.02,Pump Station,6
+EQ-059,Water Pump,4,2023-04-24,Preventive,Engine,132.5,1445.5,1,5183.35,Diversion Dam,52
+EQ-059,Water Pump,4,2023-06-08,Emergency,Engine,106.0,1427.8,11,24597.63,Pump Station,45
+EQ-059,Water Pump,4,2023-07-04,Preventive,Electrical,149.1,1506.3,1,4747.82,Main Canal,26
+EQ-059,Water Pump,4,2023-10-19,Preventive,Engine,60.4,736.2,1,4828.81,Pump Station,107
+EQ-059,Water Pump,4,2023-12-24,Emergency,Electrical,104.7,1018.1,6,19140.16,Lateral B,66
+EQ-059,Water Pump,4,2024-01-07,Preventive,Electrical,119.6,1059.1,1,9407.62,Lateral B,14
+EQ-059,Water Pump,4,2024-05-10,Emergency,Cooling,150.3,1220.2,11,41943.62,Main Canal,124
+EQ-059,Water Pump,4,2024-06-14,Emergency,Cooling,116.7,1492.6,19,37349.28,Pump Station,35
+EQ-059,Water Pump,4,2024-07-17,Preventive,Electrical,87.5,970.9,1,6136.04,Lateral A,33
+EQ-059,Water Pump,4,2024-09-12,Emergency,Cooling,117.0,1302.5,7,28355.41,Diversion Dam,57
+EQ-059,Water Pump,4,2024-12-07,Preventive,Electrical,77.9,624.9,1,2962.73,Main Canal,86
+EQ-059,Water Pump,4,2025-01-13,Preventive,Cooling,99.4,1286.3,1,5176.83,Main Canal,37
+EQ-059,Water Pump,4,2025-02-05,Preventive,Electrical,116.7,1624.5,1,9072.32,Lateral A,23
+EQ-059,Water Pump,4,2025-03-05,Preventive,Engine,146.5,1316.4,1,4491.81,Lateral A,28
+EQ-059,Water Pump,4,2025-05-23,Preventive,Electrical,87.1,1153.7,1,4239.63,Main Canal,79
+EQ-059,Water Pump,4,2025-06-03,Preventive,Cooling,87.8,827.5,1,9451.64,Diversion Dam,11
+EQ-059,Water Pump,4,2025-07-22,Preventive,Cooling,146.7,1656.1,1,5706.77,Lateral A,49
+EQ-059,Water Pump,4,2026-01-02,Preventive,Transmission,82.6,735.4,1,6922.35,Main Canal,164
+EQ-059,Water Pump,4,2026-04-07,Corrective,Cooling,69.5,568.5,3,5657.89,Pump Station,95
+EQ-059,Water Pump,4,2026-06-02,Preventive,Electrical,143.9,1243.1,1,6226.51,Lateral B,56
+EQ-059,Water Pump,4,2026-07-10,Corrective,Engine,102.9,1174.5,5,16518.09,Lateral A,38
+EQ-059,Water Pump,4,2026-08-26,Preventive,Cooling,119.3,1105.0,1,6065.77,Main Canal,47
+EQ-059,Water Pump,4,2026-11-09,Preventive,Electrical,72.3,665.1,1,7307.52,Pump Station,75
+EQ-059,Water Pump,4,2026-12-07,Emergency,Cooling,78.1,737.7,10,21292.27,Lateral B,28
+EQ-060,Water Pump,2,2022-01-02,Preventive,Cooling,107.5,979.8,1,5164.59,Lateral B,31
+EQ-060,Water Pump,2,2022-05-17,Preventive,Engine,75.1,873.9,1,3926.96,Lateral A,135
+EQ-060,Water Pump,2,2022-06-03,Corrective,Engine,139.2,1792.6,5,15752.51,Main Canal,17
+EQ-060,Water Pump,2,2022-10-06,Preventive,Electrical,89.5,1049.7,1,7301.63,Lateral A,125
+EQ-060,Water Pump,2,2022-11-07,Preventive,Engine,72.5,918.8,1,6394.13,Lateral B,32
+EQ-060,Water Pump,2,2023-01-04,Preventive,Electrical,144.8,1481.2,1,4677.52,Main Canal,58
+EQ-060,Water Pump,2,2023-02-16,Preventive,Engine,128.5,1162.0,1,4754.33,Diversion Dam,43
+EQ-060,Water Pump,2,2023-05-04,Corrective,Transmission,111.1,1518.2,4,11326.37,Diversion Dam,77
+EQ-060,Water Pump,2,2023-06-09,Emergency,Electrical,117.3,1260.5,7,16708.06,Lateral A,36
+EQ-060,Water Pump,2,2023-09-12,Preventive,Engine,95.5,1284.3,1,7507.45,Pump Station,95
+EQ-060,Water Pump,2,2023-10-11,Corrective,Cooling,129.5,1591.0,6,14703.35,Lateral A,29
+EQ-060,Water Pump,2,2023-12-21,Preventive,Engine,104.2,1068.6,1,5675.93,Lateral B,71
+EQ-060,Water Pump,2,2024-01-15,Emergency,Cooling,71.7,842.8,10,23452.99,Diversion Dam,25
+EQ-060,Water Pump,2,2024-02-10,Corrective,Engine,110.1,1313.7,4,11105.13,Lateral B,26
+EQ-060,Water Pump,2,2024-03-12,Corrective,Electrical,110.2,1287.4,2,7819.49,Lateral B,31
+EQ-060,Water Pump,2,2024-06-07,Preventive,Transmission,111.2,1405.5,1,4533.44,Main Canal,87
+EQ-060,Water Pump,2,2024-07-15,Preventive,Electrical,104.1,1300.9,1,6442.71,Lateral A,38
+EQ-060,Water Pump,2,2024-08-22,Preventive,Cooling,128.6,1723.2,1,4367.43,Pump Station,38
+EQ-060,Water Pump,2,2024-09-24,Corrective,Cooling,91.4,1060.9,6,18406.27,Main Canal,33
+EQ-060,Water Pump,2,2024-11-14,Emergency,Cooling,126.7,1656.5,9,21404.86,Lateral B,51
+EQ-060,Water Pump,2,2025-01-06,Preventive,Electrical,104.9,994.3,1,3818.38,Lateral A,53
+EQ-060,Water Pump,2,2025-02-18,Preventive,Engine,94.1,1124.7,1,7602.25,Diversion Dam,43
+EQ-060,Water Pump,2,2025-03-02,Emergency,Electrical,103.8,1027.3,16,36799.34,Lateral B,12
+EQ-060,Water Pump,2,2025-04-11,Preventive,Electrical,119.4,1085.6,1,6256.58,Main Canal,40
+EQ-060,Water Pump,2,2025-05-24,Corrective,Electrical,129.4,1148.0,2,11142.07,Diversion Dam,43
+EQ-060,Water Pump,2,2025-07-20,Preventive,Electrical,145.3,1414.3,1,2736.95,Diversion Dam,57
+EQ-060,Water Pump,2,2025-09-20,Preventive,Electrical,106.1,1317.5,1,4176.27,Main Canal,62
+EQ-060,Water Pump,2,2025-12-27,Preventive,Electrical,109.9,973.9,1,4756.1,Lateral A,98
+EQ-060,Water Pump,2,2026-01-06,Preventive,Electrical,123.3,1334.9,1,11869.17,Lateral A,10
+EQ-060,Water Pump,2,2026-07-27,Preventive,Engine,101.3,963.7,1,6013.76,Diversion Dam,202
